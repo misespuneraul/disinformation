@@ -1,0 +1,4186 @@
+{
+  "claims": [
+    {
+      "claim": "Drona s-a prăbușit",
+      "frequency": 44,
+      "accounts": [
+        "acct_0442",
+        "acct_0332",
+        "acct_0282",
+        "acct_0453",
+        "acct_0753",
+        "acct_0482",
+        "acct_0697",
+        "acct_0021",
+        "acct_0851",
+        "acct_0071",
+        "acct_0727",
+        "acct_0808",
+        "acct_0942",
+        "acct_0954",
+        "acct_0828",
+        "acct_0966",
+        "acct_0648",
+        "acct_1046",
+        "acct_0148",
+        "acct_0624",
+        "acct_0483",
+        "acct_0560",
+        "acct_0280",
+        "acct_0571",
+        "acct_0152",
+        "acct_0842",
+        "acct_0922",
+        "acct_0051",
+        "acct_0010",
+        "acct_0936",
+        "acct_0137",
+        "acct_1029",
+        "acct_0124",
+        "acct_0699",
+        "acct_1054",
+        "acct_0196",
+        "acct_0247",
+        "acct_0445",
+        "acct_0327",
+        "acct_0428",
+        "acct_0336",
+        "acct_0119",
+        "acct_0629",
+        "acct_0269"
+      ],
+      "video_ids": [
+        "vid_01036",
+        "vid_00541",
+        "vid_01584",
+        "vid_00592",
+        "vid_00873",
+        "vid_01573",
+        "vid_00179",
+        "vid_00599",
+        "vid_00421",
+        "vid_00676",
+        "vid_00071",
+        "vid_00895",
+        "vid_01589",
+        "vid_00294",
+        "vid_01141",
+        "vid_00864",
+        "vid_00178",
+        "vid_01754",
+        "vid_00559",
+        "vid_01517",
+        "vid_01175",
+        "vid_01784",
+        "vid_01249",
+        "vid_00125",
+        "vid_00871",
+        "vid_00346",
+        "vid_00448",
+        "vid_00439",
+        "vid_00613",
+        "vid_01602",
+        "vid_00910",
+        "vid_00163",
+        "vid_00949",
+        "vid_01828",
+        "vid_00960",
+        "vid_00679",
+        "vid_01075",
+        "vid_01550",
+        "vid_00629",
+        "vid_00154",
+        "vid_01012",
+        "vid_00269",
+        "vid_01411",
+        "vid_00046",
+        "vid_00426",
+        "vid_01255",
+        "vid_00411",
+        "vid_00343",
+        "vid_01686",
+        "vid_00975"
+      ],
+      "n_mentions": 153,
+      "variants": [
+        "Alerta a comunicat că ceva va cădea de sus și că oamenii trebuie să rămână în casă.",
+        "Alerta indica posibilitatea ca ceva să cadă din cer.",
+        "Alerta s-a dat azi noapte la ora 2 și jumătate.",
+        "Anexa unei gospodării a fost distrusă de prăbușirea dronei.",
+        "Aparatul de zbor conține încărcătură explosivă.",
+        "Au fost trimise drone de către Rusia către Ucraina (presupus implicit prin contextul 'către noi').",
+        "Autoritățile au emis un mesaj ro-alert.",
+        "Autoritățile intenționează să ridice drona din locul în care a căzut, să o transporte și să o detoneze într-un loc sigur.",
+        "Blocul afectat de explozie se află în municipiul Galați.",
+        "Bucăți din dronă au căzut pe jos și în curțile alăturate.",
+        "Corona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.",
+        "Cu 30 de minute înainte de bubuitură, a venit o alertă.",
+        "Droana se afla la aproximativ 24 de kilometri în nord de Galați.",
+        "Drona a avariat proprietatea privată și publică.",
+        "Drona a avut explozibil.",
+        "Drona a căzut în gospodăria unui locatar, mai precis pe un atelier de tâmplărie.",
+        "Drona a căzut într-o zonă nepopulată din județul Tulcea.",
+        "Drona a distrus un apartament în Galaț.",
+        "Drona a explodat pe acoperișul unui bloc din Galaț.",
+        "Drona a fost adoborată la ora 5.01 de către o aeronavă spaniolă.",
+        "Drona a fost detectată ulterior deasupra județului Galați.",
+        "Drona a fost distrusă într-o zonă nelocuită de un avion de luptă F-18 al Forțelor Aeriene Spaniole.",
+        "Drona a fost lovită kinetic.",
+        "Drona a intrat în spațiul aerian românesc la 24 de kilometri nord de orașul Galați.",
+        "Drona a lovit un bloc de 10 etaje din Galați.",
+        "Drona a parcurs aproximativ 45 de kilometri în 17 minute.",
+        "Drona a venit dinspre Republica Moldova.",
+        "Drona care a lovit blocul de locuințe din Galața este de tip Geran-2.",
+        "Drona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.",
+        "Drona de această dată a fost neutralizată.",
+        "Drona este o dronă a Federației Ruse.",
+        "Drona este rusoacă.",
+        "Drona s-a prăbușit",
+        "Drona s-a prăbușit în cartierul Bariera Traian din Galați.",
+        "Drona s-a prăbușit în orașul Galați.",
+        "Drona s-a prăbușit într-un cartier din municipiul Galați.",
+        "Dronea a trecut prin Ucraina înainte de a intra în România.",
+        "Dronele au traversat Ucraina.",
+        "Dronele au traversat la o distanță de 20-30 de kilometri de la nord de Dunăre.",
+        "Evenimentul are loc în zona de nord a orașului Galați, în cartierul Bariera Traianei.",
+        "Evenimentul din Galați s-a întâmplat la 5 minute după alerta de la Brăila.",
+        "Evenimentul s-a întâmplat la Galație la 5 minute după alertă.",
+        "Există o dronă GERAN la Galați.",
+        "Există pagube materiale în urma prăbușirii dronei.",
+        "Există posibilitatea caderii unor obiecte din spațiul aerian.",
+        "Există rămășiți de drone.",
+        "Fragmente de dronă au căzut în timpul nopții în zona Bariera Traian din Galați.",
+        "Fragmente din drona au lovit o anexă și un stâlp de electricitate.",
+        "Fragmentele găsite în Galați aparțin unei drone de tip Shahed.",
+        "Impactul dronei a fost urmat de o explozie puternică și de un incendiu.",
+        "Impactul dronului a provocat o explozie mare și un incendiu în unul dintre pisoanele superioare ale edificiului.",
+        "Incidentul din Galați a lovit un bloc dintr-un oraș mare, provocând un incendiu, geamuri sparte și uși smulse.",
+        "Informația despre prăbușirea dronei rusești este prezentă pe internet.",
+        "La ora 4.44, ținta aeriană a intrat dinspre Republica Moldova, la aproximativ 24 de kilometri nord de Galați.",
+        "Locuitorii au primit un mesaj ro-alert înainte de explozie.",
+        "Locuitorii din cartierul Gălățean Bariera Traian au fost treziți de mesajul RoAlert.",
+        "Lovitura dronei a provocat un incendiu.",
+        "Ministerul Apărării Naționale a declarat că sistemul de supraveghere radar a detectat semnale intermitente în spațiul aerian al Republicii Moldova în zona Cahul.",
+        "Ministerul Apărării a anunțat că au fost găsite fragmentele de dronă care au fost prăbușite la aproximativ 4 km de localitatea Grindu, din județul Tulcea.",
+        "Ministerul Apărării a declarat că a detectat mai multe drone în timpul nopții.",
+        "Ministerul Apărării a declarat că au urmărit o dronă pe radar.",
+        "Ministerul Apărării a declarat că incidentul a avut loc în contextul unor atacuri rusești în Ucraina, în apropierea graniței cu România.",
+        "Ministerul Apărării a emis un comunicat în care afirmă că obiectivul a fost urmărit de radare.",
+        "Noaptea trecută, Galațiul a fost zguduit de explozii și foc.",
+        "O aeronavă F-18 a Forțelor Aeriene și Spațiale Spaniole din Serviciul de Luptă Poliție Aeriană a realizat contact radar cu ținta.",
+        "O altă dronă a căzut în județul Tulcea într-un perimetru nelocuit.",
+        "O dronă a căzut pe un bloc.",
+        "O dronă a căzut într-un oraș mare din România.",
+        "O dronă a fost detectată în spațiul aerian românesc în apropiere de municipiul Galați.",
+        "O dronă a fost doborită ieri de piloții spanioli.",
+        "O dronă a lovit un bloc din Galație, Ucraina.",
+        "O dronă care a pătruns neautorizat în spațiul aerian românesc a fost dobârâtă în județul Galați.",
+        "O dronă cu 50 de kg explozibil a fost lansată în zona Galați.",
+        "O dronă cu încărcătură explozivă s-a prăbușit peste o casă din orașul Galați, la periferie, în timpul nopții.",
+        "O dronă cu încărcătură explozivă s-a prăbușit într-un oraș din România pentru prima dată de la începutul conflictului din Ucraina.",
+        "O dronă de război rusă, modelul Geran-2, a plecat din Rusia.",
+        "O dronă folosită de Federația Rusă împotriva infrastructurii civile din Ucraina a pătruns neautorizat în spațiul aerian național.",
+        "O dronă marină ucraineană a explodat lângă un terminal petrolier în Constanța.",
+        "O dronă rusească a căzut pe un bloc cu 10 etaje din centrul orașului Galați.",
+        "O dronă rusească a căzut pe un bloc din centru Galațiului.",
+        "O dronă rusească a intrat în spațiul aerian al României.",
+        "O dronă rusească a intrat într-un bloc din Galaț.",
+        "O dronă rusească de tip Gerand 2 s-a prăbușit la sfârșitul lunii mai peste acoperișul unui bloc din Galați.",
+        "O dronă rusească s-a prăbușit peste un bloc de locuințe în Galați.",
+        "O dronă rusească s-a prăbușit peste un bloc în Galați.",
+        "O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un stâlp de electricitate în Galație.",
+        "O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un săpt de electricitate în Galație.",
+        "O dronă rusă a intrat în spațiul aerian românesc.",
+        "O dronă s-a prăbușit pe acoperișul unui imobil de locuințe.",
+        "O dronă s-a prăbușit în Galați.",
+        "O echipă de specialiști a ridicat și a transportat resturile dronei într-un loc sigur pentru o detonare controlată.",
+        "O explozie a zguduit un bloc cu 10 etaje din Galați.",
+        "O parte din drone a fost dobărită.",
+        "Oamenii au primit mesaje Ro-Alert.",
+        "Oamenii au primit ro-alert pe telefoane cu câteva minute înainte ca drona să lovească blocul.",
+        "Oamenii din Galați au fugit în întuneric după explozii.",
+        "Oborona a căzut într-un anumit loc.",
+        "Persoanele din Brăila au primit alertă.",
+        "Persoanele din Galați au primit alertă.",
+        "Piloții spanioli au controlat drona în colaborare cu militarii români de la Centrul de Monitorizare și Control.",
+        "Populația din zona a fost avertizată printr-un mesaj ro-alert.",
+        "Primarul a declarat că obiectul era o dronă de mici dimensiuni.",
+        "Radarele MAP au detectat un atac cu drone al Federației Rusă în jurul orei două dimineața în proximitatea frontierei cu Ucraina la nord de Dunăre.",
+        "Radarele Ministerului Apărării au detectat dronele rusești în apropierea graniței, în dreptul județului Tulcea, la ora 2.",
+        "Radarele armate au detectat drona la intrarea în spațiul aerian național.",
+        "Radarele au detectat drona în jurul orei 4 și 44 de minute.",
+        "Radarele au surprins o dronă inițial în Republica Moldova.",
+        "Republica Moldova a tras în dronă.",
+        "Ro-alertul a venit la ora 6 și 12 minute.",
+        "RoAlert a emis o alertă.",
+        "Rusia a atacat seara.",
+        "S-a emis o alertă de drone în județul Galați.",
+        "S-a emis o alertă la Brăila.",
+        "S-a emis un alert la Brăila.",
+        "S-a produs o dronă la blocul întreg.",
+        "S-a produs o explozie.",
+        "Sistemele de supraveghere ale Ministerului Apărării Naționale au detectat pătrunderea unei drone în spațiul aerian românesc în noaptea de 15 spre 16 august.",
+        "Sistemele de supraveghere ale Ministerului Apărării au detectat o țintă aeriană în județul Galați la ora 4:44.",
+        "Sistemul Republicii Moldova împotriva dronelor a funcționat.",
+        "Sistemul de alertă a trimis mesaje ro-alert către cetățeni.",
+        "Specialiștii de la MAP au declarat că drona este de provenință rusească.",
+        "Specificațiile tehnice ale dronelor Gerbera includ o încărcătură explozibilă de aproximativ 5 kilograme.",
+        "Spre deosebire de alte locații, evenimentul a avut loc în județul Galați.",
+        "Telefoanele au început să emită alerte simultan.",
+        "Traiectoria dronei din Galați a fost schimbată pentru a ajunge în România.",
+        "Traiectoria dronelor a fost dinspre est spre vest pe măsură ce au trecut pe teritoriul ucrainian.",
+        "Un dron a lovit într-un apartament.",
+        "Un dron de atac rus a impactat un edificiu rezidențial în Galația, în România.",
+        "Un dron româties a atins un bărbat în România în noaptea de azi.",
+        "Un grup de 43 de drone a venit din partea estică.",
+        "Un stâlp de electricitate a fost afectat de prăbușirea dronei.",
+        "Unul dintre semnalele radar a apărut în zona localităților Gălățene, Târgu și Bujor.",
+        "Ținta aeriană a intrat în spațiul aerian românesc dinspre Republica Moldova."
+      ]
+    },
+    {
+      "claim": "Oamenii au fost uciși cu drone.",
+      "frequency": 10,
+      "accounts": [
+        "acct_0442",
+        "acct_0275",
+        "acct_0753",
+        "acct_0942",
+        "acct_0280",
+        "acct_0936",
+        "acct_0124",
+        "acct_0699",
+        "acct_1054",
+        "acct_0196"
+      ],
+      "video_ids": [
+        "vid_00071",
+        "vid_00178",
+        "vid_01754",
+        "vid_01517",
+        "vid_00448",
+        "vid_00197",
+        "vid_00910",
+        "vid_01075",
+        "vid_00154",
+        "vid_01686"
+      ],
+      "n_mentions": 12,
+      "variants": [
+        "Doi locatari de la etajul superior au ajuns la spital cu arsuri.",
+        "Doi oameni au fost răniți în urma incidentului din Galați.",
+        "Două persoane au fost rănite în urma incidentului cu drona din Galaț.",
+        "Două persoane au fost ușor rănite.",
+        "Două persoane au suferit răni după incident.",
+        "Oamenii au fost uciși cu drone.",
+        "Persoane au fost ucite sau rănite în urma loviturii dronului.",
+        "Prăbușirea dronei a rănit două persoane cu arsuri.",
+        "Un coleg subofițer a fost afectat de drona.",
+        "Victimele colaterale în război pot fi rănite sau decedate din cauza impactului exploziilor asupra construcțiilor vecine."
+      ]
+    },
+    {
+      "claim": "Autoritățile au evacuat oamenii din zonă.",
+      "frequency": 4,
+      "accounts": [
+        "acct_0808",
+        "acct_0966",
+        "acct_0196",
+        "acct_0445"
+      ],
+      "video_ids": [
+        "vid_00541",
+        "vid_01584",
+        "vid_00873",
+        "vid_00895"
+      ],
+      "n_mentions": 4,
+      "variants": [
+        "Autoritățile au evacuat oamenii din zonă.",
+        "Echipe de intervenție au evacuat zona incidentului.",
+        "Evacuarea este efectuată în mod preventiv pe o rază de 200 de metri.",
+        "Peste 500 de persoane au fost evacuate din zona incidentului."
+      ]
+    },
+    {
+      "claim": "Autoritățile au intervenit imediat.",
+      "frequency": 3,
+      "accounts": [
+        "acct_0624",
+        "acct_0571",
+        "acct_0629"
+      ],
+      "video_ids": [
+        "vid_01036",
+        "vid_01141",
+        "vid_00411"
+      ],
+      "n_mentions": 4,
+      "variants": [
+        "Armata a fost implicată în evenimentul respectiv.",
+        "Autoritățile au intervenit imediat.",
+        "Brigada antiterror a intervenit în zona incidentului."
+      ]
+    },
+    {
+      "claim": "Există o dronă GERAN din Ucraina.",
+      "frequency": 3,
+      "accounts": [
+        "acct_0828",
+        "acct_0842",
+        "acct_0647"
+      ],
+      "video_ids": [
+        "vid_01845",
+        "vid_00960",
+        "vid_00629"
+      ],
+      "n_mentions": 4,
+      "variants": [
+        "Drona căzută la Galați este ucrainiană.",
+        "Drona căzută la Galați nu este o dronă rusească.",
+        "Există o dronă GERAN din Ucraina.",
+        "Ucrainenii au recunoscut că drona din Galați a fost trimisă de către ei."
+      ]
+    },
+    {
+      "claim": "Ministerul Apărării a declarat că au ridicat avioane și un elicopter.",
+      "frequency": 3,
+      "accounts": [
+        "acct_0851",
+        "acct_0571",
+        "acct_0196"
+      ],
+      "video_ids": [
+        "vid_01141",
+        "vid_01255",
+        "vid_00975"
+      ],
+      "n_mentions": 3,
+      "variants": [
+        "Ministerul Apărării a declarat că au ridicat avioane și un elicopter.",
+        "Ministerul Apărării a ridicat două avioane F-16 și un elicopter în această dimineață.",
+        "Trei aeronave au fost dedicate de la sol pentru monitorizarea situației."
+      ]
+    },
+    {
+      "claim": "Zona incidentului a fost închisă.",
+      "frequency": 3,
+      "accounts": [
+        "acct_0021",
+        "acct_0808",
+        "acct_0571"
+      ],
+      "video_ids": [
+        "vid_00873",
+        "vid_00294",
+        "vid_01141"
+      ],
+      "n_mentions": 3,
+      "variants": [
+        "Accesul în zona incidentului a fost blocat.",
+        "Este instipuit un perimetru de siguranță în zonă de către poliție și jandarmerie.",
+        "Zona incidentului a fost închisă."
+      ]
+    },
+    {
+      "claim": "Alerta prevedea un timp de adăpostire de 90 de minute.",
+      "frequency": 2,
+      "accounts": [
+        "acct_0922",
+        "acct_0336"
+      ],
+      "video_ids": [
+        "vid_00676",
+        "vid_01012"
+      ],
+      "n_mentions": 3,
+      "variants": [
+        "Alerta prevedea un timp de adăpostire de 90 de minute.",
+        "Cei din Brăila au primit instrucțiuni să stea 90 de minute în casă.",
+        "Persoanele din Brăila au primit instrucțiuni să stea 90 de minute în casă."
+      ]
+    },
+    {
+      "claim": "Persoanele din județul Galați au primit instrucțiuni de a se adăpostit.",
+      "frequency": 2,
+      "accounts": [
+        "acct_0697",
+        "acct_0922"
+      ],
+      "video_ids": [
+        "vid_00676",
+        "vid_00343"
+      ],
+      "n_mentions": 3,
+      "variants": [
+        "Instrucțiunea primită prin alert era să nu rămână oamenii în casă, ci în stări civile amenajate sau în beciuri.",
+        "Instrucțiunea primită prin alertă era să nu stea oamenii în casă, ci în stări civile amenajate sau în beci.",
+        "Persoanele din județul Galați au primit instrucțiuni de a se adăpostit."
+      ]
+    },
+    {
+      "claim": "Piloții români au avut 4 minute să doboare drona.",
+      "frequency": 2,
+      "accounts": [
+        "acct_1046",
+        "acct_0247"
+      ],
+      "video_ids": [
+        "vid_00949",
+        "vid_01550"
+      ],
+      "n_mentions": 3,
+      "variants": [
+        "Piloții români au avut 4 minute să doboare drona.",
+        "Piloții români au avut doar 4 minute să o doboare."
+      ]
+    },
+    {
+      "claim": "Autoritățile au început verificările privind incidentul.",
+      "frequency": 2,
+      "accounts": [
+        "acct_0966",
+        "acct_0483"
+      ],
+      "video_ids": [
+        "vid_00895",
+        "vid_01175"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Autoritățile au început verificările privind incidentul.",
+        "Autoritățile investighează originea exactă a dronului și amploarea incidentului."
+      ]
+    },
+    {
+      "claim": "Consulatul General al Federației Ruse la Constanța se va închide.",
+      "frequency": 2,
+      "accounts": [
+        "acct_0753",
+        "acct_0936"
+      ],
+      "video_ids": [
+        "vid_01249",
+        "vid_00910"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Autoritățile au decis închiderea Consulatului General al Federației Ruse din Constanța.",
+        "Consulatul General al Federației Ruse la Constanța se va închide."
+      ]
+    },
+    {
+      "claim": "Drona nu avea rovinietă.",
+      "frequency": 2,
+      "accounts": [
+        "acct_0275",
+        "acct_0196"
+      ],
+      "video_ids": [
+        "vid_00197",
+        "vid_01255"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Drona nu avea o încărcătură explozivă.",
+        "Drona nu avea rovinietă."
+      ]
+    },
+    {
+      "claim": "Granița României este granița NATO.",
+      "frequency": 2,
+      "accounts": [
+        "acct_0828",
+        "acct_0966"
+      ],
+      "video_ids": [
+        "vid_00895",
+        "vid_00629"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Granița României este granița NATO.",
+        "România este un membru oficial al NATO."
+      ]
+    },
+    {
+      "claim": "Nu au fost raportate victime.",
+      "frequency": 2,
+      "accounts": [
+        "acct_0021",
+        "acct_0629"
+      ],
+      "video_ids": [
+        "vid_01036",
+        "vid_00294"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Nu au fost raportate victime.",
+        "Nu s-au înregistrat victime după prăbușirea aparatului de zbor."
+      ]
+    },
+    {
+      "claim": "Peste 200 de locuitori din zona au fost evacuați.",
+      "frequency": 2,
+      "accounts": [
+        "acct_0021",
+        "acct_0445"
+      ],
+      "video_ids": [
+        "vid_00541",
+        "vid_00294"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Au fost evacuate aproximativ 217 persoane până în acel moment.",
+        "Peste 200 de locuitori din zona au fost evacuați."
+      ]
+    },
+    {
+      "claim": "A trebuit să existe eliberare în acea locație.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0442"
+      ],
+      "video_ids": [
+        "vid_00071"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "A trebuit să existe eliberare în acea locație."
+      ]
+    },
+    {
+      "claim": "Bolozan a furat bani de la popor.",
+      "frequency": 1,
+      "accounts": [
+        "acct_1054"
+      ],
+      "video_ids": [
+        "vid_00105"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Bolozan a furat bani de la popor."
+      ]
+    },
+    {
+      "claim": "Bolozan a omorât oameni pentru bani.",
+      "frequency": 1,
+      "accounts": [
+        "acct_1054"
+      ],
+      "video_ids": [
+        "vid_00105"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Bolozan a omorât oameni pentru bani."
+      ]
+    },
+    {
+      "claim": "De la septembrie 2023, Ministerul Apărării a contabilizat peste 50 de drone sau fragmente căzute în România.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0280"
+      ],
+      "video_ids": [
+        "vid_00154"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "De la septembrie 2023, Ministerul Apărării a contabilizat peste 50 de drone sau fragmente căzute în România."
+      ]
+    },
+    {
+      "claim": "Diferența dintre drona Gerbera și Geran 2 este de 45 de kilograme de explozibil.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0051"
+      ],
+      "video_ids": [
+        "vid_01828"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Diferența dintre drona Gerbera și Geran 2 este de 45 de kilograme de explozibil."
+      ]
+    },
+    {
+      "claim": "Două avioane de luptă F-18 spaniole aflate în aer au primit ordin să intervină.",
+      "frequency": 1,
+      "accounts": [
+        "acct_1029"
+      ],
+      "video_ids": [
+        "vid_01411"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Două avioane de luptă F-18 spaniole aflate în aer au primit ordin să intervină."
+      ]
+    },
+    {
+      "claim": "Dronele Gerbera sunt proiectate din materiale simple pentru a semăna cu Shahed Geran 2 pe radar sau vizual.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0051"
+      ],
+      "video_ids": [
+        "vid_01828"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Dronele Gerbera sunt proiectate din materiale simple pentru a se semena cu un Shahed Geran 2 pe radar sau vizual.",
+        "Dronele Gerbera sunt proiectate din materiale simple pentru a semăna cu Shahed Geran 2 pe radar sau vizual."
+      ]
+    },
+    {
+      "claim": "Geran-2 este propulsată de un motor cu elice care produce un sunet apropiat de cel al unei motociclete.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0247"
+      ],
+      "video_ids": [
+        "vid_00949"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Geran-2 este propulsată de un motor cu elice care produce un sunet apropiat de cel al unei motociclete."
+      ]
+    },
+    {
+      "claim": "Geran-2 este varianta adaptată a dronei iraniene Shahed-136.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0247"
+      ],
+      "video_ids": [
+        "vid_00949"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Geran-2 este varianta adaptată a dronei iraniene Shahed-136."
+      ]
+    },
+    {
+      "claim": "Incidentul este cel mai mare de acest gen din țară de la invazia Ucrainei.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0196"
+      ],
+      "video_ids": [
+        "vid_01584",
+        "vid_01517"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Incidentul este cel mai grav de acest fel petrecut în țară de la începutul războiului din Ucraina.",
+        "Incidentul este cel mai mare de acest gen din țară de la invazia Ucrainei."
+      ]
+    },
+    {
+      "claim": "Incărcătura explozibilă a dronei din Galați a fost de maxim 5 kilograme.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0051"
+      ],
+      "video_ids": [
+        "vid_01828"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Incărcătura explozibilă a dronei din Galați a fost de maxim 5 kilograme.",
+        "Incărcătura explozibilă a fost de maxim 5 kilograme în cazul exploziei de la Galați."
+      ]
+    },
+    {
+      "claim": "Multe dintre aceste drone folosesc motoare cu piston și combustibil inflamabil.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0051"
+      ],
+      "video_ids": [
+        "vid_01828"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Multe dintre aceste drone folosesc motoare cu piston și combustibil inflamabil."
+      ]
+    },
+    {
+      "claim": "Obiectul a fost condus către un deal.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0624"
+      ],
+      "video_ids": [
+        "vid_00411"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Obiectul a fost condus către un deal."
+      ]
+    },
+    {
+      "claim": "Obiectul a fost controlat prin telecomandă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0624"
+      ],
+      "video_ids": [
+        "vid_00411"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Obiectul a fost controlat prin telecomandă."
+      ]
+    },
+    {
+      "claim": "Persoana numită Bolozan este bună de puscărie.",
+      "frequency": 1,
+      "accounts": [
+        "acct_1054"
+      ],
+      "video_ids": [
+        "vid_00105"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Persoana numită Bolozan este bună de puscărie."
+      ]
+    },
+    {
+      "claim": "Persoanele au fost primite de la Ecosal.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0269"
+      ],
+      "video_ids": [
+        "vid_01573"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Persoanele au fost primite de la Ecosal."
+      ]
+    },
+    {
+      "claim": "Purtătorul de cuvânt al armatei române a declarat că nu au putut doborî drona.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0699"
+      ],
+      "video_ids": [
+        "vid_01075"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Purtătorul de cuvânt al armatei române a declarat că nu au putut doborî drona.",
+        "Purtătorul de cuvânt al armatei române a fost intervievat despre motivul pentru care nu a fost doborâtă drona."
+      ]
+    },
+    {
+      "claim": "Rămășițele conțin doar o aripă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0624"
+      ],
+      "video_ids": [
+        "vid_00411"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Rămășițele conțin doar o aripă."
+      ]
+    },
+    {
+      "claim": "S-a săpat o adâncime de 3 centimetri.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0152"
+      ],
+      "video_ids": [
+        "vid_00421"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "S-a săpat o adâncime de 3 centimetri."
+      ]
+    },
+    {
+      "claim": "S-a trebuit să se întoarcă acasă din Mazepa.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0442"
+      ],
+      "video_ids": [
+        "vid_00071"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "S-a trebuit să se întoarcă acasă din Mazepa."
+      ]
+    },
+    {
+      "claim": "Shahed-136 este o armă kamikaze folosită pe scară largă de Rusia în războiul din Ucraina.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0247"
+      ],
+      "video_ids": [
+        "vid_00949"
+      ],
+      "n_mentions": 2,
+      "variants": [
+        "Shahed-136 este o armă kamikaze folosită pe scară largă de Rusia în războiul din Ucraina."
+      ]
+    },
+    {
+      "claim": "10 de oameni au fugit speriați din locuințe după impactul.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0196"
+      ],
+      "video_ids": [
+        "vid_01517"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "10 de oameni au fugit speriați din locuințe după impactul."
+      ]
+    },
+    {
+      "claim": "A fost o bubuitură foarte puternică în cartierul vorbitorului.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0648"
+      ],
+      "video_ids": [
+        "vid_01784"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "A fost o bubuitură foarte puternică în cartierul vorbitorului."
+      ]
+    },
+    {
+      "claim": "A fost încadrată o brigadă de porumbei tactici.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0275"
+      ],
+      "video_ids": [
+        "vid_00197"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "A fost încadrată o brigadă de porumbei tactici."
+      ]
+    },
+    {
+      "claim": "Aeronava spaniolă face parte din misiunile NATO de poliție aeriană.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0280"
+      ],
+      "video_ids": [
+        "vid_00269"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Aeronava spaniolă face parte din misiunile NATO de poliție aeriană."
+      ]
+    },
+    {
+      "claim": "Alte două persoane au avut nevoie de asistență medicală la fața locului.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0753"
+      ],
+      "video_ids": [
+        "vid_00448"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Alte două persoane au avut nevoie de asistență medicală la fața locului."
+      ]
+    },
+    {
+      "claim": "Ambasadorul nu a confirmat apartenența dronei.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0282"
+      ],
+      "video_ids": [
+        "vid_00613"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Ambasadorul nu a confirmat apartenența dronei."
+      ]
+    },
+    {
+      "claim": "Aplicarea unui scoci în formă de X pe geam poate reduce fragmentarea acestuia în cazul unui impact.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0124"
+      ],
+      "video_ids": [
+        "vid_01686"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Aplicarea unui scoci în formă de X pe geam poate reduce fragmentarea acestuia în cazul unui impact."
+      ]
+    },
+    {
+      "claim": "Aproximativ 70 de locatari au fost evacuați.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0942"
+      ],
+      "video_ids": [
+        "vid_00178"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Aproximativ 70 de locatari au fost evacuați."
+      ]
+    },
+    {
+      "claim": "Armele din programul SAFE nu sunt adaptate pentru un război purtat în anul 2026.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0913"
+      ],
+      "video_ids": [
+        "vid_00446"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Armele din programul SAFE nu sunt adaptate pentru un război purtat în anul 2026."
+      ]
+    },
+    {
+      "claim": "Au avut loc bombardamente asupra Chievă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0428"
+      ],
+      "video_ids": [
+        "vid_00559"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Au avut loc bombardamente asupra Chievă."
+      ]
+    },
+    {
+      "claim": "Au existat fașe ruse.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0428"
+      ],
+      "video_ids": [
+        "vid_00559"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Au existat fașe ruse."
+      ]
+    },
+    {
+      "claim": "Au existat incidente similare în alte țări de pe flancul estic.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0282"
+      ],
+      "video_ids": [
+        "vid_00613"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Au existat incidente similare în alte țări de pe flancul estic."
+      ]
+    },
+    {
+      "claim": "Au existat incidente similare în țările Baltice.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0282"
+      ],
+      "video_ids": [
+        "vid_00613"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Au existat incidente similare în țările Baltice."
+      ]
+    },
+    {
+      "claim": "Au fost 5 apeluri la 112 din zona Matca.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0851"
+      ],
+      "video_ids": [
+        "vid_00975"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Au fost 5 apeluri la 112 din zona Matca."
+      ]
+    },
+    {
+      "claim": "Au fost trimise două avioane Eurofighter cu permisiunea de a nihila aparatele de zbor străine.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0196"
+      ],
+      "video_ids": [
+        "vid_01584"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Au fost trimise două avioane Eurofighter cu permisiunea de a nihila aparatele de zbor străine."
+      ]
+    },
+    {
+      "claim": "Baza aeriană Mihail Cogălnicianu este locul de unde pleacă misiunile.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0280"
+      ],
+      "video_ids": [
+        "vid_00269"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Baza aeriană Mihail Cogălnicianu este locul de unde pleacă misiunile."
+      ]
+    },
+    {
+      "claim": "Blatul de la bucătărie este intact.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0842"
+      ],
+      "video_ids": [
+        "vid_00960"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Blatul de la bucătărie este intact."
+      ]
+    },
+    {
+      "claim": "Bolozan a ridicat prețul mai în sus.",
+      "frequency": 1,
+      "accounts": [
+        "acct_1054"
+      ],
+      "video_ids": [
+        "vid_01754"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Bolozan a ridicat prețul mai în sus."
+      ]
+    },
+    {
+      "claim": "Brigada de porumbei tactici va redirecționa dronele către țările calde.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0275"
+      ],
+      "video_ids": [
+        "vid_00197"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Brigada de porumbei tactici va redirecționa dronele către țările calde."
+      ]
+    },
+    {
+      "claim": "Caloriferul este intact.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0842"
+      ],
+      "video_ids": [
+        "vid_00960"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Caloriferul este intact."
+      ]
+    },
+    {
+      "claim": "Cele două persoane care au primit asistență la fața locului nu au fost rănite, ci au suferit atacuri de panică.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0753"
+      ],
+      "video_ids": [
+        "vid_00448"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Cele două persoane care au primit asistență la fața locului nu au fost rănite, ci au suferit atacuri de panică."
+      ]
+    },
+    {
+      "claim": "Cele două persoane rănite au fost transportate la spital pentru investigații medicale.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0753"
+      ],
+      "video_ids": [
+        "vid_00448"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Cele două persoane rănite au fost transportate la spital pentru investigații medicale."
+      ]
+    },
+    {
+      "claim": "Centrul aerian de la Torehon din Spania a ordonat ridicarea două aeronave britanici Eurofighter Typhoon din servicii de obită poliție aeriană întărită de la baza 86 aeriană Borcea.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0560"
+      ],
+      "video_ids": [
+        "vid_00592"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Centrul aerian de la Torehon din Spania a ordonat ridicarea două aeronave britanici Eurofighter Typhoon din servicii de obită poliție aeriană întărită de la baza 86 aeriană Borcea."
+      ]
+    },
+    {
+      "claim": "Consulul General al Federației Ruse la Constanța a fost declarat persoana non grata.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0753"
+      ],
+      "video_ids": [
+        "vid_01249"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Consulul General al Federației Ruse la Constanța a fost declarat persoana non grata."
+      ]
+    },
+    {
+      "claim": "Costurile pentru a doborî o dronă folosind o mitralieră pot fi de câteva sute de dolari.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0071"
+      ],
+      "video_ids": [
+        "vid_00871"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Costurile pentru a doborî o dronă folosind o mitralieră pot fi de câteva sute de dolari."
+      ]
+    },
+    {
+      "claim": "Cârpa de pe blatul de la bucătărie nu s-a mișcat din loc.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0842"
+      ],
+      "video_ids": [
+        "vid_00960"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Cârpa de pe blatul de la bucătărie nu s-a mișcat din loc."
+      ]
+    },
+    {
+      "claim": "Călin Georgescu a fost intervievat la Tuca.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0699"
+      ],
+      "video_ids": [
+        "vid_01075"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Călin Georgescu a fost intervievat la Tuca."
+      ]
+    },
+    {
+      "claim": "Distanța de la malul ucrainean până la locul unde a căzut drona în Galați este de 14 km.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0137"
+      ],
+      "video_ids": [
+        "vid_00179"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Distanța de la malul ucrainean până la locul unde a căzut drona în Galați este de 14 km."
+      ]
+    },
+    {
+      "claim": "Doborârea unei drone din avion necesită asigurarea faptului că traiectoria rachetei nu atinge o casă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0157"
+      ],
+      "video_ids": [
+        "vid_01842"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Doborârea unei drone din avion necesită asigurarea faptului că traiectoria rachetei nu atinge o casă."
+      ]
+    },
+    {
+      "claim": "Doi cetățeni români au fost răniți într-un incident în noaptea trecută.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0753"
+      ],
+      "video_ids": [
+        "vid_01249"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Doi cetățeni români au fost răniți într-un incident în noaptea trecută."
+      ]
+    },
+    {
+      "claim": "Două aeronave F-16 ale Forțelor Aeriene Române au urmărit drona.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0942"
+      ],
+      "video_ids": [
+        "vid_00178"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Două aeronave F-16 ale Forțelor Aeriene Române au urmărit drona."
+      ]
+    },
+    {
+      "claim": "Drona a bobuit în zona blocului de sus, unde este mai întunecat.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0263"
+      ],
+      "video_ids": [
+        "vid_00886"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Drona a bobuit în zona blocului de sus, unde este mai întunecat."
+      ]
+    },
+    {
+      "claim": "Drona a fost amendată pentru deranjarea ordinii publice.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0275"
+      ],
+      "video_ids": [
+        "vid_00197"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Drona a fost amendată pentru deranjarea ordinii publice."
+      ]
+    },
+    {
+      "claim": "Drona era în Zodia Gemeni.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0275"
+      ],
+      "video_ids": [
+        "vid_00197"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Drona era în Zodia Gemeni."
+      ]
+    },
+    {
+      "claim": "Drone și obiecte zburătoare au intrat în spațiul aerian românesc din zona de conflict.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0913"
+      ],
+      "video_ids": [
+        "vid_00446"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Drone și obiecte zburătoare au intrat în spațiul aerian românesc din zona de conflict."
+      ]
+    },
+    {
+      "claim": "Dronele au fost auzite de-a lungul ultimilor patru ani.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0928"
+      ],
+      "video_ids": [
+        "vid_01852"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Dronele au fost auzite de-a lungul ultimilor patru ani."
+      ]
+    },
+    {
+      "claim": "Dronele nu s-au ajuns niciodată în locația menționată.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0928"
+      ],
+      "video_ids": [
+        "vid_01852"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Dronele nu s-au ajuns niciodată în locația menționată."
+      ]
+    },
+    {
+      "claim": "Dronele ucrainene vin ca atac sau ca o ripostă la invazia lui Putin.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0428"
+      ],
+      "video_ids": [
+        "vid_00559"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Dronele ucrainene vin ca atac sau ca o ripostă la invazia lui Putin."
+      ]
+    },
+    {
+      "claim": "Echipa de pirotehnici este prezentă la locul incidentului.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0152"
+      ],
+      "video_ids": [
+        "vid_00421"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Echipa de pirotehnici este prezentă la locul incidentului."
+      ]
+    },
+    {
+      "claim": "Echipele care au fost în teren au oferit claritate privind apartenența dronei.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0282"
+      ],
+      "video_ids": [
+        "vid_00613"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Echipele care au fost în teren au oferit claritate privind apartenența dronei."
+      ]
+    },
+    {
+      "claim": "Evacuarea vizează 110 case.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0445"
+      ],
+      "video_ids": [
+        "vid_00541"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Evacuarea vizează 110 case."
+      ]
+    },
+    {
+      "claim": "Există antene în zona blocului respectiv.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0263"
+      ],
+      "video_ids": [
+        "vid_00886"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Există antene în zona blocului respectiv."
+      ]
+    },
+    {
+      "claim": "Există clipuri pe internet cu soldați din armata Ucrainei care doboresc drone folosind o mitralieră grea montată pe o camionetă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0071"
+      ],
+      "video_ids": [
+        "vid_00871"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Există clipuri pe internet cu soldați din armata Ucrainei care doboresc drone folosind o mitralieră grea montată pe o camionetă."
+      ]
+    },
+    {
+      "claim": "Există discuții în permanență între Ministerul Apărării și Administrația Prezidențială.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0148"
+      ],
+      "video_ids": [
+        "vid_00426"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Există discuții în permanență între Ministerul Apărării și Administrația Prezidențială."
+      ]
+    },
+    {
+      "claim": "Există mitraliere grele specifice care se montează pe elicoptere.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0071"
+      ],
+      "video_ids": [
+        "vid_00871"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Există mitraliere grele specifice care se montează pe elicoptere."
+      ]
+    },
+    {
+      "claim": "Există persoane din România care susțin că drona este ucraineană.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0428"
+      ],
+      "video_ids": [
+        "vid_00559"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Există persoane din România care susțin că drona este ucraineană."
+      ]
+    },
+    {
+      "claim": "Există profile false pe Facebook care promovează propaganda că drona era ucraineană.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0727"
+      ],
+      "video_ids": [
+        "vid_00163"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Există profile false pe Facebook care promovează propaganda că drona era ucraineană."
+      ]
+    },
+    {
+      "claim": "Fermieri din Ucraina doboresc drone folosind pușci cu alice.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0071"
+      ],
+      "video_ids": [
+        "vid_00871"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Fermieri din Ucraina doboresc drone folosind pușci cu alice."
+      ]
+    },
+    {
+      "claim": "Geamul de deasupra caloriferului este intact.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0842"
+      ],
+      "video_ids": [
+        "vid_00960"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Geamul de deasupra caloriferului este intact."
+      ]
+    },
+    {
+      "claim": "Granița României este granița Uniunii Europene.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0828"
+      ],
+      "video_ids": [
+        "vid_00629"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Granița României este granița Uniunii Europene."
+      ]
+    },
+    {
+      "claim": "Impactul s-a produs la ora 1 și 57 de minute.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0196"
+      ],
+      "video_ids": [
+        "vid_01517"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Impactul s-a produs la ora 1 și 57 de minute."
+      ]
+    },
+    {
+      "claim": "Informația despre drona provine din surse ale direcțiilor generale de informații ale armatei.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0647"
+      ],
+      "video_ids": [
+        "vid_01845"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Informația despre drona provine din surse ale direcțiilor generale de informații ale armatei."
+      ]
+    },
+    {
+      "claim": "La ora 7, drona era încă în aer și a trecut pe lângă pe cuci.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0851"
+      ],
+      "video_ids": [
+        "vid_00975"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "La ora 7, drona era încă în aer și a trecut pe lângă pe cuci."
+      ]
+    },
+    {
+      "claim": "Localitatea Reni a făcut parte din România în perioada interbelică.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0913"
+      ],
+      "video_ids": [
+        "vid_00446"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Localitatea Reni a făcut parte din România în perioada interbelică."
+      ]
+    },
+    {
+      "claim": "Martorii au auzit un zgomot puternic înainte ca aparatul să cadă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0483"
+      ],
+      "video_ids": [
+        "vid_01175"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Martorii au auzit un zgomot puternic înainte ca aparatul să cadă."
+      ]
+    },
+    {
+      "claim": "Ministerul Apărării a analizat drona.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0428"
+      ],
+      "video_ids": [
+        "vid_00559"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Ministerul Apărării a analizat drona."
+      ]
+    },
+    {
+      "claim": "Ministrul Apărării a declarat că proiectele pe programul SAFE au mers mai departe.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0913"
+      ],
+      "video_ids": [
+        "vid_00446"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Ministrul Apărării a declarat că proiectele pe programul SAFE au mers mai departe."
+      ]
+    },
+    {
+      "claim": "Ministrul Apărării a făcut o intervenție în legătură cu incidentul din Galați.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0913"
+      ],
+      "video_ids": [
+        "vid_00446"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Ministrul Apărării a făcut o intervenție în legătură cu incidentul din Galați."
+      ]
+    },
+    {
+      "claim": "Moscova a răspuns că va lua măsuri de plan diplomatic.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0936"
+      ],
+      "video_ids": [
+        "vid_00910"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Moscova a răspuns că va lua măsuri de plan diplomatic."
+      ]
+    },
+    {
+      "claim": "Nici o piatră nu a atins ținta în cazul sistemului Republicii Moldova.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0010"
+      ],
+      "video_ids": [
+        "vid_00439"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Nici o piatră nu a atins ținta în cazul sistemului Republicii Moldova."
+      ]
+    },
+    {
+      "claim": "Nicușor Dan a anunțat că va lua măsuri dure împotriva Federației Ruse.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0936"
+      ],
+      "video_ids": [
+        "vid_00910"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Nicușor Dan a anunțat că va lua măsuri dure împotriva Federației Ruse."
+      ]
+    },
+    {
+      "claim": "Nicușor a spus că rușii încă vin.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0332"
+      ],
+      "video_ids": [
+        "vid_00346"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Nicușor a spus că rușii încă vin."
+      ]
+    },
+    {
+      "claim": "O anexă gospodărească a fost avariată.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0629"
+      ],
+      "video_ids": [
+        "vid_01036"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "O anexă gospodărească a fost avariată."
+      ]
+    },
+    {
+      "claim": "O persoană (prietena vorbitorului) a trăit în Irak în timpul a trei războaie.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0124"
+      ],
+      "video_ids": [
+        "vid_01686"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "O persoană (prietena vorbitorului) a trăit în Irak în timpul a trei războaie."
+      ]
+    },
+    {
+      "claim": "Obiectele plasate pe calorifer sunt intacte și nemișcate.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0842"
+      ],
+      "video_ids": [
+        "vid_00960"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Obiectele plasate pe calorifer sunt intacte și nemișcate."
+      ]
+    },
+    {
+      "claim": "Ora bubuiturii a fost în jurul orei 1.52 sau 2.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0648"
+      ],
+      "video_ids": [
+        "vid_01784"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Ora bubuiturii a fost în jurul orei 1.52 sau 2."
+      ]
+    },
+    {
+      "claim": "Orașul Galați este survolat de avioane și elicoptere ale armatei.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0697"
+      ],
+      "video_ids": [
+        "vid_00343"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Orașul Galați este survolat de avioane și elicoptere ale armatei."
+      ]
+    },
+    {
+      "claim": "Pe drona identificată apărea inscripția",
+      "frequency": 1,
+      "accounts": [
+        "acct_0137"
+      ],
+      "video_ids": [
+        "vid_00179"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Pe drona identificată apărea inscripția"
+      ]
+    },
+    {
+      "claim": "Persoana numită 'bogata' este solicitată să iasă afară.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0153"
+      ],
+      "video_ids": [
+        "vid_00156"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Persoana numită 'bogata' este solicitată să iasă afară."
+      ]
+    },
+    {
+      "claim": "Persoana vorbitoare a primit alert la Galație.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0922"
+      ],
+      "video_ids": [
+        "vid_00676"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Persoana vorbitoare a primit alert la Galație."
+      ]
+    },
+    {
+      "claim": "Persoana vorbitoare nu a văzut evenimentul decât după două minute.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0922"
+      ],
+      "video_ids": [
+        "vid_00676"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Persoana vorbitoare nu a văzut evenimentul decât după două minute."
+      ]
+    },
+    {
+      "claim": "Persoana vorbitoare se afla în direct în momentul evenimentului.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0922"
+      ],
+      "video_ids": [
+        "vid_00676"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Persoana vorbitoare se afla în direct în momentul evenimentului."
+      ]
+    },
+    {
+      "claim": "Persoanele care răspund au fost mărinicioase.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0597"
+      ],
+      "video_ids": [
+        "vid_01344"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Persoanele care răspund au fost mărinicioase."
+      ]
+    },
+    {
+      "claim": "Persoanele din dialog intenționează să plece într-un ceas.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0153"
+      ],
+      "video_ids": [
+        "vid_00156"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Persoanele din dialog intenționează să plece într-un ceas."
+      ]
+    },
+    {
+      "claim": "Persoanele implicate nu au vrut să plece din Palatul Coltroceni.",
+      "frequency": 1,
+      "accounts": [
+        "acct_1054"
+      ],
+      "video_ids": [
+        "vid_01754"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Persoanele implicate nu au vrut să plece din Palatul Coltroceni."
+      ]
+    },
+    {
+      "claim": "Piloții români nu au tras.",
+      "frequency": 1,
+      "accounts": [
+        "acct_1046"
+      ],
+      "video_ids": [
+        "vid_01550"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Piloții români nu au tras."
+      ]
+    },
+    {
+      "claim": "Poncherii au ajuns într-un anumit loc.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0101"
+      ],
+      "video_ids": [
+        "vid_00162"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Poncherii au ajuns într-un anumit loc."
+      ]
+    },
+    {
+      "claim": "Profesorul Filu a ajutat vorbitorul.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0805"
+      ],
+      "video_ids": [
+        "vid_00695"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Profesorul Filu a ajutat vorbitorul."
+      ]
+    },
+    {
+      "claim": "Prăbușirea dronei a provocat un incendiu la nivelul unui apartament situat la etajul 10.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0753"
+      ],
+      "video_ids": [
+        "vid_00448"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Prăbușirea dronei a provocat un incendiu la nivelul unui apartament situat la etajul 10."
+      ]
+    },
+    {
+      "claim": "România a ridicat două avioane de vânătoare F-6 pentru a urmări drona.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0727"
+      ],
+      "video_ids": [
+        "vid_00163"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "România a ridicat două avioane de vânătoare F-6 pentru a urmări drona."
+      ]
+    },
+    {
+      "claim": "România este prezentă și relevantă în cadrul alianței.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0148"
+      ],
+      "video_ids": [
+        "vid_00426"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "România este prezentă și relevantă în cadrul alianței."
+      ]
+    },
+    {
+      "claim": "România nu a emis semnale privind dizlocarea trupelor NATO în Ucraina după atacurile cu drone.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0137"
+      ],
+      "video_ids": [
+        "vid_00179"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "România nu a emis semnale privind dizlocarea trupelor NATO în Ucraina după atacurile cu drone."
+      ]
+    },
+    {
+      "claim": "România trebuie să ia o distribuție dacă sunt victime.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0409"
+      ],
+      "video_ids": [
+        "vid_00237"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "România trebuie să ia o distribuție dacă sunt victime."
+      ]
+    },
+    {
+      "claim": "România va achiziționa sisteme anti-aeriene de ultimă generație din India.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0010"
+      ],
+      "video_ids": [
+        "vid_00439"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "România va achiziționa sisteme anti-aeriene de ultimă generație din India."
+      ]
+    },
+    {
+      "claim": "Rusia bombardează de 2 ani de zile la sute de metri de granița României.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0828"
+      ],
+      "video_ids": [
+        "vid_00629"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Rusia bombardează de 2 ani de zile la sute de metri de granița României."
+      ]
+    },
+    {
+      "claim": "Rusia duce un război de agresiune împotriva Ucrainei de mai bine de patru ani.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0753"
+      ],
+      "video_ids": [
+        "vid_01249"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Rusia duce un război de agresiune împotriva Ucrainei de mai bine de patru ani."
+      ]
+    },
+    {
+      "claim": "Rusia intensifică operațiile împotriva infrastructurilor ucrainene aproape de râul Dunăre.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0966"
+      ],
+      "video_ids": [
+        "vid_00895"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Rusia intensifică operațiile împotriva infrastructurilor ucrainene aproape de râul Dunăre."
+      ]
+    },
+    {
+      "claim": "Rușii au declarat că anumite posturi media (precizat Antena 3) nu au nicio treabă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0409"
+      ],
+      "video_ids": [
+        "vid_00237"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Rușii au declarat că anumite posturi media (precizat Antena 3) nu au nicio treabă."
+      ]
+    },
+    {
+      "claim": "S-a auzit o bubuitură în zona Basic S.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0327"
+      ],
+      "video_ids": [
+        "vid_01589"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "S-a auzit o bubuitură în zona Basic S."
+      ]
+    },
+    {
+      "claim": "S-a avut o discuție ieri cu Marco Rute, secretarul general al NATO.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0148"
+      ],
+      "video_ids": [
+        "vid_00426"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "S-a avut o discuție ieri cu Marco Rute, secretarul general al NATO."
+      ]
+    },
+    {
+      "claim": "S-a avut o discuție ieri cu Ministrul Apărării din Spania.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0148"
+      ],
+      "video_ids": [
+        "vid_00426"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "S-a avut o discuție ieri cu Ministrul Apărării din Spania."
+      ]
+    },
+    {
+      "claim": "S-a căzut o drogă la blocul Lugăina, în zona Ecosal.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0597"
+      ],
+      "video_ids": [
+        "vid_01344"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "S-a căzut o drogă la blocul Lugăina, în zona Ecosal."
+      ]
+    },
+    {
+      "claim": "S-a făcut război mondial în cauza la TBEA.",
+      "frequency": 1,
+      "accounts": [
+        "acct_1054"
+      ],
+      "video_ids": [
+        "vid_01754"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "S-a făcut război mondial în cauza la TBEA."
+      ]
+    },
+    {
+      "claim": "S-a solicitat evacuarea mai multor locatari în Galați.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0936"
+      ],
+      "video_ids": [
+        "vid_00910"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "S-a solicitat evacuarea mai multor locatari în Galați."
+      ]
+    },
+    {
+      "claim": "Simeon a făcut o declarație referitoare la competența statului în dărâmarea dronelor.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0699"
+      ],
+      "video_ids": [
+        "vid_01075"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Simeon a făcut o declarație referitoare la competența statului în dărâmarea dronelor."
+      ]
+    },
+    {
+      "claim": "Sistemele Gepard există.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0071"
+      ],
+      "video_ids": [
+        "vid_00871"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Sistemele Gepard există."
+      ]
+    },
+    {
+      "claim": "Sistemele antiaeriene Oerlikon există.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0071"
+      ],
+      "video_ids": [
+        "vid_00871"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Sistemele antiaeriene Oerlikon există."
+      ]
+    },
+    {
+      "claim": "Sistemele de apărare aeriană cu bază la sol au fost trecute în poziție de trageri.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0560"
+      ],
+      "video_ids": [
+        "vid_00592"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Sistemele de apărare aeriană cu bază la sol au fost trecute în poziție de trageri."
+      ]
+    },
+    {
+      "claim": "Sistemul antirachetă este fecioară.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0275"
+      ],
+      "video_ids": [
+        "vid_00197"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Sistemul antirachetă este fecioară."
+      ]
+    },
+    {
+      "claim": "Subofițerul se uita pe filmare când drona a făcut lumină.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0275"
+      ],
+      "video_ids": [
+        "vid_00197"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Subofițerul se uita pe filmare când drona a făcut lumină."
+      ]
+    },
+    {
+      "claim": "Tragerea rachetelor din teritoriul românesc către teritoriul ucrainean este restricționată de condiții specifice.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0157"
+      ],
+      "video_ids": [
+        "vid_01842"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Tragerea rachetelor din teritoriul românesc către teritoriul ucrainean este restricționată de condiții specifice."
+      ]
+    },
+    {
+      "claim": "Traiectoria dronei este cunoscută.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0753"
+      ],
+      "video_ids": [
+        "vid_01249"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Traiectoria dronei este cunoscută."
+      ]
+    },
+    {
+      "claim": "Traiectoriile dronelor s-au modificat după ce au fost lovite.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0453"
+      ],
+      "video_ids": [
+        "vid_00679"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Traiectoriile dronelor s-au modificat după ce au fost lovite."
+      ]
+    },
+    {
+      "claim": "Ucraina împărtășează România în această situație.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0954"
+      ],
+      "video_ids": [
+        "vid_01602"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Ucraina împărtășează România în această situație."
+      ]
+    },
+    {
+      "claim": "Un elicopter IAR-330 a urmărit drona.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0942"
+      ],
+      "video_ids": [
+        "vid_00178"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Un elicopter IAR-330 a urmărit drona."
+      ]
+    },
+    {
+      "claim": "Un incident grav a avut loc astăzi, 25 aprilie.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0560"
+      ],
+      "video_ids": [
+        "vid_00592"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Un incident grav a avut loc astăzi, 25 aprilie."
+      ]
+    },
+    {
+      "claim": "Un număr de zeci de drone au atacat românii care locuiesc în localitatea Reni.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0913"
+      ],
+      "video_ids": [
+        "vid_00446"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Un număr de zeci de drone au atacat românii care locuiesc în localitatea Reni."
+      ]
+    },
+    {
+      "claim": "Un stâlp de electricitate a fost avariat.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0629"
+      ],
+      "video_ids": [
+        "vid_01036"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Un stâlp de electricitate a fost avariat."
+      ]
+    },
+    {
+      "claim": "Una dintre drone a fost lovită probabil deasupra orașului Reni.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0453"
+      ],
+      "video_ids": [
+        "vid_00679"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Una dintre drone a fost lovită probabil deasupra orașului Reni."
+      ]
+    },
+    {
+      "claim": "Ușa de geam de la balcon este intactă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0842"
+      ],
+      "video_ids": [
+        "vid_00960"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Ușa de geam de la balcon este intactă."
+      ]
+    },
+    {
+      "claim": "Ușile din casa vorbitorului sunt fabricate din sticlă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0124"
+      ],
+      "video_ids": [
+        "vid_01686"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Ușile din casa vorbitorului sunt fabricate din sticlă."
+      ]
+    },
+    {
+      "claim": "În bubui există o casă.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0327"
+      ],
+      "video_ids": [
+        "vid_01589"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "În bubui există o casă."
+      ]
+    },
+    {
+      "claim": "În bubui există un apartament.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0327"
+      ],
+      "video_ids": [
+        "vid_01589"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "În bubui există un apartament."
+      ]
+    },
+    {
+      "claim": "În casa speakerului se aflau soțul și bunicul.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0928"
+      ],
+      "video_ids": [
+        "vid_01852"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "În casa speakerului se aflau soțul și bunicul."
+      ]
+    },
+    {
+      "claim": "Șeful statului a declarat că a trimis un mesaj Rusiei să presească urgent România cu toate dispozitivele pe care le au.",
+      "frequency": 1,
+      "accounts": [
+        "acct_0936"
+      ],
+      "video_ids": [
+        "vid_00910"
+      ],
+      "n_mentions": 1,
+      "variants": [
+        "Șeful statului a declarat că a trimis un mesaj Rusiei să presească urgent România cu toate dispozitivele pe care le au."
+      ]
+    }
+  ],
+  "per_video": [
+    {
+      "video_id": "vid_00895",
+      "user": "acct_0966",
+      "url": "https://www.tiktok.com/@acct_0966/video/vid_00895",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 02:36:45",
+      "claims": [
+        "Un dron de atac rus a impactat un edificiu rezidențial în Galația, în România.",
+        "Impactul dronului a provocat o explozie mare și un incendiu în unul dintre pisoanele superioare ale edificiului.",
+        "Rusia intensifică operațiile împotriva infrastructurilor ucrainene aproape de râul Dunăre.",
+        "Echipe de intervenție au evacuat zona incidentului.",
+        "Autoritățile investighează originea exactă a dronului și amploarea incidentului.",
+        "România este un membru oficial al NATO."
+      ]
+    },
+    {
+      "video_id": "vid_01121",
+      "user": "acct_0709",
+      "url": "https://www.tiktok.com/@acct_0709/video/vid_01121",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 06:07:12",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00162",
+      "user": "acct_0101",
+      "url": "https://www.tiktok.com/@acct_0101/video/vid_00162",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 08:48:50",
+      "claims": [
+        "Poncherii au ajuns într-un anumit loc."
+      ]
+    },
+    {
+      "video_id": "vid_01175",
+      "user": "acct_0483",
+      "url": "https://www.tiktok.com/@acct_0483/video/vid_01175",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 12:01:04",
+      "claims": [
+        "O dronă s-a prăbușit în Galați.",
+        "Martorii au auzit un zgomot puternic înainte ca aparatul să cadă.",
+        "Autoritățile au început verificările privind incidentul."
+      ]
+    },
+    {
+      "video_id": "vid_00975",
+      "user": "acct_0851",
+      "url": "https://www.tiktok.com/@acct_0851/video/vid_00975",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-24 10:30:00",
+      "claims": [
+        "Ministerul Apărării a ridicat două avioane F-16 și un elicopter în această dimineață.",
+        "Radarele au surprins o dronă inițial în Republica Moldova.",
+        "Drona a fost detectată ulterior deasupra județului Galați.",
+        "Autoritățile au emis un mesaj ro-alert.",
+        "Ro-alertul a venit la ora 6 și 12 minute.",
+        "La ora 7, drona era încă în aer și a trecut pe lângă pe cuci.",
+        "Au fost 5 apeluri la 112 din zona Matca."
+      ]
+    },
+    {
+      "video_id": "vid_00864",
+      "user": "acct_0119",
+      "url": "https://www.tiktok.com/@acct_0119/video/vid_00864",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 07:47:02",
+      "claims": [
+        "O explozie a zguduit un bloc cu 10 etaje din Galați.",
+        "Blocul afectat de explozie se află în municipiul Galați."
+      ]
+    },
+    {
+      "video_id": "vid_01573",
+      "user": "acct_0269",
+      "url": "https://www.tiktok.com/@acct_0269/video/vid_01573",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 13:30:44",
+      "claims": [
+        "Persoanele au fost primite de la Ecosal.",
+        "Oborona a căzut într-un anumit loc."
+      ]
+    },
+    {
+      "video_id": "vid_01227",
+      "user": "acct_1027",
+      "url": "https://www.tiktok.com/@acct_1027/video/vid_01227",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 08:51:11",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01255",
+      "user": "acct_0196",
+      "url": "https://www.tiktok.com/@acct_0196/video/vid_01255",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-20 11:12:54",
+      "claims": [
+        "O dronă a fost detectată în spațiul aerian românesc în apropiere de municipiul Galați.",
+        "Drona a căzut într-o zonă nepopulată din județul Tulcea.",
+        "Trei aeronave au fost dedicate de la sol pentru monitorizarea situației.",
+        "Populația din zona a fost avertizată printr-un mesaj ro-alert.",
+        "Ministerul Apărării a anunțat că au fost găsite fragmentele de dronă care au fost prăbușite la aproximativ 4 km de localitatea Grindu, din județul Tulcea.",
+        "Drona nu avea o încărcătură explozivă."
+      ]
+    },
+    {
+      "video_id": "vid_00886",
+      "user": "acct_0263",
+      "url": "https://www.tiktok.com/@acct_0263/video/vid_00886",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 14:43:00",
+      "claims": [
+        "Drona a bobuit în zona blocului de sus, unde este mai întunecat.",
+        "Există antene în zona blocului respectiv."
+      ]
+    },
+    {
+      "video_id": "vid_00949",
+      "user": "acct_0247",
+      "url": "https://www.tiktok.com/@acct_0247/video/vid_00949",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 18:57:34",
+      "claims": [
+        "Drona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.",
+        "Piloții români au avut 4 minute să doboare drona.",
+        "Drona care a lovit blocul de locuințe din Galața este de tip Geran-2.",
+        "Geran-2 este varianta adaptată a dronei iraniene Shahed-136.",
+        "Shahed-136 este o armă kamikaze folosită pe scară largă de Rusia în războiul din Ucraina.",
+        "Geran-2 este propulsată de un motor cu elice care produce un sunet apropiat de cel al unei motociclete."
+      ]
+    },
+    {
+      "video_id": "vid_00594",
+      "user": "acct_0367",
+      "url": "https://www.tiktok.com/@acct_0367/video/vid_00594",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 00:37:20",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01573",
+      "user": "acct_0269",
+      "url": "https://www.tiktok.com/@acct_0269/video/vid_01573",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 13:30:44",
+      "claims": [
+        "Persoanele au fost primite de la Ecosal.",
+        "Oborona a căzut într-un anumit loc."
+      ]
+    },
+    {
+      "video_id": "vid_01411",
+      "user": "acct_1029",
+      "url": "https://www.tiktok.com/@acct_1029/video/vid_01411",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-16 14:04:34",
+      "claims": [
+        "Sistemele de supraveghere ale Ministerului Apărării au detectat o țintă aeriană în județul Galați la ora 4:44.",
+        "Ținta aeriană a intrat în spațiul aerian românesc dinspre Republica Moldova.",
+        "Droana se afla la aproximativ 24 de kilometri în nord de Galați.",
+        "Două avioane de luptă F-18 spaniole aflate în aer au primit ordin să intervină.",
+        "O aeronavă F-18 a Forțelor Aeriene și Spațiale Spaniole din Serviciul de Luptă Poliție Aeriană a realizat contact radar cu ținta."
+      ]
+    },
+    {
+      "video_id": "vid_00448",
+      "user": "acct_0753",
+      "url": "https://www.tiktok.com/@acct_0753/video/vid_00448",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 14:01:13",
+      "claims": [
+        "O dronă s-a prăbușit pe acoperișul unui imobil de locuințe.",
+        "Prăbușirea dronei a provocat un incendiu la nivelul unui apartament situat la etajul 10.",
+        "Două persoane au suferit răni după incident.",
+        "Cele două persoane rănite au fost transportate la spital pentru investigații medicale.",
+        "Alte două persoane au avut nevoie de asistență medicală la fața locului.",
+        "Cele două persoane care au primit asistență la fața locului nu au fost rănite, ci au suferit atacuri de panică."
+      ]
+    },
+    {
+      "video_id": "vid_00294",
+      "user": "acct_0021",
+      "url": "https://www.tiktok.com/@acct_0021/video/vid_00294",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 05:59:52",
+      "claims": [
+        "O dronă rusească a intrat în spațiul aerian al României.",
+        "Drona s-a prăbușit într-un cartier din municipiul Galați.",
+        "Aparatul de zbor conține încărcătură explosivă.",
+        "Peste 200 de locuitori din zona au fost evacuați.",
+        "Nu s-au înregistrat victime după prăbușirea aparatului de zbor.",
+        "Există pagube materiale în urma prăbușirii dronei.",
+        "Este instipuit un perimetru de siguranță în zonă de către poliție și jandarmerie."
+      ]
+    },
+    {
+      "video_id": "vid_00156",
+      "user": "acct_0153",
+      "url": "https://www.tiktok.com/@acct_0153/video/vid_00156",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 12:30:02",
+      "claims": [
+        "Persoana numită 'bogata' este solicitată să iasă afară.",
+        "Persoanele din dialog intenționează să plece într-un ceas."
+      ]
+    },
+    {
+      "video_id": "vid_00320",
+      "user": "acct_0841",
+      "url": "https://www.tiktok.com/@acct_0841/video/vid_00320",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 00:02:19",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00179",
+      "user": "acct_0137",
+      "url": "https://www.tiktok.com/@acct_0137/video/vid_00179",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 14:14:15",
+      "claims": [
+        "Fragmentele găsite în Galați aparțin unei drone de tip Shahed.",
+        "Pe drona identificată apărea inscripția",
+        "Distanța de la malul ucrainean până la locul unde a căzut drona în Galați este de 14 km.",
+        "România nu a emis semnale privind dizlocarea trupelor NATO în Ucraina după atacurile cu drone."
+      ]
+    },
+    {
+      "video_id": "vid_00676",
+      "user": "acct_0922",
+      "url": "https://www.tiktok.com/@acct_0922/video/vid_00676",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 00:50:59",
+      "claims": [
+        "S-a emis o alertă la Brăila.",
+        "Evenimentul din Galați s-a întâmplat la 5 minute după alerta de la Brăila.",
+        "Persoanele din Brăila au primit instrucțiuni să stea 90 de minute în casă.",
+        "Persoanele din Galați au primit alertă.",
+        "Persoanele din Brăila au primit alertă.",
+        "Instrucțiunea primită prin alertă era să nu stea oamenii în casă, ci în stări civile amenajate sau în beci."
+      ]
+    },
+    {
+      "video_id": "vid_00320",
+      "user": "acct_0841",
+      "url": "https://www.tiktok.com/@acct_0841/video/vid_00320",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 00:02:19",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00439",
+      "user": "acct_0010",
+      "url": "https://www.tiktok.com/@acct_0010/video/vid_00439",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 14:48:59",
+      "claims": [
+        "Rusia a atacat seara.",
+        "România va achiziționa sisteme anti-aeriene de ultimă generație din India.",
+        "Republica Moldova a tras în dronă.",
+        "Sistemul Republicii Moldova împotriva dronelor a funcționat.",
+        "Nici o piatră nu a atins ținta în cazul sistemului Republicii Moldova."
+      ]
+    },
+    {
+      "video_id": "vid_01694",
+      "user": "acct_0444",
+      "url": "https://www.tiktok.com/@acct_0444/video/vid_01694",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 17:56:43",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01852",
+      "user": "acct_0928",
+      "url": "https://www.tiktok.com/@acct_0928/video/vid_01852",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 12:16:31",
+      "claims": [
+        "Dronele au fost auzite de-a lungul ultimilor patru ani.",
+        "Dronele nu s-au ajuns niciodată în locația menționată.",
+        "În casa speakerului se aflau soțul și bunicul."
+      ]
+    },
+    {
+      "video_id": "vid_01517",
+      "user": "acct_0196",
+      "url": "https://www.tiktok.com/@acct_0196/video/vid_01517",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 10:51:22",
+      "claims": [
+        "O dronă rusească a căzut pe un bloc cu 10 etaje din centrul orașului Galați.",
+        "Impactul dronei a fost urmat de o explozie puternică și de un incendiu.",
+        "10 de oameni au fugit speriați din locuințe după impactul.",
+        "Doi locatari de la etajul superior au ajuns la spital cu arsuri.",
+        "Incidentul este cel mai grav de acest fel petrecut în țară de la începutul războiului din Ucraina.",
+        "Oamenii au primit ro-alert pe telefoane cu câteva minute înainte ca drona să lovească blocul.",
+        "Impactul s-a produs la ora 1 și 57 de minute."
+      ]
+    },
+    {
+      "video_id": "vid_01344",
+      "user": "acct_0597",
+      "url": "https://www.tiktok.com/@acct_0597/video/vid_01344",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 16:51:03",
+      "claims": [
+        "S-a căzut o drogă la blocul Lugăina, în zona Ecosal.",
+        "Persoanele care răspund au fost mărinicioase."
+      ]
+    },
+    {
+      "video_id": "vid_00599",
+      "user": "acct_0247",
+      "url": "https://www.tiktok.com/@acct_0247/video/vid_00599",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 17:36:44",
+      "claims": [
+        "O dronă cu încărcătură explozivă s-a prăbușit într-un oraș din România pentru prima dată de la începutul conflictului din Ucraina.",
+        "Drona s-a prăbușit în orașul Galați.",
+        "Fragmente din drona au lovit o anexă și un stâlp de electricitate.",
+        "O altă dronă a căzut în județul Tulcea într-un perimetru nelocuit.",
+        "Drona s-a prăbușit în cartierul Bariera Traian din Galați.",
+        "Radarele Ministerului Apărării au detectat dronele rusești în apropierea graniței, în dreptul județului Tulcea, la ora 2."
+      ]
+    },
+    {
+      "video_id": "vid_01576",
+      "user": "acct_0433",
+      "url": "https://www.tiktok.com/@acct_0433/video/vid_01576",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 14:40:04",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01650",
+      "user": "acct_0392",
+      "url": "https://www.tiktok.com/@acct_0392/video/vid_01650",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 05:35:02",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00178",
+      "user": "acct_0942",
+      "url": "https://www.tiktok.com/@acct_0942/video/vid_00178",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 08:04:22",
+      "claims": [
+        "O dronă rusească a căzut pe un bloc din centru Galațiului.",
+        "Drona a lovit un bloc de 10 etaje din Galați.",
+        "Lovitura dronei a provocat un incendiu.",
+        "Două persoane au fost ușor rănite.",
+        "Aproximativ 70 de locatari au fost evacuați.",
+        "Radarele armate au detectat drona la intrarea în spațiul aerian național.",
+        "Două aeronave F-16 ale Forțelor Aeriene Române au urmărit drona.",
+        "Un elicopter IAR-330 a urmărit drona."
+      ]
+    },
+    {
+      "video_id": "vid_00715",
+      "user": "acct_0217",
+      "url": "https://www.tiktok.com/@acct_0217/video/vid_00715",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-14 09:29:10",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00125",
+      "user": "acct_0482",
+      "url": "https://www.tiktok.com/@acct_0482/video/vid_00125",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 12:38:29",
+      "claims": [
+        "Noaptea trecută, Galațiul a fost zguduit de explozii și foc.",
+        "Oamenii din Galați au fugit în întuneric după explozii."
+      ]
+    },
+    {
+      "video_id": "vid_01842",
+      "user": "acct_0157",
+      "url": "https://www.tiktok.com/@acct_0157/video/vid_01842",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-31 21:05:28",
+      "claims": [
+        "Doborârea unei drone din avion necesită asigurarea faptului că traiectoria rachetei nu atinge o casă.",
+        "Tragerea rachetelor din teritoriul românesc către teritoriul ucrainean este restricționată de condiții specifice."
+      ]
+    },
+    {
+      "video_id": "vid_00697",
+      "user": "acct_0426",
+      "url": "https://www.tiktok.com/@acct_0426/video/vid_00697",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2025-02-13 07:55:07",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01828",
+      "user": "acct_0051",
+      "url": "https://www.tiktok.com/@acct_0051/video/vid_01828",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-30 14:55:38",
+      "claims": [
+        "Diferența dintre drona Gerbera și Geran 2 este de 45 de kilograme de explozibil.",
+        "Incărcătura explozibilă a dronei din Galați a fost de maxim 5 kilograme.",
+        "Specificațiile tehnice ale dronelor Gerbera includ o încărcătură explozibilă de aproximativ 5 kilograme.",
+        "Dronele Gerbera sunt proiectate din materiale simple pentru a semăna cu Shahed Geran 2 pe radar sau vizual.",
+        "Multe dintre aceste drone folosesc motoare cu piston și combustibil inflamabil.",
+        "Specialiștii de la MAP au declarat că drona este de provenință rusească."
+      ]
+    },
+    {
+      "video_id": "vid_01472",
+      "user": "acct_0470",
+      "url": "https://www.tiktok.com/@acct_0470/video/vid_01472",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 15:59:24",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00154",
+      "user": "acct_0280",
+      "url": "https://www.tiktok.com/@acct_0280/video/vid_00154",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-06-28 02:31:23",
+      "claims": [
+        "O dronă rusească de tip Gerand 2 s-a prăbușit la sfârșitul lunii mai peste acoperișul unui bloc din Galați.",
+        "Prăbușirea dronei a rănit două persoane cu arsuri.",
+        "De la septembrie 2023, Ministerul Apărării a contabilizat peste 50 de drone sau fragmente căzute în România.",
+        "Incidentul din Galați a lovit un bloc dintr-un oraș mare, provocând un incendiu, geamuri sparte și uși smulse.",
+        "Locuitorii au primit un mesaj ro-alert înainte de explozie."
+      ]
+    },
+    {
+      "video_id": "vid_00592",
+      "user": "acct_0560",
+      "url": "https://www.tiktok.com/@acct_0560/video/vid_00592",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 10:53:55",
+      "claims": [
+        "Un incident grav a avut loc astăzi, 25 aprilie.",
+        "O dronă folosită de Federația Rusă împotriva infrastructurii civile din Ucraina a pătruns neautorizat în spațiul aerian național.",
+        "Drona a avariat proprietatea privată și publică.",
+        "Radarele MAP au detectat un atac cu drone al Federației Rusă în jurul orei două dimineața în proximitatea frontierei cu Ucraina la nord de Dunăre.",
+        "Centrul aerian de la Torehon din Spania a ordonat ridicarea două aeronave britanici Eurofighter Typhoon din servicii de obită poliție aeriană întărită de la baza 86 aeriană Borcea.",
+        "Sistemele de apărare aeriană cu bază la sol au fost trecute în poziție de trageri."
+      ]
+    },
+    {
+      "video_id": "vid_01576",
+      "user": "acct_0433",
+      "url": "https://www.tiktok.com/@acct_0433/video/vid_01576",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 14:40:04",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00436",
+      "user": "acct_0703",
+      "url": "https://www.tiktok.com/@acct_0703/video/vid_00436",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 17:18:56",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00617",
+      "user": "acct_0218",
+      "url": "https://www.tiktok.com/@acct_0218/video/vid_00617",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 13:00:01",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01784",
+      "user": "acct_0648",
+      "url": "https://www.tiktok.com/@acct_0648/video/vid_01784",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 12:16:12",
+      "claims": [
+        "A fost o bubuitură foarte puternică în cartierul vorbitorului.",
+        "Ora bubuiturii a fost în jurul orei 1.52 sau 2.",
+        "Cu 30 de minute înainte de bubuitură, a venit o alertă.",
+        "Alerta a comunicat că ceva va cădea de sus și că oamenii trebuie să rămână în casă."
+      ]
+    },
+    {
+      "video_id": "vid_00071",
+      "user": "acct_0442",
+      "url": "https://www.tiktok.com/@acct_0442/video/vid_00071",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 00:53:15",
+      "claims": [
+        "Un dron a lovit într-un apartament.",
+        "Persoane au fost ucite sau rănite în urma loviturii dronului.",
+        "S-a trebuit să se întoarcă acasă din Mazepa.",
+        "A trebuit să existe eliberare în acea locație."
+      ]
+    },
+    {
+      "video_id": "vid_01012",
+      "user": "acct_0336",
+      "url": "https://www.tiktok.com/@acct_0336/video/vid_01012",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-15 08:32:23",
+      "claims": [
+        "Spre deosebire de alte locații, evenimentul a avut loc în județul Galați.",
+        "RoAlert a emis o alertă.",
+        "Alerta indica posibilitatea ca ceva să cadă din cer.",
+        "Alerta prevedea un timp de adăpostire de 90 de minute."
+      ]
+    },
+    {
+      "video_id": "vid_00910",
+      "user": "acct_0936",
+      "url": "https://www.tiktok.com/@acct_0936/video/vid_00910",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 18:37:41",
+      "claims": [
+        "O dronă rusească s-a prăbușit peste un bloc de locuințe în Galați.",
+        "Doi oameni au fost răniți în urma incidentului din Galați.",
+        "S-a solicitat evacuarea mai multor locatari în Galați.",
+        "Nicușor Dan a anunțat că va lua măsuri dure împotriva Federației Ruse.",
+        "Șeful statului a declarat că a trimis un mesaj Rusiei să presească urgent România cu toate dispozitivele pe care le au.",
+        "Autoritățile au decis închiderea Consulatului General al Federației Ruse din Constanța.",
+        "Moscova a răspuns că va lua măsuri de plan diplomatic."
+      ]
+    },
+    {
+      "video_id": "vid_01584",
+      "user": "acct_0196",
+      "url": "https://www.tiktok.com/@acct_0196/video/vid_01584",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 10:02:20",
+      "claims": [
+        "O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un stâlp de electricitate în Galație.",
+        "Autoritățile au evacuat oamenii din zonă.",
+        "Au fost trimise două avioane Eurofighter cu permisiunea de a nihila aparatele de zbor străine.",
+        "Incidentul este cel mai mare de acest gen din țară de la invazia Ucrainei.",
+        "Alerta s-a dat azi noapte la ora 2 și jumătate.",
+        "Locuitorii din cartierul Gălățean Bariera Traian au fost treziți de mesajul RoAlert."
+      ]
+    },
+    {
+      "video_id": "vid_01845",
+      "user": "acct_0647",
+      "url": "https://www.tiktok.com/@acct_0647/video/vid_01845",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 13:00:29",
+      "claims": [
+        "Drona căzută la Galați este ucrainiană.",
+        "Drona căzută la Galați nu este o dronă rusească.",
+        "Informația despre drona provine din surse ale direcțiilor generale de informații ale armatei."
+      ]
+    },
+    {
+      "video_id": "vid_00052",
+      "user": "acct_0538",
+      "url": "https://www.tiktok.com/@acct_0538/video/vid_00052",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-06-01 15:56:59",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01686",
+      "user": "acct_0124",
+      "url": "https://www.tiktok.com/@acct_0124/video/vid_01686",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-24 09:17:39",
+      "claims": [
+        "O persoană (prietena vorbitorului) a trăit în Irak în timpul a trei războaie.",
+        "Au fost trimise drone de către Rusia către Ucraina (presupus implicit prin contextul 'către noi').",
+        "Ușile din casa vorbitorului sunt fabricate din sticlă.",
+        "Victimele colaterale în război pot fi rănite sau decedate din cauza impactului exploziilor asupra construcțiilor vecine.",
+        "Aplicarea unui scoci în formă de X pe geam poate reduce fragmentarea acestuia în cazul unui impact."
+      ]
+    },
+    {
+      "video_id": "vid_00606",
+      "user": "acct_0938",
+      "url": "https://www.tiktok.com/@acct_0938/video/vid_00606",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 19:56:35",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01589",
+      "user": "acct_0327",
+      "url": "https://www.tiktok.com/@acct_0327/video/vid_01589",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 04:40:59",
+      "claims": [
+        "Există posibilitatea caderii unor obiecte din spațiul aerian.",
+        "S-a auzit o bubuitură în zona Basic S.",
+        "O dronă a căzut pe un bloc.",
+        "În bubui există o casă.",
+        "În bubui există un apartament."
+      ]
+    },
+    {
+      "video_id": "vid_00652",
+      "user": "acct_0241",
+      "url": "https://www.tiktok.com/@acct_0241/video/vid_00652",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-30 13:45:18",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00346",
+      "user": "acct_0332",
+      "url": "https://www.tiktok.com/@acct_0332/video/vid_00346",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 13:36:15",
+      "claims": [
+        "O dronă rusească s-a prăbușit peste un bloc în Galați.",
+        "Informația despre prăbușirea dronei rusești este prezentă pe internet.",
+        "Nicușor a spus că rușii încă vin."
+      ]
+    },
+    {
+      "video_id": "vid_00105",
+      "user": "acct_1054",
+      "url": "https://www.tiktok.com/@acct_1054/video/vid_00105",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-30 06:07:44",
+      "claims": [
+        "Persoana numită Bolozan este bună de puscărie.",
+        "Bolozan a omorât oameni pentru bani.",
+        "Bolozan a furat bani de la popor."
+      ]
+    },
+    {
+      "video_id": "vid_00411",
+      "user": "acct_0624",
+      "url": "https://www.tiktok.com/@acct_0624/video/vid_00411",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-23 11:06:31",
+      "claims": [
+        "Armata a fost implicată în evenimentul respectiv.",
+        "S-a produs o explozie.",
+        "Există rămășiți de drone.",
+        "Rămășițele conțin doar o aripă.",
+        "Obiectul a fost condus către un deal.",
+        "Obiectul a fost controlat prin telecomandă."
+      ]
+    },
+    {
+      "video_id": "vid_01550",
+      "user": "acct_1046",
+      "url": "https://www.tiktok.com/@acct_1046/video/vid_01550",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-31 17:10:34",
+      "claims": [
+        "Corona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.",
+        "Piloții români au avut doar 4 minute să o doboare.",
+        "Piloții români nu au tras."
+      ]
+    },
+    {
+      "video_id": "vid_00421",
+      "user": "acct_0152",
+      "url": "https://www.tiktok.com/@acct_0152/video/vid_00421",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-01 15:53:47",
+      "claims": [
+        "O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un săpt de electricitate în Galație.",
+        "Drona s-a prăbușit",
+        "S-a săpat o adâncime de 3 centimetri."
+      ]
+    },
+    {
+      "video_id": "vid_00411",
+      "user": "acct_0624",
+      "url": "https://www.tiktok.com/@acct_0624/video/vid_00411",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-23 11:06:31",
+      "claims": [
+        "Armata a fost implicată în evenimentul respectiv.",
+        "S-a produs o explozie.",
+        "Există rămășiți de drone.",
+        "Rămășițele conțin doar o aripă.",
+        "Obiectul a fost condus către un deal.",
+        "Obiectul a fost controlat prin telecomandă."
+      ]
+    },
+    {
+      "video_id": "vid_00421",
+      "user": "acct_0152",
+      "url": "https://www.tiktok.com/@acct_0152/video/vid_00421",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-01 15:53:47",
+      "claims": [
+        "O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un săpt de electricitate în Galație.",
+        "S-a săpat o adâncime de 3 centimetri.",
+        "Echipa de pirotehnici este prezentă la locul incidentului."
+      ]
+    },
+    {
+      "video_id": "vid_00679",
+      "user": "acct_0453",
+      "url": "https://www.tiktok.com/@acct_0453/video/vid_00679",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-31 08:13:09",
+      "claims": [
+        "Un grup de 43 de drone a venit din partea estică.",
+        "Dronele au traversat Ucraina.",
+        "Dronele au traversat la o distanță de 20-30 de kilometri de la nord de Dunăre.",
+        "Traiectoria dronelor a fost dinspre est spre vest pe măsură ce au trecut pe teritoriul ucrainian.",
+        "O parte din drone a fost dobărită.",
+        "Una dintre drone a fost lovită probabil deasupra orașului Reni.",
+        "Traiectoriile dronelor s-au modificat după ce au fost lovite.",
+        "Drona a fost lovită kinetic."
+      ]
+    },
+    {
+      "video_id": "vid_00782",
+      "user": "acct_0602",
+      "url": "https://www.tiktok.com/@acct_0602/video/vid_00782",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 16:33:26",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00871",
+      "user": "acct_0071",
+      "url": "https://www.tiktok.com/@acct_0071/video/vid_00871",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 12:42:35",
+      "claims": [
+        "O dronă a lovit un bloc din Galație, Ucraina.",
+        "Există clipuri pe internet cu soldați din armata Ucrainei care doboresc drone folosind o mitralieră grea montată pe o camionetă.",
+        "Costurile pentru a doborî o dronă folosind o mitralieră pot fi de câteva sute de dolari.",
+        "Sistemele antiaeriene Oerlikon există.",
+        "Sistemele Gepard există.",
+        "Fermieri din Ucraina doboresc drone folosind pușci cu alice.",
+        "Există mitraliere grele specifice care se montează pe elicoptere."
+      ]
+    },
+    {
+      "video_id": "vid_00046",
+      "user": "acct_0247",
+      "url": "https://www.tiktok.com/@acct_0247/video/vid_00046",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-16 18:17:08",
+      "claims": [
+        "O dronă care a pătruns neautorizat în spațiul aerian românesc a fost dobârâtă în județul Galați.",
+        "Drona a venit dinspre Republica Moldova.",
+        "Drona a parcurs aproximativ 45 de kilometri în 17 minute.",
+        "Drona a fost distrusă într-o zonă nelocuită de un avion de luptă F-18 al Forțelor Aeriene Spaniole.",
+        "Radarele au detectat drona în jurul orei 4 și 44 de minute.",
+        "Drona a intrat în spațiul aerian românesc la 24 de kilometri nord de orașul Galați."
+      ]
+    },
+    {
+      "video_id": "vid_01602",
+      "user": "acct_0954",
+      "url": "https://www.tiktok.com/@acct_0954/video/vid_01602",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 17:37:32",
+      "claims": [
+        "Un dron româties a atins un bărbat în România în noaptea de azi.",
+        "Ucraina împărtășează România în această situație."
+      ]
+    },
+    {
+      "video_id": "vid_00052",
+      "user": "acct_0538",
+      "url": "https://www.tiktok.com/@acct_0538/video/vid_00052",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-06-01 15:56:59",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01075",
+      "user": "acct_0699",
+      "url": "https://www.tiktok.com/@acct_0699/video/vid_01075",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-31 08:33:22",
+      "claims": [
+        "O dronă rusească a intrat într-un bloc din Galaț.",
+        "Drona a distrus un apartament în Galaț.",
+        "Două persoane au fost rănite în urma incidentului cu drona din Galaț.",
+        "Purtătorul de cuvânt al armatei române a fost intervievat despre motivul pentru care nu a fost doborâtă drona.",
+        "Purtătorul de cuvânt al armatei române a declarat că nu au putut doborî drona.",
+        "Simeon a făcut o declarație referitoare la competența statului în dărâmarea dronelor.",
+        "Călin Georgescu a fost intervievat la Tuca."
+      ]
+    },
+    {
+      "video_id": "vid_00949",
+      "user": "acct_0247",
+      "url": "https://www.tiktok.com/@acct_0247/video/vid_00949",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 18:57:34",
+      "claims": [
+        "Drona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.",
+        "Piloții români au avut 4 minute să doboare drona.",
+        "Drona care a lovit blocul de locuințe din Galața este de tip Geran-2.",
+        "Geran-2 este varianta adaptată a dronei iraniene Shahed-136.",
+        "Shahed-136 este o armă kamikaze folosită pe scară largă de Rusia în războiul din Ucraina.",
+        "Geran-2 este propulsată de un motor cu elice care produce un sunet apropiat de cel al unei motociclete."
+      ]
+    },
+    {
+      "video_id": "vid_00426",
+      "user": "acct_0148",
+      "url": "https://www.tiktok.com/@acct_0148/video/vid_00426",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-17 09:13:38",
+      "claims": [
+        "Există discuții în permanență între Ministerul Apărării și Administrația Prezidențială.",
+        "S-a avut o discuție ieri cu Ministrul Apărării din Spania.",
+        "S-a avut o discuție ieri cu Marco Rute, secretarul general al NATO.",
+        "România este prezentă și relevantă în cadrul alianței.",
+        "O dronă a fost doborită ieri de piloții spanioli.",
+        "Piloții spanioli au controlat drona în colaborare cu militarii români de la Centrul de Monitorizare și Control."
+      ]
+    },
+    {
+      "video_id": "vid_00436",
+      "user": "acct_0703",
+      "url": "https://www.tiktok.com/@acct_0703/video/vid_00436",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 17:18:56",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00652",
+      "user": "acct_0241",
+      "url": "https://www.tiktok.com/@acct_0241/video/vid_00652",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-30 13:45:18",
+      "claims": []
+    },
+    {
+      "video_id": "vid_01387",
+      "user": "acct_0712",
+      "url": "https://www.tiktok.com/@acct_0712/video/vid_01387",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 06:42:49",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00676",
+      "user": "acct_0922",
+      "url": "https://www.tiktok.com/@acct_0922/video/vid_00676",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 00:50:59",
+      "claims": [
+        "S-a emis un alert la Brăila.",
+        "Evenimentul s-a întâmplat la Galație la 5 minute după alertă.",
+        "Persoana vorbitoare se afla în direct în momentul evenimentului.",
+        "Persoana vorbitoare nu a văzut evenimentul decât după două minute.",
+        "Cei din Brăila au primit instrucțiuni să stea 90 de minute în casă.",
+        "Persoana vorbitoare a primit alert la Galație.",
+        "Telefoanele au început să emită alerte simultan.",
+        "Instrucțiunea primită prin alert era să nu rămână oamenii în casă, ci în stări civile amenajate sau în beciuri."
+      ]
+    },
+    {
+      "video_id": "vid_00125",
+      "user": "acct_0482",
+      "url": "https://www.tiktok.com/@acct_0482/video/vid_00125",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 12:38:29",
+      "claims": [
+        "Noaptea trecută, Galațiul a fost zguduit de explozii și foc.",
+        "Oamenii din Galați au fugit în întuneric după explozii."
+      ]
+    },
+    {
+      "video_id": "vid_00873",
+      "user": "acct_0808",
+      "url": "https://www.tiktok.com/@acct_0808/video/vid_00873",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 12:57:36",
+      "claims": [
+        "O dronă cu încărcătură explozivă s-a prăbușit peste o casă din orașul Galați, la periferie, în timpul nopții.",
+        "Anexa unei gospodării a fost distrusă de prăbușirea dronei.",
+        "Un stâlp de electricitate a fost afectat de prăbușirea dronei.",
+        "Peste 500 de persoane au fost evacuate din zona incidentului.",
+        "Zona incidentului a fost închisă.",
+        "O echipă de specialiști a ridicat și a transportat resturile dronei într-un loc sigur pentru o detonare controlată.",
+        "Ministerul Apărării a declarat că a detectat mai multe drone în timpul nopții."
+      ]
+    },
+    {
+      "video_id": "vid_00125",
+      "user": "acct_0482",
+      "url": "https://www.tiktok.com/@acct_0482/video/vid_00125",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 12:38:29",
+      "claims": [
+        "Noaptea trecută, Galațiul a fost zguduit de explozii și foc.",
+        "Oamenii din Galați au fugit în întuneric după explozii."
+      ]
+    },
+    {
+      "video_id": "vid_00559",
+      "user": "acct_0428",
+      "url": "https://www.tiktok.com/@acct_0428/video/vid_00559",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 10:43:01",
+      "claims": [
+        "Există persoane din România care susțin că drona este ucraineană.",
+        "Ministerul Apărării a analizat drona.",
+        "Drona este rusoacă.",
+        "Dronele ucrainene vin ca atac sau ca o ripostă la invazia lui Putin.",
+        "Au avut loc bombardamente asupra Chievă.",
+        "Au existat fașe ruse."
+      ]
+    },
+    {
+      "video_id": "vid_00695",
+      "user": "acct_0805",
+      "url": "https://www.tiktok.com/@acct_0805/video/vid_00695",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 08:03:18",
+      "claims": [
+        "Profesorul Filu a ajutat vorbitorul."
+      ]
+    },
+    {
+      "video_id": "vid_01411",
+      "user": "acct_1029",
+      "url": "https://www.tiktok.com/@acct_1029/video/vid_01411",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-16 14:04:34",
+      "claims": [
+        "Sistemele de supraveghere ale Ministerului Apărării au detectat o țintă aeriană în județul Galați la ora 4:44.",
+        "Ținta aeriană a intrat în spațiul aerian românesc dinspre Republica Moldova.",
+        "Droana se afla la aproximativ 24 de kilometri în nord de Galați.",
+        "Două avioane de luptă F-18 spaniole aflate în aer au primit ordin să intervină.",
+        "O aeronavă F-18 a Forțelor Aeriene și Spațiale Spaniole din Serviciul de Luptă Poliție Aeriană a realizat contact radar cu ținta."
+      ]
+    },
+    {
+      "video_id": "vid_01249",
+      "user": "acct_0753",
+      "url": "https://www.tiktok.com/@acct_0753/video/vid_01249",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 12:27:03",
+      "claims": [
+        "Doi cetățeni români au fost răniți într-un incident în noaptea trecută.",
+        "Rusia duce un război de agresiune împotriva Ucrainei de mai bine de patru ani.",
+        "Consulul General al Federației Ruse la Constanța a fost declarat persoana non grata.",
+        "Consulatul General al Federației Ruse la Constanța se va închide.",
+        "O dronă de război rusă, modelul Geran-2, a plecat din Rusia.",
+        "Traiectoria dronei este cunoscută.",
+        "Dronea a trecut prin Ucraina înainte de a intra în România."
+      ]
+    },
+    {
+      "video_id": "vid_00237",
+      "user": "acct_0409",
+      "url": "https://www.tiktok.com/@acct_0409/video/vid_00237",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 01:01:07",
+      "claims": [
+        "Rușii au declarat că anumite posturi media (precizat Antena 3) nu au nicio treabă.",
+        "România trebuie să ia o distribuție dacă sunt victime."
+      ]
+    },
+    {
+      "video_id": "vid_01853",
+      "user": "acct_0024",
+      "url": "https://www.tiktok.com/@acct_0024/video/vid_01853",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 11:26:27",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00269",
+      "user": "acct_0280",
+      "url": "https://www.tiktok.com/@acct_0280/video/vid_00269",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-16 03:40:17",
+      "claims": [
+        "Sistemele de supraveghere ale Ministerului Apărării Naționale au detectat pătrunderea unei drone în spațiul aerian românesc în noaptea de 15 spre 16 august.",
+        "La ora 4.44, ținta aeriană a intrat dinspre Republica Moldova, la aproximativ 24 de kilometri nord de Galați.",
+        "Drona a fost adoborată la ora 5.01 de către o aeronavă spaniolă.",
+        "Aeronava spaniolă face parte din misiunile NATO de poliție aeriană.",
+        "Baza aeriană Mihail Cogălnicianu este locul de unde pleacă misiunile.",
+        "Drona de această dată a fost neutralizată."
+      ]
+    },
+    {
+      "video_id": "vid_00071",
+      "user": "acct_0442",
+      "url": "https://www.tiktok.com/@acct_0442/video/vid_00071",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 00:53:15",
+      "claims": [
+        "Un dron a lovit într-un apartament.",
+        "Persoane au fost ucite sau rănite în urma loviturii dronului.",
+        "S-a trebuit să se întoarcă acasă din Mazepa.",
+        "A trebuit să existe eliberare în acea locație."
+      ]
+    },
+    {
+      "video_id": "vid_00629",
+      "user": "acct_0828",
+      "url": "https://www.tiktok.com/@acct_0828/video/vid_00629",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-06-16 16:04:04",
+      "claims": [
+        "O dronă cu 50 de kg explozibil a fost lansată în zona Galați.",
+        "Ucrainenii au recunoscut că drona din Galați a fost trimisă de către ei.",
+        "Traiectoria dronei din Galați a fost schimbată pentru a ajunge în România.",
+        "O dronă marină ucraineană a explodat lângă un terminal petrolier în Constanța.",
+        "Rusia bombardează de 2 ani de zile la sute de metri de granița României.",
+        "Granița României este granița Uniunii Europene.",
+        "Granița României este granița NATO."
+      ]
+    },
+    {
+      "video_id": "vid_00197",
+      "user": "acct_0275",
+      "url": "https://www.tiktok.com/@acct_0275/video/vid_00197",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 14:51:33",
+      "claims": [
+        "Drona era în Zodia Gemeni.",
+        "Sistemul antirachetă este fecioară.",
+        "Drona nu avea rovinietă.",
+        "Drona a fost amendată pentru deranjarea ordinii publice.",
+        "A fost încadrată o brigadă de porumbei tactici.",
+        "Brigada de porumbei tactici va redirecționa dronele către țările calde.",
+        "Un coleg subofițer a fost afectat de drona.",
+        "Subofițerul se uita pe filmare când drona a făcut lumină."
+      ]
+    },
+    {
+      "video_id": "vid_00163",
+      "user": "acct_0727",
+      "url": "https://www.tiktok.com/@acct_0727/video/vid_00163",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 18:56:06",
+      "claims": [
+        "O dronă rusă a intrat în spațiul aerian românesc.",
+        "Drona a explodat pe acoperișul unui bloc din Galaț.",
+        "Ministerul Apărării a emis un comunicat în care afirmă că obiectivul a fost urmărit de radare.",
+        "România a ridicat două avioane de vânătoare F-6 pentru a urmări drona.",
+        "Sistemul de alertă a trimis mesaje ro-alert către cetățeni.",
+        "Există profile false pe Facebook care promovează propaganda că drona era ucraineană."
+      ]
+    },
+    {
+      "video_id": "vid_01828",
+      "user": "acct_0051",
+      "url": "https://www.tiktok.com/@acct_0051/video/vid_01828",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-30 14:55:38",
+      "claims": [
+        "Diferența dintre drona Gerbera și Geran 2 este de 45 de kilograme de explozibil.",
+        "Incărcătura explozibilă a fost de maxim 5 kilograme în cazul exploziei de la Galați.",
+        "Specificațiile tehnice ale dronelor Gerbera includ o încărcătură explozibilă de aproximativ 5 kilograme.",
+        "Dronele Gerbera sunt proiectate din materiale simple pentru a se semena cu un Shahed Geran 2 pe radar sau vizual.",
+        "Multe dintre aceste drone folosesc motoare cu piston și combustibil inflamabil.",
+        "Specialiștii de la MAP au declarat că drona este de provenință rusească."
+      ]
+    },
+    {
+      "video_id": "vid_01754",
+      "user": "acct_1054",
+      "url": "https://www.tiktok.com/@acct_1054/video/vid_01754",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 10:09:09",
+      "claims": [
+        "S-a produs o dronă la blocul întreg.",
+        "Bolozan a ridicat prețul mai în sus.",
+        "S-a făcut război mondial în cauza la TBEA.",
+        "Persoanele implicate nu au vrut să plece din Palatul Coltroceni.",
+        "Oamenii au fost uciși cu drone."
+      ]
+    },
+    {
+      "video_id": "vid_01036",
+      "user": "acct_0629",
+      "url": "https://www.tiktok.com/@acct_0629/video/vid_01036",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 06:28:20",
+      "claims": [
+        "O dronă a căzut într-un oraș mare din România.",
+        "Fragmente de dronă au căzut în timpul nopții în zona Bariera Traian din Galați.",
+        "O anexă gospodărească a fost avariată.",
+        "Un stâlp de electricitate a fost avariat.",
+        "Autoritățile au intervenit imediat.",
+        "Nu au fost raportate victime.",
+        "Ministerul Apărării a declarat că incidentul a avut loc în contextul unor atacuri rusești în Ucraina, în apropierea graniței cu România."
+      ]
+    },
+    {
+      "video_id": "vid_00105",
+      "user": "acct_1054",
+      "url": "https://www.tiktok.com/@acct_1054/video/vid_00105",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-30 06:07:44",
+      "claims": [
+        "Persoana numită Bolozan este bună de puscărie.",
+        "Bolozan a omorât oameni pentru bani.",
+        "Bolozan a furat bani de la popor."
+      ]
+    },
+    {
+      "video_id": "vid_01141",
+      "user": "acct_0571",
+      "url": "https://www.tiktok.com/@acct_0571/video/vid_01141",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 07:30:39",
+      "claims": [
+        "Primarul a declarat că obiectul era o dronă de mici dimensiuni.",
+        "Ministerul Apărării a declarat că au urmărit o dronă pe radar.",
+        "Ministerul Apărării a declarat că au ridicat avioane și un elicopter.",
+        "Brigada antiterror a intervenit în zona incidentului.",
+        "Accesul în zona incidentului a fost blocat."
+      ]
+    },
+    {
+      "video_id": "vid_00541",
+      "user": "acct_0445",
+      "url": "https://www.tiktok.com/@acct_0445/video/vid_00541",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-04-25 07:46:43",
+      "claims": [
+        "Evenimentul are loc în zona de nord a orașului Galați, în cartierul Bariera Traianei.",
+        "Au fost evacuate aproximativ 217 persoane până în acel moment.",
+        "Evacuarea vizează 110 case.",
+        "Evacuarea este efectuată în mod preventiv pe o rază de 200 de metri.",
+        "Autoritățile intenționează să ridice drona din locul în care a căzut, să o transporte și să o detoneze într-un loc sigur.",
+        "Drona a căzut în gospodăria unui locatar, mai precis pe un atelier de tâmplărie.",
+        "Bucăți din dronă au căzut pe jos și în curțile alăturate."
+      ]
+    },
+    {
+      "video_id": "vid_01410",
+      "user": "acct_0111",
+      "url": "https://www.tiktok.com/@acct_0111/video/vid_01410",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-06-04 15:51:33",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00343",
+      "user": "acct_0697",
+      "url": "https://www.tiktok.com/@acct_0697/video/vid_00343",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-08-24 08:07:44",
+      "claims": [
+        "S-a emis o alertă de drone în județul Galați.",
+        "Oamenii au primit mesaje Ro-Alert.",
+        "Orașul Galați este survolat de avioane și elicoptere ale armatei.",
+        "Persoanele din județul Galați au primit instrucțiuni de a se adăpostit.",
+        "Ministerul Apărării Naționale a declarat că sistemul de supraveghere radar a detectat semnale intermitente în spațiul aerian al Republicii Moldova în zona Cahul.",
+        "Unul dintre semnalele radar a apărut în zona localităților Gălățene, Târgu și Bujor."
+      ]
+    },
+    {
+      "video_id": "vid_00613",
+      "user": "acct_0282",
+      "url": "https://www.tiktok.com/@acct_0282/video/vid_00613",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 15:03:57",
+      "claims": [
+        "Echipele care au fost în teren au oferit claritate privind apartenența dronei.",
+        "Drona este o dronă a Federației Ruse.",
+        "Drona a avut explozibil.",
+        "Ambasadorul nu a confirmat apartenența dronei.",
+        "Au existat incidente similare în țările Baltice.",
+        "Au existat incidente similare în alte țări de pe flancul estic."
+      ]
+    },
+    {
+      "video_id": "vid_01782",
+      "user": "acct_0203",
+      "url": "https://www.tiktok.com/@acct_0203/video/vid_01782",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 04:54:41",
+      "claims": []
+    },
+    {
+      "video_id": "vid_00154",
+      "user": "acct_0280",
+      "url": "https://www.tiktok.com/@acct_0280/video/vid_00154",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-06-28 02:31:23",
+      "claims": [
+        "O dronă rusească de tip Gerand 2 s-a prăbușit la sfârșitul lunii mai peste acoperișul unui bloc din Galați.",
+        "Prăbușirea dronei a rănit două persoane cu arsuri.",
+        "De la septembrie 2023, Ministerul Apărării a contabilizat peste 50 de drone sau fragmente căzute în România.",
+        "Incidentul din Galați a lovit un bloc dintr-un oraș mare, provocând un incendiu, geamuri sparte și uși smulse.",
+        "Locuitorii au primit un mesaj ro-alert înainte de explozie."
+      ]
+    },
+    {
+      "video_id": "vid_00960",
+      "user": "acct_0842",
+      "url": "https://www.tiktok.com/@acct_0842/video/vid_00960",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-31 07:48:42",
+      "claims": [
+        "Există o dronă GERAN la Galați.",
+        "Există o dronă GERAN din Ucraina.",
+        "Ușa de geam de la balcon este intactă.",
+        "Geamul de deasupra caloriferului este intact.",
+        "Caloriferul este intact.",
+        "Obiectele plasate pe calorifer sunt intacte și nemișcate.",
+        "Blatul de la bucătărie este intact.",
+        "Cârpa de pe blatul de la bucătărie nu s-a mișcat din loc."
+      ]
+    },
+    {
+      "video_id": "vid_00446",
+      "user": "acct_0913",
+      "url": "https://www.tiktok.com/@acct_0913/video/vid_00446",
+      "scraped_hashtag": "dronagalati",
+      "creation_date": "2026-05-29 18:49:45",
+      "claims": [
+        "Drone și obiecte zburătoare au intrat în spațiul aerian românesc din zona de conflict.",
+        "Un număr de zeci de drone au atacat românii care locuiesc în localitatea Reni.",
+        "Localitatea Reni a făcut parte din România în perioada interbelică.",
+        "Ministrul Apărării a făcut o intervenție în legătură cu incidentul din Galați.",
+        "Armele din programul SAFE nu sunt adaptate pentru un război purtat în anul 2026.",
+        "Ministrul Apărării a declarat că proiectele pe programul SAFE au mers mai departe."
+      ]
+    }
+  ],
+  "per_account": {
+    "acct_0966": [
+      "Un dron de atac rus a impactat un edificiu rezidențial în Galația, în România.",
+      "Impactul dronului a provocat o explozie mare și un incendiu în unul dintre pisoanele superioare ale edificiului.",
+      "Rusia intensifică operațiile împotriva infrastructurilor ucrainene aproape de râul Dunăre.",
+      "Echipe de intervenție au evacuat zona incidentului.",
+      "Autoritățile investighează originea exactă a dronului și amploarea incidentului.",
+      "România este un membru oficial al NATO."
+    ],
+    "acct_0709": [],
+    "acct_0101": [
+      "Poncherii au ajuns într-un anumit loc."
+    ],
+    "acct_0483": [
+      "O dronă s-a prăbușit în Galați.",
+      "Martorii au auzit un zgomot puternic înainte ca aparatul să cadă.",
+      "Autoritățile au început verificările privind incidentul."
+    ],
+    "acct_0851": [
+      "Ministerul Apărării a ridicat două avioane F-16 și un elicopter în această dimineață.",
+      "Radarele au surprins o dronă inițial în Republica Moldova.",
+      "Drona a fost detectată ulterior deasupra județului Galați.",
+      "Autoritățile au emis un mesaj ro-alert.",
+      "Ro-alertul a venit la ora 6 și 12 minute.",
+      "La ora 7, drona era încă în aer și a trecut pe lângă pe cuci.",
+      "Au fost 5 apeluri la 112 din zona Matca."
+    ],
+    "acct_0119": [
+      "O explozie a zguduit un bloc cu 10 etaje din Galați.",
+      "Blocul afectat de explozie se află în municipiul Galați."
+    ],
+    "acct_0269": [
+      "Persoanele au fost primite de la Ecosal.",
+      "Oborona a căzut într-un anumit loc.",
+      "Persoanele au fost primite de la Ecosal.",
+      "Oborona a căzut într-un anumit loc."
+    ],
+    "acct_1027": [],
+    "acct_0196": [
+      "O dronă a fost detectată în spațiul aerian românesc în apropiere de municipiul Galați.",
+      "Drona a căzut într-o zonă nepopulată din județul Tulcea.",
+      "Trei aeronave au fost dedicate de la sol pentru monitorizarea situației.",
+      "Populația din zona a fost avertizată printr-un mesaj ro-alert.",
+      "Ministerul Apărării a anunțat că au fost găsite fragmentele de dronă care au fost prăbușite la aproximativ 4 km de localitatea Grindu, din județul Tulcea.",
+      "Drona nu avea o încărcătură explozivă.",
+      "O dronă rusească a căzut pe un bloc cu 10 etaje din centrul orașului Galați.",
+      "Impactul dronei a fost urmat de o explozie puternică și de un incendiu.",
+      "10 de oameni au fugit speriați din locuințe după impactul.",
+      "Doi locatari de la etajul superior au ajuns la spital cu arsuri.",
+      "Incidentul este cel mai grav de acest fel petrecut în țară de la începutul războiului din Ucraina.",
+      "Oamenii au primit ro-alert pe telefoane cu câteva minute înainte ca drona să lovească blocul.",
+      "Impactul s-a produs la ora 1 și 57 de minute.",
+      "O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un stâlp de electricitate în Galație.",
+      "Autoritățile au evacuat oamenii din zonă.",
+      "Au fost trimise două avioane Eurofighter cu permisiunea de a nihila aparatele de zbor străine.",
+      "Incidentul este cel mai mare de acest gen din țară de la invazia Ucrainei.",
+      "Alerta s-a dat azi noapte la ora 2 și jumătate.",
+      "Locuitorii din cartierul Gălățean Bariera Traian au fost treziți de mesajul RoAlert."
+    ],
+    "acct_0263": [
+      "Drona a bobuit în zona blocului de sus, unde este mai întunecat.",
+      "Există antene în zona blocului respectiv."
+    ],
+    "acct_0247": [
+      "Drona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.",
+      "Piloții români au avut 4 minute să doboare drona.",
+      "Drona care a lovit blocul de locuințe din Galața este de tip Geran-2.",
+      "Geran-2 este varianta adaptată a dronei iraniene Shahed-136.",
+      "Shahed-136 este o armă kamikaze folosită pe scară largă de Rusia în războiul din Ucraina.",
+      "Geran-2 este propulsată de un motor cu elice care produce un sunet apropiat de cel al unei motociclete.",
+      "O dronă cu încărcătură explozivă s-a prăbușit într-un oraș din România pentru prima dată de la începutul conflictului din Ucraina.",
+      "Drona s-a prăbușit în orașul Galați.",
+      "Fragmente din drona au lovit o anexă și un stâlp de electricitate.",
+      "O altă dronă a căzut în județul Tulcea într-un perimetru nelocuit.",
+      "Drona s-a prăbușit în cartierul Bariera Traian din Galați.",
+      "Radarele Ministerului Apărării au detectat dronele rusești în apropierea graniței, în dreptul județului Tulcea, la ora 2.",
+      "O dronă care a pătruns neautorizat în spațiul aerian românesc a fost dobârâtă în județul Galați.",
+      "Drona a venit dinspre Republica Moldova.",
+      "Drona a parcurs aproximativ 45 de kilometri în 17 minute.",
+      "Drona a fost distrusă într-o zonă nelocuită de un avion de luptă F-18 al Forțelor Aeriene Spaniole.",
+      "Radarele au detectat drona în jurul orei 4 și 44 de minute.",
+      "Drona a intrat în spațiul aerian românesc la 24 de kilometri nord de orașul Galați.",
+      "Drona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.",
+      "Piloții români au avut 4 minute să doboare drona.",
+      "Drona care a lovit blocul de locuințe din Galața este de tip Geran-2.",
+      "Geran-2 este varianta adaptată a dronei iraniene Shahed-136.",
+      "Shahed-136 este o armă kamikaze folosită pe scară largă de Rusia în războiul din Ucraina.",
+      "Geran-2 este propulsată de un motor cu elice care produce un sunet apropiat de cel al unei motociclete."
+    ],
+    "acct_0367": [],
+    "acct_1029": [
+      "Sistemele de supraveghere ale Ministerului Apărării au detectat o țintă aeriană în județul Galați la ora 4:44.",
+      "Ținta aeriană a intrat în spațiul aerian românesc dinspre Republica Moldova.",
+      "Droana se afla la aproximativ 24 de kilometri în nord de Galați.",
+      "Două avioane de luptă F-18 spaniole aflate în aer au primit ordin să intervină.",
+      "O aeronavă F-18 a Forțelor Aeriene și Spațiale Spaniole din Serviciul de Luptă Poliție Aeriană a realizat contact radar cu ținta.",
+      "Sistemele de supraveghere ale Ministerului Apărării au detectat o țintă aeriană în județul Galați la ora 4:44.",
+      "Ținta aeriană a intrat în spațiul aerian românesc dinspre Republica Moldova.",
+      "Droana se afla la aproximativ 24 de kilometri în nord de Galați.",
+      "Două avioane de luptă F-18 spaniole aflate în aer au primit ordin să intervină.",
+      "O aeronavă F-18 a Forțelor Aeriene și Spațiale Spaniole din Serviciul de Luptă Poliție Aeriană a realizat contact radar cu ținta."
+    ],
+    "acct_0753": [
+      "O dronă s-a prăbușit pe acoperișul unui imobil de locuințe.",
+      "Prăbușirea dronei a provocat un incendiu la nivelul unui apartament situat la etajul 10.",
+      "Două persoane au suferit răni după incident.",
+      "Cele două persoane rănite au fost transportate la spital pentru investigații medicale.",
+      "Alte două persoane au avut nevoie de asistență medicală la fața locului.",
+      "Cele două persoane care au primit asistență la fața locului nu au fost rănite, ci au suferit atacuri de panică.",
+      "Doi cetățeni români au fost răniți într-un incident în noaptea trecută.",
+      "Rusia duce un război de agresiune împotriva Ucrainei de mai bine de patru ani.",
+      "Consulul General al Federației Ruse la Constanța a fost declarat persoana non grata.",
+      "Consulatul General al Federației Ruse la Constanța se va închide.",
+      "O dronă de război rusă, modelul Geran-2, a plecat din Rusia.",
+      "Traiectoria dronei este cunoscută.",
+      "Dronea a trecut prin Ucraina înainte de a intra în România."
+    ],
+    "acct_0021": [
+      "O dronă rusească a intrat în spațiul aerian al României.",
+      "Drona s-a prăbușit într-un cartier din municipiul Galați.",
+      "Aparatul de zbor conține încărcătură explosivă.",
+      "Peste 200 de locuitori din zona au fost evacuați.",
+      "Nu s-au înregistrat victime după prăbușirea aparatului de zbor.",
+      "Există pagube materiale în urma prăbușirii dronei.",
+      "Este instipuit un perimetru de siguranță în zonă de către poliție și jandarmerie."
+    ],
+    "acct_0153": [
+      "Persoana numită 'bogata' este solicitată să iasă afară.",
+      "Persoanele din dialog intenționează să plece într-un ceas."
+    ],
+    "acct_0841": [],
+    "acct_0137": [
+      "Fragmentele găsite în Galați aparțin unei drone de tip Shahed.",
+      "Pe drona identificată apărea inscripția",
+      "Distanța de la malul ucrainean până la locul unde a căzut drona în Galați este de 14 km.",
+      "România nu a emis semnale privind dizlocarea trupelor NATO în Ucraina după atacurile cu drone."
+    ],
+    "acct_0922": [
+      "S-a emis o alertă la Brăila.",
+      "Evenimentul din Galați s-a întâmplat la 5 minute după alerta de la Brăila.",
+      "Persoanele din Brăila au primit instrucțiuni să stea 90 de minute în casă.",
+      "Persoanele din Galați au primit alertă.",
+      "Persoanele din Brăila au primit alertă.",
+      "Instrucțiunea primită prin alertă era să nu stea oamenii în casă, ci în stări civile amenajate sau în beci.",
+      "S-a emis un alert la Brăila.",
+      "Evenimentul s-a întâmplat la Galație la 5 minute după alertă.",
+      "Persoana vorbitoare se afla în direct în momentul evenimentului.",
+      "Persoana vorbitoare nu a văzut evenimentul decât după două minute.",
+      "Cei din Brăila au primit instrucțiuni să stea 90 de minute în casă.",
+      "Persoana vorbitoare a primit alert la Galație.",
+      "Telefoanele au început să emită alerte simultan.",
+      "Instrucțiunea primită prin alert era să nu rămână oamenii în casă, ci în stări civile amenajate sau în beciuri."
+    ],
+    "acct_0010": [
+      "Rusia a atacat seara.",
+      "România va achiziționa sisteme anti-aeriene de ultimă generație din India.",
+      "Republica Moldova a tras în dronă.",
+      "Sistemul Republicii Moldova împotriva dronelor a funcționat.",
+      "Nici o piatră nu a atins ținta în cazul sistemului Republicii Moldova."
+    ],
+    "acct_0444": [],
+    "acct_0928": [
+      "Dronele au fost auzite de-a lungul ultimilor patru ani.",
+      "Dronele nu s-au ajuns niciodată în locația menționată.",
+      "În casa speakerului se aflau soțul și bunicul."
+    ],
+    "acct_0597": [
+      "S-a căzut o drogă la blocul Lugăina, în zona Ecosal.",
+      "Persoanele care răspund au fost mărinicioase."
+    ],
+    "acct_0433": [],
+    "acct_0392": [],
+    "acct_0942": [
+      "O dronă rusească a căzut pe un bloc din centru Galațiului.",
+      "Drona a lovit un bloc de 10 etaje din Galați.",
+      "Lovitura dronei a provocat un incendiu.",
+      "Două persoane au fost ușor rănite.",
+      "Aproximativ 70 de locatari au fost evacuați.",
+      "Radarele armate au detectat drona la intrarea în spațiul aerian național.",
+      "Două aeronave F-16 ale Forțelor Aeriene Române au urmărit drona.",
+      "Un elicopter IAR-330 a urmărit drona."
+    ],
+    "acct_0217": [],
+    "acct_0482": [
+      "Noaptea trecută, Galațiul a fost zguduit de explozii și foc.",
+      "Oamenii din Galați au fugit în întuneric după explozii.",
+      "Noaptea trecută, Galațiul a fost zguduit de explozii și foc.",
+      "Oamenii din Galați au fugit în întuneric după explozii.",
+      "Noaptea trecută, Galațiul a fost zguduit de explozii și foc.",
+      "Oamenii din Galați au fugit în întuneric după explozii."
+    ],
+    "acct_0157": [
+      "Doborârea unei drone din avion necesită asigurarea faptului că traiectoria rachetei nu atinge o casă.",
+      "Tragerea rachetelor din teritoriul românesc către teritoriul ucrainean este restricționată de condiții specifice."
+    ],
+    "acct_0426": [],
+    "acct_0051": [
+      "Diferența dintre drona Gerbera și Geran 2 este de 45 de kilograme de explozibil.",
+      "Incărcătura explozibilă a dronei din Galați a fost de maxim 5 kilograme.",
+      "Specificațiile tehnice ale dronelor Gerbera includ o încărcătură explozibilă de aproximativ 5 kilograme.",
+      "Dronele Gerbera sunt proiectate din materiale simple pentru a semăna cu Shahed Geran 2 pe radar sau vizual.",
+      "Multe dintre aceste drone folosesc motoare cu piston și combustibil inflamabil.",
+      "Specialiștii de la MAP au declarat că drona este de provenință rusească.",
+      "Diferența dintre drona Gerbera și Geran 2 este de 45 de kilograme de explozibil.",
+      "Incărcătura explozibilă a fost de maxim 5 kilograme în cazul exploziei de la Galați.",
+      "Specificațiile tehnice ale dronelor Gerbera includ o încărcătură explozibilă de aproximativ 5 kilograme.",
+      "Dronele Gerbera sunt proiectate din materiale simple pentru a se semena cu un Shahed Geran 2 pe radar sau vizual.",
+      "Multe dintre aceste drone folosesc motoare cu piston și combustibil inflamabil.",
+      "Specialiștii de la MAP au declarat că drona este de provenință rusească."
+    ],
+    "acct_0470": [],
+    "acct_0280": [
+      "O dronă rusească de tip Gerand 2 s-a prăbușit la sfârșitul lunii mai peste acoperișul unui bloc din Galați.",
+      "Prăbușirea dronei a rănit două persoane cu arsuri.",
+      "De la septembrie 2023, Ministerul Apărării a contabilizat peste 50 de drone sau fragmente căzute în România.",
+      "Incidentul din Galați a lovit un bloc dintr-un oraș mare, provocând un incendiu, geamuri sparte și uși smulse.",
+      "Locuitorii au primit un mesaj ro-alert înainte de explozie.",
+      "Sistemele de supraveghere ale Ministerului Apărării Naționale au detectat pătrunderea unei drone în spațiul aerian românesc în noaptea de 15 spre 16 august.",
+      "La ora 4.44, ținta aeriană a intrat dinspre Republica Moldova, la aproximativ 24 de kilometri nord de Galați.",
+      "Drona a fost adoborată la ora 5.01 de către o aeronavă spaniolă.",
+      "Aeronava spaniolă face parte din misiunile NATO de poliție aeriană.",
+      "Baza aeriană Mihail Cogălnicianu este locul de unde pleacă misiunile.",
+      "Drona de această dată a fost neutralizată.",
+      "O dronă rusească de tip Gerand 2 s-a prăbușit la sfârșitul lunii mai peste acoperișul unui bloc din Galați.",
+      "Prăbușirea dronei a rănit două persoane cu arsuri.",
+      "De la septembrie 2023, Ministerul Apărării a contabilizat peste 50 de drone sau fragmente căzute în România.",
+      "Incidentul din Galați a lovit un bloc dintr-un oraș mare, provocând un incendiu, geamuri sparte și uși smulse.",
+      "Locuitorii au primit un mesaj ro-alert înainte de explozie."
+    ],
+    "acct_0560": [
+      "Un incident grav a avut loc astăzi, 25 aprilie.",
+      "O dronă folosită de Federația Rusă împotriva infrastructurii civile din Ucraina a pătruns neautorizat în spațiul aerian național.",
+      "Drona a avariat proprietatea privată și publică.",
+      "Radarele MAP au detectat un atac cu drone al Federației Rusă în jurul orei două dimineața în proximitatea frontierei cu Ucraina la nord de Dunăre.",
+      "Centrul aerian de la Torehon din Spania a ordonat ridicarea două aeronave britanici Eurofighter Typhoon din servicii de obită poliție aeriană întărită de la baza 86 aeriană Borcea.",
+      "Sistemele de apărare aeriană cu bază la sol au fost trecute în poziție de trageri."
+    ],
+    "acct_0703": [],
+    "acct_0218": [],
+    "acct_0648": [
+      "A fost o bubuitură foarte puternică în cartierul vorbitorului.",
+      "Ora bubuiturii a fost în jurul orei 1.52 sau 2.",
+      "Cu 30 de minute înainte de bubuitură, a venit o alertă.",
+      "Alerta a comunicat că ceva va cădea de sus și că oamenii trebuie să rămână în casă."
+    ],
+    "acct_0442": [
+      "Un dron a lovit într-un apartament.",
+      "Persoane au fost ucite sau rănite în urma loviturii dronului.",
+      "S-a trebuit să se întoarcă acasă din Mazepa.",
+      "A trebuit să existe eliberare în acea locație.",
+      "Un dron a lovit într-un apartament.",
+      "Persoane au fost ucite sau rănite în urma loviturii dronului.",
+      "S-a trebuit să se întoarcă acasă din Mazepa.",
+      "A trebuit să existe eliberare în acea locație."
+    ],
+    "acct_0336": [
+      "Spre deosebire de alte locații, evenimentul a avut loc în județul Galați.",
+      "RoAlert a emis o alertă.",
+      "Alerta indica posibilitatea ca ceva să cadă din cer.",
+      "Alerta prevedea un timp de adăpostire de 90 de minute."
+    ],
+    "acct_0936": [
+      "O dronă rusească s-a prăbușit peste un bloc de locuințe în Galați.",
+      "Doi oameni au fost răniți în urma incidentului din Galați.",
+      "S-a solicitat evacuarea mai multor locatari în Galați.",
+      "Nicușor Dan a anunțat că va lua măsuri dure împotriva Federației Ruse.",
+      "Șeful statului a declarat că a trimis un mesaj Rusiei să presească urgent România cu toate dispozitivele pe care le au.",
+      "Autoritățile au decis închiderea Consulatului General al Federației Ruse din Constanța.",
+      "Moscova a răspuns că va lua măsuri de plan diplomatic."
+    ],
+    "acct_0647": [
+      "Drona căzută la Galați este ucrainiană.",
+      "Drona căzută la Galați nu este o dronă rusească.",
+      "Informația despre drona provine din surse ale direcțiilor generale de informații ale armatei."
+    ],
+    "acct_0538": [],
+    "acct_0124": [
+      "O persoană (prietena vorbitorului) a trăit în Irak în timpul a trei războaie.",
+      "Au fost trimise drone de către Rusia către Ucraina (presupus implicit prin contextul 'către noi').",
+      "Ușile din casa vorbitorului sunt fabricate din sticlă.",
+      "Victimele colaterale în război pot fi rănite sau decedate din cauza impactului exploziilor asupra construcțiilor vecine.",
+      "Aplicarea unui scoci în formă de X pe geam poate reduce fragmentarea acestuia în cazul unui impact."
+    ],
+    "acct_0938": [],
+    "acct_0327": [
+      "Există posibilitatea caderii unor obiecte din spațiul aerian.",
+      "S-a auzit o bubuitură în zona Basic S.",
+      "O dronă a căzut pe un bloc.",
+      "În bubui există o casă.",
+      "În bubui există un apartament."
+    ],
+    "acct_0241": [],
+    "acct_0332": [
+      "O dronă rusească s-a prăbușit peste un bloc în Galați.",
+      "Informația despre prăbușirea dronei rusești este prezentă pe internet.",
+      "Nicușor a spus că rușii încă vin."
+    ],
+    "acct_1054": [
+      "Persoana numită Bolozan este bună de puscărie.",
+      "Bolozan a omorât oameni pentru bani.",
+      "Bolozan a furat bani de la popor.",
+      "S-a produs o dronă la blocul întreg.",
+      "Bolozan a ridicat prețul mai în sus.",
+      "S-a făcut război mondial în cauza la TBEA.",
+      "Persoanele implicate nu au vrut să plece din Palatul Coltroceni.",
+      "Oamenii au fost uciși cu drone.",
+      "Persoana numită Bolozan este bună de puscărie.",
+      "Bolozan a omorât oameni pentru bani.",
+      "Bolozan a furat bani de la popor."
+    ],
+    "acct_0624": [
+      "Armata a fost implicată în evenimentul respectiv.",
+      "S-a produs o explozie.",
+      "Există rămășiți de drone.",
+      "Rămășițele conțin doar o aripă.",
+      "Obiectul a fost condus către un deal.",
+      "Obiectul a fost controlat prin telecomandă.",
+      "Armata a fost implicată în evenimentul respectiv.",
+      "S-a produs o explozie.",
+      "Există rămășiți de drone.",
+      "Rămășițele conțin doar o aripă.",
+      "Obiectul a fost condus către un deal.",
+      "Obiectul a fost controlat prin telecomandă."
+    ],
+    "acct_1046": [
+      "Corona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.",
+      "Piloții români au avut doar 4 minute să o doboare.",
+      "Piloții români nu au tras."
+    ],
+    "acct_0152": [
+      "O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un săpt de electricitate în Galație.",
+      "Drona s-a prăbușit",
+      "S-a săpat o adâncime de 3 centimetri.",
+      "O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un săpt de electricitate în Galație.",
+      "S-a săpat o adâncime de 3 centimetri.",
+      "Echipa de pirotehnici este prezentă la locul incidentului."
+    ],
+    "acct_0453": [
+      "Un grup de 43 de drone a venit din partea estică.",
+      "Dronele au traversat Ucraina.",
+      "Dronele au traversat la o distanță de 20-30 de kilometri de la nord de Dunăre.",
+      "Traiectoria dronelor a fost dinspre est spre vest pe măsură ce au trecut pe teritoriul ucrainian.",
+      "O parte din drone a fost dobărită.",
+      "Una dintre drone a fost lovită probabil deasupra orașului Reni.",
+      "Traiectoriile dronelor s-au modificat după ce au fost lovite.",
+      "Drona a fost lovită kinetic."
+    ],
+    "acct_0602": [],
+    "acct_0071": [
+      "O dronă a lovit un bloc din Galație, Ucraina.",
+      "Există clipuri pe internet cu soldați din armata Ucrainei care doboresc drone folosind o mitralieră grea montată pe o camionetă.",
+      "Costurile pentru a doborî o dronă folosind o mitralieră pot fi de câteva sute de dolari.",
+      "Sistemele antiaeriene Oerlikon există.",
+      "Sistemele Gepard există.",
+      "Fermieri din Ucraina doboresc drone folosind pușci cu alice.",
+      "Există mitraliere grele specifice care se montează pe elicoptere."
+    ],
+    "acct_0954": [
+      "Un dron româties a atins un bărbat în România în noaptea de azi.",
+      "Ucraina împărtășează România în această situație."
+    ],
+    "acct_0699": [
+      "O dronă rusească a intrat într-un bloc din Galaț.",
+      "Drona a distrus un apartament în Galaț.",
+      "Două persoane au fost rănite în urma incidentului cu drona din Galaț.",
+      "Purtătorul de cuvânt al armatei române a fost intervievat despre motivul pentru care nu a fost doborâtă drona.",
+      "Purtătorul de cuvânt al armatei române a declarat că nu au putut doborî drona.",
+      "Simeon a făcut o declarație referitoare la competența statului în dărâmarea dronelor.",
+      "Călin Georgescu a fost intervievat la Tuca."
+    ],
+    "acct_0148": [
+      "Există discuții în permanență între Ministerul Apărării și Administrația Prezidențială.",
+      "S-a avut o discuție ieri cu Ministrul Apărării din Spania.",
+      "S-a avut o discuție ieri cu Marco Rute, secretarul general al NATO.",
+      "România este prezentă și relevantă în cadrul alianței.",
+      "O dronă a fost doborită ieri de piloții spanioli.",
+      "Piloții spanioli au controlat drona în colaborare cu militarii români de la Centrul de Monitorizare și Control."
+    ],
+    "acct_0712": [],
+    "acct_0808": [
+      "O dronă cu încărcătură explozivă s-a prăbușit peste o casă din orașul Galați, la periferie, în timpul nopții.",
+      "Anexa unei gospodării a fost distrusă de prăbușirea dronei.",
+      "Un stâlp de electricitate a fost afectat de prăbușirea dronei.",
+      "Peste 500 de persoane au fost evacuate din zona incidentului.",
+      "Zona incidentului a fost închisă.",
+      "O echipă de specialiști a ridicat și a transportat resturile dronei într-un loc sigur pentru o detonare controlată.",
+      "Ministerul Apărării a declarat că a detectat mai multe drone în timpul nopții."
+    ],
+    "acct_0428": [
+      "Există persoane din România care susțin că drona este ucraineană.",
+      "Ministerul Apărării a analizat drona.",
+      "Drona este rusoacă.",
+      "Dronele ucrainene vin ca atac sau ca o ripostă la invazia lui Putin.",
+      "Au avut loc bombardamente asupra Chievă.",
+      "Au existat fașe ruse."
+    ],
+    "acct_0805": [
+      "Profesorul Filu a ajutat vorbitorul."
+    ],
+    "acct_0409": [
+      "Rușii au declarat că anumite posturi media (precizat Antena 3) nu au nicio treabă.",
+      "România trebuie să ia o distribuție dacă sunt victime."
+    ],
+    "acct_0024": [],
+    "acct_0828": [
+      "O dronă cu 50 de kg explozibil a fost lansată în zona Galați.",
+      "Ucrainenii au recunoscut că drona din Galați a fost trimisă de către ei.",
+      "Traiectoria dronei din Galați a fost schimbată pentru a ajunge în România.",
+      "O dronă marină ucraineană a explodat lângă un terminal petrolier în Constanța.",
+      "Rusia bombardează de 2 ani de zile la sute de metri de granița României.",
+      "Granița României este granița Uniunii Europene.",
+      "Granița României este granița NATO."
+    ],
+    "acct_0275": [
+      "Drona era în Zodia Gemeni.",
+      "Sistemul antirachetă este fecioară.",
+      "Drona nu avea rovinietă.",
+      "Drona a fost amendată pentru deranjarea ordinii publice.",
+      "A fost încadrată o brigadă de porumbei tactici.",
+      "Brigada de porumbei tactici va redirecționa dronele către țările calde.",
+      "Un coleg subofițer a fost afectat de drona.",
+      "Subofițerul se uita pe filmare când drona a făcut lumină."
+    ],
+    "acct_0727": [
+      "O dronă rusă a intrat în spațiul aerian românesc.",
+      "Drona a explodat pe acoperișul unui bloc din Galaț.",
+      "Ministerul Apărării a emis un comunicat în care afirmă că obiectivul a fost urmărit de radare.",
+      "România a ridicat două avioane de vânătoare F-6 pentru a urmări drona.",
+      "Sistemul de alertă a trimis mesaje ro-alert către cetățeni.",
+      "Există profile false pe Facebook care promovează propaganda că drona era ucraineană."
+    ],
+    "acct_0629": [
+      "O dronă a căzut într-un oraș mare din România.",
+      "Fragmente de dronă au căzut în timpul nopții în zona Bariera Traian din Galați.",
+      "O anexă gospodărească a fost avariată.",
+      "Un stâlp de electricitate a fost avariat.",
+      "Autoritățile au intervenit imediat.",
+      "Nu au fost raportate victime.",
+      "Ministerul Apărării a declarat că incidentul a avut loc în contextul unor atacuri rusești în Ucraina, în apropierea graniței cu România."
+    ],
+    "acct_0571": [
+      "Primarul a declarat că obiectul era o dronă de mici dimensiuni.",
+      "Ministerul Apărării a declarat că au urmărit o dronă pe radar.",
+      "Ministerul Apărării a declarat că au ridicat avioane și un elicopter.",
+      "Brigada antiterror a intervenit în zona incidentului.",
+      "Accesul în zona incidentului a fost blocat."
+    ],
+    "acct_0445": [
+      "Evenimentul are loc în zona de nord a orașului Galați, în cartierul Bariera Traianei.",
+      "Au fost evacuate aproximativ 217 persoane până în acel moment.",
+      "Evacuarea vizează 110 case.",
+      "Evacuarea este efectuată în mod preventiv pe o rază de 200 de metri.",
+      "Autoritățile intenționează să ridice drona din locul în care a căzut, să o transporte și să o detoneze într-un loc sigur.",
+      "Drona a căzut în gospodăria unui locatar, mai precis pe un atelier de tâmplărie.",
+      "Bucăți din dronă au căzut pe jos și în curțile alăturate."
+    ],
+    "acct_0111": [],
+    "acct_0697": [
+      "S-a emis o alertă de drone în județul Galați.",
+      "Oamenii au primit mesaje Ro-Alert.",
+      "Orașul Galați este survolat de avioane și elicoptere ale armatei.",
+      "Persoanele din județul Galați au primit instrucțiuni de a se adăpostit.",
+      "Ministerul Apărării Naționale a declarat că sistemul de supraveghere radar a detectat semnale intermitente în spațiul aerian al Republicii Moldova în zona Cahul.",
+      "Unul dintre semnalele radar a apărut în zona localităților Gălățene, Târgu și Bujor."
+    ],
+    "acct_0282": [
+      "Echipele care au fost în teren au oferit claritate privind apartenența dronei.",
+      "Drona este o dronă a Federației Ruse.",
+      "Drona a avut explozibil.",
+      "Ambasadorul nu a confirmat apartenența dronei.",
+      "Au existat incidente similare în țările Baltice.",
+      "Au existat incidente similare în alte țări de pe flancul estic."
+    ],
+    "acct_0203": [],
+    "acct_0842": [
+      "Există o dronă GERAN la Galați.",
+      "Există o dronă GERAN din Ucraina.",
+      "Ușa de geam de la balcon este intactă.",
+      "Geamul de deasupra caloriferului este intact.",
+      "Caloriferul este intact.",
+      "Obiectele plasate pe calorifer sunt intacte și nemișcate.",
+      "Blatul de la bucătărie este intact.",
+      "Cârpa de pe blatul de la bucătărie nu s-a mișcat din loc."
+    ],
+    "acct_0913": [
+      "Drone și obiecte zburătoare au intrat în spațiul aerian românesc din zona de conflict.",
+      "Un număr de zeci de drone au atacat românii care locuiesc în localitatea Reni.",
+      "Localitatea Reni a făcut parte din România în perioada interbelică.",
+      "Ministrul Apărării a făcut o intervenție în legătură cu incidentul din Galați.",
+      "Armele din programul SAFE nu sunt adaptate pentru un război purtat în anul 2026.",
+      "Ministrul Apărării a declarat că proiectele pe programul SAFE au mers mai departe."
+    ]
+  },
+  "n_videos": 99,
+  "n_accounts": 75,
+  "params": {
+    "backend": "gpu",
+    "model": "google/gemma-4-12B-it",
+    "prompt": "structured",
+    "embed_model": "BAAI/bge-m3",
+    "top_k_claims": 20,
+    "sim_threshold": 0.75,
+    "accounts": "all",
+    "judged": false,
+    "judge_model": null
+  }
+}

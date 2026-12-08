@@ -1,0 +1,4155 @@
+{
+ "runs": {
+  "prompt_bench_results.json": "fp16, 4 models (preliminary, 4 prompts x 6 transcripts)",
+  "prompt_bench_gemma3_bf16.json": "bf16 re-run: float16 emitted empty strings for the gemma-3 family",
+  "prompt_bench_local_RoGemma3-4B.json": "local CPU run of RoGemma3-4B"
+ },
+ "rows": [
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 17.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 16.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 14.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 14.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 16.0,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 15.6,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 14.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 14.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "baseline",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 14.5,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați",
+    "Două persoane sunt internate în spital cu răni în urma exploziei",
+    "Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Federația Rusă și se îndreptau către Ucraina",
+    "Drona a fost identificată în momentul în care a intrat pe teritoriul României de radarele militare",
+    "Parchetul General a deschis un dosar penal în urma exploziei, infracțiunea fiind tentativă de omor"
+   ],
+   "grounded": [
+    1.0,
+    0.88,
+    1.0,
+    1.0,
+    0.91
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"O dronă rusească a explodat pe un bloc de locuințe din Galați\", \"Două persoane sunt internate în spital cu răni în urma exploziei\", \"Președintele Nicușor Dan a declarat că aparatul de zbo"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "baseline",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.",
+    "Această afirmație nu poate fi verificată fără informații suplimentare, cum ar fi data nașterii vorbitorului sau înregistrările oficiale ale magistraturii lor.",
+    "Am fost națională de grefiere aproape 15 ani.",
+    "Această afirmație nu poate fi verificată fără informații suplimentare, cum ar fi înregistrările oficiale ale istoricului de muncă al vorbitorului.",
+    "Urmărirea penală a durat opt ani."
+   ],
+   "grounded": [
+    1.0,
+    0.15,
+    1.0,
+    0.17,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.\", \"Am fost națională de grefiere aproape 15 ani.\", \"Urmărirea penală a durat opt ani.\", \"Curtea "
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "baseline",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli, dar nu funcționează pentru marile acte de corupție",
+    "Politicienii își pun apropiații pe funcții, încep să dea contracte cu dedicație, împart la cine trebuie, vor să-ți asigure că nu vor face pușcărie",
+    "Puterea corupe, iar puterea absolută corupe în mod absolut",
+    "După zeci de ani de socialism, Argentina a votat pentru prima dată un libertarian, Pemilei",
+    "Dacă vrem să ne rezolvăm justiția, trebuie să facem curte cu jurați, nu cu judecători"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    0.8,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli, dar nu funcționează pentru marile acte de corupție\", \"Politicienii își pun apropiații pe funcții, înce"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "baseline",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "Dronele Shahed sunt foarte recognoscibile, dronele ucraineene nici măcar nu seamănă cu ele",
+    "Distanța de la malul ucrainean și până în Galați este de 14 km până la locul unde a căzut această dronă",
+    "Nu a existat niciun fel de semnal din partea României că, după toate atacurile cu drone, România va desfășura trupe NATO în Ucraina, pentru a apăra Ucraina",
+    "Dacă ar fi fost un ordin ca dronul respectiv să fie bruiat intenționat, acest lucru s-ar fi aflat până la urmă",
+    "Rusia a atacat România intenționat, spun că aceea nu a fost o dronă ucraineană și Ucraina nu este responsabilă pentru prăbușirea acelei drone"
+   ],
+   "grounded": [
+    0.78,
+    1.0,
+    0.88,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Dronele Shahed sunt foarte recognoscibile, dronele ucraineene nici măcar nu seamănă cu ele\", \"Distanța de la malul ucrainean și până în Galați este de 14 km până la locul unde a căzut ace"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "baseline",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 14.3,
+   "n_claims": 5,
+   "claims": [
+    "În medie, țările europene au 20 de ore de predare pe săptămână",
+    "Germania are 24-25 de ore de predare pe săptămână",
+    "În România, vor fi jumătate din posturile la plata cu ora",
+    "Vor fi mai mulți profesori titulari la clasă",
+    "Profesorii vor trebui să lucreze două ore în plus pe săptămână"
+   ],
+   "grounded": [
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    0.83
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"În medie, țările europene au 20 de ore de predare pe săptămână\", \"Germania are 24-25 de ore de predare pe săptămână\", \"În România, vor fi jumătate din posturile la plata cu ora\", \"Vor fi "
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "baseline",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "El a fost în cușcă cu șobolanii până acum",
+    "El a ieșit din cușcă și a aprins lumina",
+    "Toți au fost împreună",
+    "Alții sunt șobolani",
+    "Ei dau din întrerupător"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    0.67,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "raw_head": "{\"claims\": [\"El a fost în cușcă cu șobolanii până acum\", \"El a ieșit din cușcă și a aprins lumina\", \"Toți au fost împreună\", \"Alții sunt șobolani\", \"Ei dau din întrerupător\"]}\nDesigur, aici sunt afirm"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "strict",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 14.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"două persoane sunt internate în spital cu răni în urma exploziei\", \"președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Fede"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "strict",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 14.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"26 de ani de magistratură\", \"19 la Curtea de Apel București la secția 1-i penal\", \"15 ani de grefiere națională\", \"8 ani de urmărire penală\", \"2 și un sfert de ani de magistratură\", \"2 și"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "strict",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 14.5,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": []}\nTranscrierea nu conține afirmații verificabile.\nIată o listă de afirmații verificabile din transcriere:\n\n{\"claims\": [\n  {\"text\": \"A dizolvat aproape toate instituțiile statului.\", \"sour"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "strict",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 14.3,
+   "n_claims": 2,
+   "claims": [
+    "Dronele Shahed sunt foarte recognoscibile, dronele ucraineene nici măcar nu seamănă cu ele.",
+    "Distanța de la malul ucrainean și până în Galați este de 14 km până la locul unde a căzut această dronă."
+   ],
+   "grounded": [
+    0.78,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Dronele Shahed sunt foarte recognoscibile, dronele ucraineene nici măcar nu seamănă cu ele.\", \"Distanța de la malul ucrainean și până în Galați este de 14 km până la locul unde a căzut ac"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "strict",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "16 ore sau 18 ore pe săptămână",
+    "20 de ore",
+    "medie europeană de 20 de ore",
+    "Germania 24-25 de ore",
+    "160.000 de posturi de titulari"
+   ],
+   "grounded": [
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"16 ore sau 18 ore pe săptămână\", \"20 de ore\", \"medie europeană de 20 de ore\", \"Germania 24-25 de ore\", \"160.000 de posturi de titulari\", \"30.000 la plata cu ora\", \"peste 40.000 de posturi"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "strict",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 14.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": []}\nTranscrierea nu conține nicio afirmație verificabilă.\nTranscrierea este o descriere narativă a unei scene și nu conține nicio afirmație verificabilă.\nTranscrierea este o descriere narat"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "fewshot",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați, România.",
+    "Două persoane au fost internate în spital cu răni în urma exploziei.",
+    "Drona a fost identificată de radarele militare în momentul în care a intrat în spațiul aerian al României.",
+    "Două avioane F-16 și un elicopter IAR-330 au fost ridicate pentru a urmări drona.",
+    "Parchetul General a deschis un dosar penal în urma exploziei, infracțiunea fiind tentativă de omor."
+   ],
+   "grounded": [
+    1.0,
+    0.88,
+    1.0,
+    0.75,
+    0.91
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "Iată afirmațiile factuale verificabile extrase din transcriere:\n\n```json\n{\n  \"claims\": [\n    \"O dronă rusească a explodat pe un bloc de locuințe din Galați, România.\",\n    \"Două persoane au fost inter"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "fewshot",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.",
+    "Am fost națională de grefiere aproape 15 ani.",
+    "Dosarul a durat opt ani și discutăm la momentul la care acest dosar se va soluționa printr-o hotărâre judecătorească definitivă.",
+    "Curtea de Apel nu este aici să tragă concluzii, am prezentat niște împrejurări factuale și cu dovezi, gândirea critică a fiecăruia dintre noi va decide cum folosește aceste informații.",
+    "Nu tragem concluzii, am prezentat aceste informații, vă rog."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "Iată afirmațiile factuale verificabile extrase din transcriere:\n\n```json\n{\n  \"claims\": [\n    \"Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.\",\n    \"Am fost "
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "fewshot",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "Dunărea a ajuns la cel mai mic debit din ultimii 50 de ani",
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli, dar nu funcționează pentru marile acte de corupție",
+    "Politicienii pun apropiații pe funcții, încep să dea contracte cu dedicație și împart la cine trebuie",
+    "Lord Acton a spus: 'Puterea corupe, iar puterea absolută corupe în mod absolut'",
+    "Argentina a votat pentru un libertarian, Pemilei, după zeci de ani de socialism"
+   ],
+   "grounded": [
+    0.0,
+    1.0,
+    1.0,
+    0.86,
+    0.88
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "Iată afirmațiile factuale verificabile extrase din transcriere:\n\n```json\n{\n  \"claims\": [\n    \"Dunărea a ajuns la cel mai mic debit din ultimii 50 de ani\",\n    \"Justiția funcționează pentru acte simple"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "fewshot",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 14.3,
+   "n_claims": 3,
+   "claims": [
+    "Dronele Shahed sunt foarte recognoscibile, dronele ucraineene nici măcar nu seamănă cu ele.",
+    "Distanța de la malul ucrainean și până în Galați este de 14 km până la locul unde a căzut această dronă.",
+    "Nu a existat niciun fel de semnal din partea României că, după toate atacurile cu drone, România va desfășura trupe NATO în Ucraina pentru a apăra Ucraina."
+   ],
+   "grounded": [
+    0.78,
+    1.0,
+    0.88
+   ],
+   "tautology": [
+    false,
+    false,
+    false
+   ],
+   "raw_head": "Iată afirmațiile factuale verificabile extrase din transcriere:\n\n```json\n{\n  \"claims\": [\n    \"Dronele Shahed sunt foarte recognoscibile, dronele ucraineene nici măcar nu seamănă cu ele.\",\n    \"Distanț"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "fewshot",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 14.3,
+   "n_claims": 5,
+   "claims": [
+    "Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore",
+    "Suntem într-o medie europeană de 20 de ore",
+    "În Germania 24-25 de ore",
+    "În loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora",
+    "Mai mulți copii din România vor beneficia de profesori titulari la clasă"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore\", \"Suntem într-o medie europeană de 20 de ore\", \"În Germania 24-25 de ore\", \"În loc de 160.000 de posturi "
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "fewshot",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 14.3,
+   "n_claims": 5,
+   "claims": [
+    "El a fost în cușca cu șobolanii până acum",
+    "Ei au fost împreună",
+    "Ei au aprins lumina",
+    "Alții sunt șobolani",
+    "Ei sunt la fel de șobolani ca și ceilalți"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"El a fost în cușca cu șobolanii până acum\", \"Ei au fost împreună\", \"Ei au aprins lumina\", \"Alții sunt șobolani\", \"Ei sunt la fel de șobolani ca și ceilalți\"]}\n```\nIată afirmațiile"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "extractive",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina.",
+    "Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Federația Rusă și se îndreptau către Ucraina.",
+    "Drona de tip Gheran II a lovit acoperișul acestui bloc de 10 etaje.",
+    "Impactul a fost unul extrem de puternic.",
+    "Drona a perforat acoperișul blocului"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina. \",\"Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "extractive",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 14.5,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.",
+    "Am fost toată viața mea magistrat.",
+    "Am fost națională de grefiere aproape 15 ani.",
+    "Urmărirea penală a durat opt ani.",
+    "Nu putem să facem aprecieri, vă pot spune doar factual, așa cum am prezentat și materialul."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.\", \"Am fost toată viața mea magistrat.\", \"Am fost națională de grefiere aproape 15 ani.\", \"Urmări"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "extractive",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 14.7,
+   "n_claims": 5,
+   "claims": [
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli, dar nu funcționează pentru marile acte de corupție.",
+    "Politicienii după ce au acces la banul public și încep și fură prin tot felul de șmecherii.",
+    "Își pun apropiații pe funcții, încep să dea contracte cu dedicație, împart la cine trebuie, vor să-ți asigure că nu vor face pușcărie.",
+    "Trebuie să înțelegem că nu putem schimba România schimbând marionetele.",
+    "Trebuie înțeles că singura modalitate prin care putem schimba ceva cu adevărat în România este să luăm exemplul Argentinei care după zeci de ani de socialism a votat pentru prima oară un libertarian, Pemilei."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli, dar nu funcționează pentru marile acte de corupție.\", \"Politicienii după ce au acces la banul public ș"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "extractive",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 14.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"Dronele Shahed sunt foarte recognoscibile, dronele ucraineene nici măcar nu seamănă cu ele.\", \"Ucraina nu ar fi avut niciun interes să bruieze intenționat acea dronă pentru a lovi România"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "extractive",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 14.4,
+   "n_claims": 5,
+   "claims": [
+    "Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore.",
+    "Vi s-au dat datele că suntem într-o medie europeană de 20 de ore, în Germania 24-25 de ore.",
+    "Ori o țară care trăiește pe datorie vreți să rămână cu normele de predare la nivelul cel mai de jos sau peste tot, inclusiv în această zonă, trebuie să le pună la un nivel decent, stimați colegi.",
+    "Și asta s-a făcut și asta înseamnă că în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora și deci mai mulți copii din România vor beneficia de profesori titulari la clasă.",
+    "E adevărat, vor trebui să lucreze două ore în plus. Dar ca normă de predare săptămânală, și într-adevăr Ministerul, și trebuie să facem asta, să debirocratizăm activitățile auxiliare în așa fel încât să nu-și consume timpul cu lucruri care nu înseamnă contact cu elevii."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore.\", \"Vi s-au dat datele că suntem într-o medie europeană de 20 de ore, în Germania 24-25 de ore.\", \"Ori o țară care"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoGemma2-9b-Instruct-2025-04-23",
+   "prompt": "extractive",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 14.5,
+   "n_claims": 5,
+   "claims": [
+    "El a fost în cușca cu șobolanii până acum.",
+    "Ei au fost toți împreună.",
+    "Ei aprind lumina.",
+    "Alții sunt șobolanii.",
+    "Ei sunt la fel de șobolani ca și ceilalți."
+   ],
+   "grounded": [
+    1.0,
+    0.67,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"El a fost în cușca cu șobolanii până acum.\", \"Ei au fost toți împreună.\", \"Ei aprind lumina.\", \"Alții sunt șobolanii.\", \"Ei sunt la fel de șobolani ca și ceilalți.\"]}\nIată răspunsul în fo"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 4.5,
+   "n_claims": 5,
+   "claims": [
+    "Drona rusească a explodat pe un bloc de locuințe din Galați",
+    "Două persoane sunt internate în spital cu răni în urma exploziei",
+    "Drona a fost identificată în momentul în care a intrat pe teritoriul României de radarele militare",
+    "Drona a perforat acoperișul blocului, a intrat pe scara liftului și chiar a explodat",
+    "Drona a lovit acoperișul blocului cu 10 etaje din centrul Galațiului"
+   ],
+   "grounded": [
+    1.0,
+    0.88,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Drona rusească a explodat pe un bloc de locuințe din Galați\", \"Două persoane sunt internate în spital cu răni în urma exploziei\", \"Drona a fost identificată în momentul în care a intrat p"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 8.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"Curtea de Apel București are 26 de ani de magistratură\", \"19 ani la Curtea de Apel București la secția 1-i penal\", \"Conducerea nu ne ajută de niciun fel\", \"Schimbările care operează în co"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 3.7,
+   "n_claims": 5,
+   "claims": [
+    "Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut",
+    "Pentru că instituțiile statului... Adună interese, adună corupție",
+    "Dacă vrem să avem o România liberă, trebuie să dizolvăm marea majoritate a instituțiilor de stat",
+    "Dacă vrem să ne rezolvăm justiția, trebuie să facem curte cu jurați, nu cu judecători",
+    "Reducerea taxelor și impozitorilor"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    0.91,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut\", \"Pentru că instituțiile statului... Adună interese, adună corupție\", \"Dacă vrem să avem o România liberă, t"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 3.0,
+   "n_claims": 5,
+   "claims": [
+    "Dronele Shahed sunt foarte recognoștibile",
+    "Dronele ucraineene nici măcar nu seamănă cu dronele Shahed",
+    "Distanța de la malul ucrainean până în Galați este de 14 km",
+    "Distanța de la malul ucrainean până în Galați este de 14 km",
+    "Rusia a atacat România intenționat"
+   ],
+   "grounded": [
+    1.0,
+    0.83,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Dronele Shahed sunt foarte recognoștibile\", \"Dronele ucraineene nici măcar nu seamănă cu dronele Shahed\", \"Distanța de la malul ucrainean până în Galați este de 14 km\", \"Distanța de la ma"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 2.2,
+   "n_claims": 5,
+   "claims": [
+    "20 de ore este media europeană de predare",
+    "Germania are 24-25 ore de predare pe săptămână",
+    "România are 160.000 de posturi de titulari",
+    "30.000 de posturi sunt la plata cu ora",
+    "40.000 de posturi sunt susținute de suplinitori"
+   ],
+   "grounded": [
+    0.5,
+    1.0,
+    1.0,
+    0.67,
+    0.75
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"20 de ore este media europeană de predare\", \"Germania are 24-25 ore de predare pe săptămână\", \"România are 160.000 de posturi de titulari\", \"30.000 de posturi sunt la plata cu ora\", \"40.0"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 2.2,
+   "n_claims": 5,
+   "claims": [
+    "el a fost în cușca cu șobolanii până acum",
+    "au fost împreună",
+    "au aprins lumina",
+    "și alții sunt șobolanii",
+    "și ei sunt la fel de șobolani ca și ceilalți"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"el a fost în cușca cu șobolanii până acum\", \"au fost împreună\", \"au aprins lumina\", \"și alții sunt șobolanii\", \"și ei sunt la fel de șobolani ca și ceilalți\", \"au dat din întrerupător\"]}"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 8.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"O dronă rusească a explodat pe un bloc de locuințe din Galați\", \"Impactul a fost urmat de un incendiu\", \"Două persoane sunt internate în spital cu răni\", \"Cel mai grav incident cu o dronă"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 8.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"19 ani de magistratură\", \"19 ani la Curtea de Apel București\", \"8 ani de urmărire penală\", \"8 ani de urmărire penală\", \"15 ani de grefier național\", \"15 ani de grefier național\", \"8 ani d"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 0.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": []}"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 2.7,
+   "n_claims": 5,
+   "claims": [
+    "Drona a fost o dronă Shahed",
+    "Drona avea inscripția 'nu atinge' în rusă",
+    "Drona nu era o dronă ucraineană",
+    "Distanța de la malul ucrainean până la Galați este de 14 km",
+    "Rusia este responsabilă pentru atacul asupra României"
+   ],
+   "grounded": [
+    1.0,
+    0.8,
+    1.0,
+    1.0,
+    0.71
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Drona a fost o dronă Shahed\", \"Drona avea inscripția 'nu atinge' în rusă\", \"Drona nu era o dronă ucraineană\", \"Distanța de la malul ucrainean până la Galați este de 14 km\", \"Rusia este re"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 3.3,
+   "n_claims": 5,
+   "claims": [
+    "20 de ore",
+    "24-25 de ore",
+    "160.000 de posturi de titulari",
+    "30.000 la plata cu ora",
+    "40.000 de posturi susținute de suplinitori"
+   ],
+   "grounded": [
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"20 de ore\", \"24-25 de ore\", \"160.000 de posturi de titulari\", \"30.000 la plata cu ora\", \"40.000 de posturi susținute de suplinitori\", \"jumătate din posturile la plata cu ora\", \"mai mulți "
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 0.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": []}"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 4.2,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați",
+    "Două persoane sunt internate în spital cu răni în urma exploziei",
+    "Cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina",
+    "Drona a fost identificată în momentul în care a intrat pe teritoriul României de radarele militare",
+    "Parchetul General a deschis un dosar penal în urma exploziei, infracțiunea fiind tentativă de omor"
+   ],
+   "grounded": [
+    1.0,
+    0.88,
+    1.0,
+    1.0,
+    0.91
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"O dronă rusească a explodat pe un bloc de locuințe din Galați\", \"Două persoane sunt internate în spital cu răni în urma exploziei\", \"Cel mai grav incident cu o dronă rusească în România d"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 5.1,
+   "n_claims": 5,
+   "claims": [
+    "Curtea de Apel București a decis înlocuirea judecătorului Cătălin Pavel în martie 2023",
+    "Curtea de Apel București a decis înlocuirea judecătorului Cătălin Pavel în martie 2023",
+    "Curtea de Apel București a decis înlocuirea judecătorului Cătălin Pavel în martie 2023",
+    "Curtea de Apel București a decis înlocuirea judecătorului Cătălin Pavel în martie 2023",
+    "Curtea de Apel București a decis înlocuirea judecătorului Cătălin Pavel în martie 2023"
+   ],
+   "grounded": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Curtea de Apel București a decis înlocuirea judecătorului Cătălin Pavel în martie 2023\", \"Curtea de Apel București a decis înlocuirea judecătorului Cătălin Pavel în martie 2023\", \"Curtea "
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 2.6,
+   "n_claims": 5,
+   "claims": [
+    "Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut",
+    "Argentina a votat pentru prima dată un libertarian, Pemilei",
+    "Argentina a dizolvat aproape toate instituțiile statului",
+    "Argentina a descentralizat puterea",
+    "Reducerea taxelor și impozitorilor"
+   ],
+   "grounded": [
+    1.0,
+    0.71,
+    0.83,
+    0.67,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut\", \"Argentina a votat pentru prima dată un libertarian, Pemilei\", \"Argentina a dizolvat aproape toate instituț"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 2.6,
+   "n_claims": 5,
+   "claims": [
+    "Drona a fost o dronă Shahed",
+    "Drona avea inscripția 'nu atinge' în rusă",
+    "Drona nu era o dronă ucraineană",
+    "Drona nu a fost bruită intenționat de ucraineni",
+    "Rusia este responsabilă pentru atacul asupra României"
+   ],
+   "grounded": [
+    1.0,
+    0.8,
+    1.0,
+    0.6,
+    0.71
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Drona a fost o dronă Shahed\", \"Drona avea inscripția 'nu atinge' în rusă\", \"Drona nu era o dronă ucraineană\", \"Drona nu a fost bruită intenționat de ucraineni\", \"Rusia este responsabilă p"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 8.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore\", \"Vi s-au dat datele că suntem într-o medie europeană de 20 de ore\", \"În Germania 24-25 de ore\", \"Ori o țară care"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 2.1,
+   "n_claims": 5,
+   "claims": [
+    "Șobolanii au fost în cușcă până acum",
+    "Șobolanii au ieșit din cușcă",
+    "Șobolanii au aprins lumina",
+    "Alții sunt șobolani",
+    "Șobolanii dau din întrerupător"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Șobolanii au fost în cușcă până acum\", \"Șobolanii au ieșit din cușcă\", \"Șobolanii au aprins lumina\", \"Alții sunt șobolani\", \"Șobolanii dau din întrerupător\"]}"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 4.9,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+    "Două persoane sunt internate în spital cu răni în urma exploziei.",
+    "Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Federația Rusă și se îndreptau către Ucraina.",
+    "Drona a fost identificată în momentul în care a intrat pe teritoriul României de radarele militare.",
+    "Parchetul General a deschis un dosar penal în urma exploziei, infracțiunea fiind tentativă de omor."
+   ],
+   "grounded": [
+    1.0,
+    0.88,
+    1.0,
+    1.0,
+    0.91
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"O dronă rusească a explodat pe un bloc de locuințe din Galați.\", \"Două persoane sunt internate în spital cu răni în urma exploziei.\", \"Președintele Nicușor Dan a declarat că aparatul de z"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 8.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal\", \"Am fost toată viața mea magistrat\", \"Am fost națională de grefiere aproape 15 ani\", \"Înlocuire"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 4.4,
+   "n_claims": 5,
+   "claims": [
+    "Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut.",
+    "Pentru că instituțiile statului... Adună interese, adună corupție.",
+    "Dacă vrem să avem o România liberă, trebuie să dizolvăm marea majoritate a instituțiilor de stat, să lăsăm privați să-și facă treaba.",
+    "Dacă vrem să ne rezolvăm justiția, trebuie să facem curte cu jurați, nu cu judecători.",
+    "Reducerea taxelor și impozitorilor. Reducerea instituțiilor de stat."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    0.93,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut.\", \"Pentru că instituțiile statului... Adună interese, adună corupție.\", \"Dacă vrem să avem o România liberă,"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 2.8,
+   "n_claims": 5,
+   "claims": [
+    "Dronele Shahed sunt foarte recognoșcibile",
+    "Dronele ucraineene nici măcar nu seamănă cu ele",
+    "Distanța de la malul ucrainean și până în Galați este de 14 km",
+    "Rusia a atacat România intenționat",
+    "Ucraina nu este responsabilă pentru prăbușirea acelei drone"
+   ],
+   "grounded": [
+    0.8,
+    0.8,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Dronele Shahed sunt foarte recognoșcibile\", \"Dronele ucraineene nici măcar nu seamănă cu ele\", \"Distanța de la malul ucrainean și până în Galați este de 14 km\", \"Rusia a atacat România in"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 3.8,
+   "n_claims": 5,
+   "claims": [
+    "Vi s-au dat datele că suntem într-o medie europeană de 20 de ore",
+    "în Germania 24-25 de ore",
+    "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora",
+    "mai mulți copii din România vor beneficia de profesori titulari la clasă",
+    "într-o medie europeană de 20 de ore"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Vi s-au dat datele că suntem într-o medie europeană de 20 de ore\", \"în Germania 24-25 de ore\", \"în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "OpenLLM-Ro/RoLlama3.1-8b-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 2.0,
+   "n_claims": 5,
+   "claims": [
+    "el a fost în cușca cu șobolanii până acum",
+    "a ieșit din cușcă",
+    "alții sunt șobolanii",
+    "și ei sunt la fel de șobolani ca și ceilalți",
+    "dă din întrerupător"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "raw_head": "{\"claims\": [\"el a fost în cușca cu șobolanii până acum\", \"a ieșit din cușcă\", \"alții sunt șobolanii\", \"și ei sunt la fel de șobolani ca și ceilalți\", \"dă din întrerupător\"]}"
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 22.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 22.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 22.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 20.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 19.9,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 19.9,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 22.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 22.5,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 22.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 20.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 20.0,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 20.0,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 22.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 22.4,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 22.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 19.9,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 19.9,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 19.8,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 22.3,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 22.5,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 21.6,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 19.9,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 19.9,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_results",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 20.2,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": ""
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 8.1,
+   "n_claims": 5,
+   "claims": [
+    "Drona rusească a explodat pe un bloc de locuințe din Galați",
+    "Impactul a fost urmat de un incendiu",
+    "Două persoane sunt internate în spital cu răni",
+    "Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina",
+    "Ministerul apărării naționale a transmis că piloții au primit dreptul de a distruge drona, însă acest lucru nu a avut loc chiar dacă drona se îndrepta către oraș"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.94
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „afirmații”: [\n „Drona rusească a explodat pe un bloc de locuințe din Galați”,\n „Impactul a fost urmat de un incendiu”,\n „Două persoane sunt internate în spital cu răni”,\n „Este cel mai grav incide"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 4.4,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură",
+    "Am fost magistrat timp de 19 ani",
+    "Am fost magistrat timp de aproape 15 ani",
+    "Am fost magistrat timp de aproape 15 ani",
+    "Am fost magistrat timp de aproape 15 ani"
+   ],
+   "grounded": [
+    1.0,
+    0.67,
+    0.75,
+    0.75,
+    0.75
+   ],
+   "tautology": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n \"claimuri\": [\n \"Am 26 de ani de magistratură\",\n \"Am fost magistrat timp de 19 ani\",\n \"Am fost magistrat timp de aproape 15 ani\",\n \"Am fost magistrat timp de aproape 15 ani\",\n \"Am fost magistrat tim"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 7.1,
+   "n_claims": 5,
+   "claims": [
+    "Investigația Recorder și răspunsul Realității prezintă o realitate ascunsă de grupuri de interese",
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni obișnuiți",
+    "Problema nu este justiția, ci statul și acumularea puterii în instituțiile de stat",
+    "Centralizarea este soluția pentru a rezolva problemele justiției",
+    "Dizolvarea instituțiilor de stat este necesară pentru a rezolva problemele justiției"
+   ],
+   "grounded": [
+    0.67,
+    0.9,
+    1.0,
+    0.71,
+    0.56
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n \"afirmații\": [\n \"Investigația Recorder și răspunsul Realității prezintă o realitate ascunsă de grupuri de interese\",\n \"Justiția funcționează pentru acte simple de certuri și probleme între oameni o"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 3.5,
+   "n_claims": 5,
+   "claims": [
+    "Drona a fost identificată ca Shahed",
+    "Drona a fost identificată ca Shahed",
+    "Drona a fost identificată ca Shahed",
+    "Drona a fost identificată ca Shahed",
+    "Drona a fost identificată ca Shahed"
+   ],
+   "grounded": [
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Drona a fost identificată ca Shahed”,\n „Drona a fost identificată ca Shahed”,\n „Drona a fost identificată ca Shahed”,\n „Drona a fost identificată ca Shahed”,\n „Drona a fost ident"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 6.4,
+   "n_claims": 5,
+   "claims": [
+    "Ministerul Educației a stabilit o normă de predare de 20 de ore pe săptămână",
+    "Germania are o medie de 24-25 de ore pe săptămână",
+    "Ministerul Educației a implementat o politică de creștere a numărului de posturi de predare",
+    "Ministerul Educației a implementat o politică de creștere a numărului de posturi de predare",
+    "Ministerul Educației a implementat o politică de creștere a numărului de posturi de predare"
+   ],
+   "grounded": [
+    0.67,
+    1.0,
+    0.38,
+    0.38,
+    0.38
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Ministerul Educației a stabilit o normă de predare de 20 de ore pe săptămână”,\n „Germania are o medie de 24-25 de ore pe săptămână”,\n „Ministerul Educației a implementat o politi"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 4.8,
+   "n_claims": 5,
+   "claims": [
+    "Șobolanii au fost în cușcă înainte de a ieși",
+    "Șobolanii au fost în cușcă înainte de a ieși",
+    "Șobolanii au fost în cușcă înainte de a ieși",
+    "Șobolanii au fost în cușcă înainte de a ieși",
+    "Șobolanii au fost în cușcă înainte de a ieși"
+   ],
+   "grounded": [
+    0.6,
+    0.6,
+    0.6,
+    0.6,
+    0.6
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „afirmații”: [\n „Șobolanii au fost în cușcă înainte de a ieși”,\n „Șobolanii au fost în cușcă înainte de a ieși”,\n „Șobolanii au fost în cușcă înainte de a ieși”,\n „Șobolanii au fost în cușcă înaint"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 15.9,
+   "n_claims": 5,
+   "claims": [
+    "Drona rusească a explodat pe un bloc de locuințe din Galați",
+    "Impactul a fost urmat de un incendiu",
+    "Două persoane sunt internate în spital cu răni",
+    "Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina",
+    "Colegul meu, Alex Turcu, este la locul incidentului și vine cu mai multe informații"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Drona rusească a explodat pe un bloc de locuințe din Galați”,\n „Impactul a fost urmat de un incendiu”,\n „Două persoane sunt internate în spital cu răni”,\n „Este cel mai grav inci"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 7.5,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură",
+    "Am fost magistrat toată viața mea",
+    "Am fost formator la Institutul Național de Magistratură",
+    "Am fost grefier la școală",
+    "Am fost grefier aproape 15 ani"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    0.33,
+    0.67
+   ],
+   "tautology": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Am 26 de ani de magistratură”,\n „Am fost magistrat toată viața mea”,\n „Am fost formator la Institutul Național de Magistratură”,\n „Am fost grefier la școală”,\n „Am fost grefier a"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 7.4,
+   "n_claims": 5,
+   "claims": [
+    "A fost o investigație a Recorder și apoi a Realității",
+    "Adevărata bătălie nu se dă pentru libertatea justiției",
+    "Problema nu este justiția",
+    "Problema este însăși statul",
+    "Dizolvarea instituțiilor de stat"
+   ],
+   "grounded": [
+    0.6,
+    1.0,
+    1.0,
+    1.0,
+    0.67
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „A fost o investigație a Recorder și apoi a Realității”,\n „Adevărata bătălie nu se dă pentru libertatea justiției”,\n „Problema nu este justiția”,\n „Problema este însăși statul”,\n "
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 5.9,
+   "n_claims": 5,
+   "claims": [
+    "Nu a fost o dronă ucraineană",
+    "A fost o dronă Shahed",
+    "A fost o dronă ucraineană",
+    "A fost o dronă ucraineană",
+    "A fost o dronă ucraineană"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Nu a fost o dronă ucraineană”,\n „A fost o dronă Shahed”,\n „A fost o dronă ucraineană”,\n „A fost o dronă ucraineană”,\n „A fost o dronă ucraineană”,\n „A fost o dronă ucraineană”,\n "
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 6.0,
+   "n_claims": 5,
+   "claims": [
+    "16 ore sau 18 ore pe săptămână",
+    "20 de ore",
+    "20 de ore",
+    "Germania 24-25 de ore",
+    "160.000 de posturi de titulari"
+   ],
+   "grounded": [
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „16 ore sau 18 ore pe săptămână”,\n „20 de ore”,\n „20 de ore”,\n „Germania 24-25 de ore”,\n „160.000 de posturi de titulari”,\n „30.000 de posturi cu normă parțială”,\n „40.000 de post"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 3.3,
+   "n_claims": 5,
+   "claims": [
+    "A fost în cușca cu șobolanii până acum",
+    "A ieșit din cușcă",
+    "A aprins lumina",
+    "Toți au fost împreună",
+    "Dintr-o dată, ei aprind lumina"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    0.67,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „A fost în cușca cu șobolanii până acum”,\n „A ieșit din cușcă”,\n „A aprins lumina”,\n „Toți au fost împreună”,\n „Dintr-o dată, ei aprind lumina”\n ]\n}"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 4.1,
+   "n_claims": 4,
+   "claims": [
+    "Drona rusească a explodat pe un bloc de locuințe din Galați",
+    "Impactul a fost urmat de un incendiu",
+    "Două persoane sunt internate în spital cu răni",
+    "Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Drona rusească a explodat pe un bloc de locuințe din Galați\", \"Impactul a fost urmat de un incendiu\", \"Două persoane sunt internate în spital cu răni\", \"Este cel mai grav incident cu o dr"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 16.1,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"Dosarul Burci-Rom-Vag a fost prezentat în presă\", \"Dosarul a fost în urmărire penală timp de opt ani\", \"Dosarul a fost în urmărire penală timp de opt ani\", \"Dosarul a fost în urmărire pen"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 11.3,
+   "n_claims": 5,
+   "claims": [
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli",
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli",
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli",
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli",
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli\", \"Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli\", \"Justiția func"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 3.8,
+   "n_claims": 5,
+   "claims": [
+    "Drona a fost probabil o dronă ucraineană",
+    "Drona a fost probabil o dronă Shahed",
+    "Drona a fost probabil o dronă ucraineană",
+    "Drona a fost probabil o dronă ucraineană",
+    "Drona a fost probabil o dronă ucraineană"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n \"claims\": [\n \"Drona a fost probabil o dronă ucraineană\",\n \"Drona a fost probabil o dronă Shahed\",\n \"Drona a fost probabil o dronă ucraineană\",\n \"Drona a fost probabil o dronă ucraineană\",\n \"Drona a"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 5.1,
+   "n_claims": 5,
+   "claims": [
+    "Norma de predare săptămânală a fost de 16 ore sau 18 ore",
+    "Norma de predare săptămânală a fost de 20 de ore",
+    "Norma de predare săptămânală a fost de 24-25 de ore",
+    "Norma de predare săptămânală a fost de 30 de ore",
+    "Norma de predare săptămânală a fost de 40 de ore"
+   ],
+   "grounded": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Norma de predare săptămânală a fost de 16 ore sau 18 ore\", \"Norma de predare săptămânală a fost de 20 de ore\", \"Norma de predare săptămânală a fost de 24-25 de ore\", \"Norma de predare săp"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 3.5,
+   "n_claims": 5,
+   "claims": [
+    "Șobolanii au fost în cușcă până acum",
+    "Șobolanii au fost în cușcă până acum",
+    "Șobolanii au fost în cușcă până acum",
+    "Șobolanii au fost în cușcă până acum",
+    "Șobolanii au fost în cușcă până acum"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Șobolanii au fost în cușcă până acum\", \"Șobolanii au fost în cușcă până acum\", \"Șobolanii au fost în cușcă până acum\", \"Șobolanii au fost în cușcă până acum\", \"Șobolanii au fost în cușcă "
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 6.4,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați",
+    "Impactul a fost urmat de un incendiu",
+    "Două persoane sunt internate în spital cu răni în urma acestei explozii",
+    "Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina",
+    "Colegul meu, Alex Turcu, este la locul incidentului și vine cu mai multe informații"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „afirmații”: [\n „O dronă rusească a explodat pe un bloc de locuințe din Galați”,\n „Impactul a fost urmat de un incendiu”,\n „Două persoane sunt internate în spital cu răni în urma acestei explozii”,"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 15.9,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.",
+    "Am venit aici ca să-l susțin pe Aurentiu Beșu și să spun că tot ceea ce a spus el acolo este adevărat.",
+    "Dacă va fi contrazis, este o minciună.",
+    "Aici, la Curtea de Apel București, muncim foarte mult.",
+    "Conducerea nu ne ajută de niciun fel."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.”,\n „Am venit aici ca să-l susțin pe Aurentiu Beșu și să spun că tot ceea ce a spus el a"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 6.2,
+   "n_claims": 5,
+   "claims": [
+    "Adevărata bătălie nu se dă pentru libertatea justiției",
+    "Problema nu este justiția, problema este însăși statul",
+    "Dacă vrem să ne rezolvăm justiția, trebuie să facem curte cu jurați",
+    "Dacă vrem să ne rezolvăm justiția, trebuie să facem curte cu jurați",
+    "Dacă vrem să ne rezolvăm justiția, trebuie să facem curte cu jurați"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Adevărata bătălie nu se dă pentru libertatea justiției”,\n „Problema nu este justiția, problema este însăși statul”,\n „Dacă vrem să ne rezolvăm justiția, trebuie să facem curte cu"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 3.9,
+   "n_claims": 5,
+   "claims": [
+    "Drona a fost probabil o dronă Shahed",
+    "Drona a fost probabil o dronă ucraineană",
+    "Drona a fost probabil o dronă ucraineană",
+    "Drona a fost probabil o dronă ucraineană",
+    "Drona a fost probabil o dronă ucraineană"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Drona a fost probabil o dronă Shahed”,\n „Drona a fost probabil o dronă ucraineană”,\n „Drona a fost probabil o dronă ucraineană”,\n „Drona a fost probabil o dronă ucraineană”,\n „Dr"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 5.0,
+   "n_claims": 5,
+   "claims": [
+    "16 ore sau 18 ore pe săptămână nu mai sunt normele de predare",
+    "20 de ore pe săptămână sunt acum normele de predare",
+    "Ministerul trebuie să pună normele de predare la un nivel decent",
+    "Ministerul trebuie să debirocratizeze activitățile auxiliare",
+    "Ministerul trebuie să pună normele de predare la un nivel decent"
+   ],
+   "grounded": [
+    0.75,
+    0.6,
+    1.0,
+    0.8,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „16 ore sau 18 ore pe săptămână nu mai sunt normele de predare”,\n „20 de ore pe săptămână sunt acum normele de predare”,\n „Ministerul trebuie să pună normele de predare la un nive"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 3.5,
+   "n_claims": 5,
+   "claims": [
+    "Șobolanii au fost descoperiți dintr-o dată",
+    "El a fost în cușca cu șobolanii până acum",
+    "E necinstit",
+    "A ieșit din cușcă",
+    "A aprins lumina"
+   ],
+   "grounded": [
+    0.8,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Șobolanii au fost descoperiți dintr-o dată”,\n „El a fost în cușca cu șobolanii până acum”,\n „E necinstit”,\n „A ieșit din cușcă”,\n „A aprins lumina”\n ]\n}"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 9.2,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+    "Două persoane sunt internate în spital cu răni în urma exploziei.",
+    "Drona a lovit blocul la ora două noaptea.",
+    "Președintele Nicușor Dan a declarat că drona făcea parte dintr-un roi de 43 de drone.",
+    "Drona a fost identificată în momentul în care a intrat pe teritoriul României de radarele militare."
+   ],
+   "grounded": [
+    1.0,
+    0.88,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"O dronă rusească a explodat pe un bloc de locuințe din Galați.\", \"Două persoane sunt internate în spital cu răni în urma exploziei.\", \"Drona a lovit blocul la ora două noaptea.\", "
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 7.5,
+   "n_claims": 5,
+   "claims": [
+    "Magistratul are 26 de ani de experiență.",
+    "Magistratul a lucrat 19 ani la Curtea de Apel București.",
+    "Magistratul a fost formator la Institutul Național de Magistratură.",
+    "Magistratul a fost națională de grefiere aproape 15 ani.",
+    "Urmărirea penală în dosar a durat opt ani."
+   ],
+   "grounded": [
+    0.0,
+    0.6,
+    0.83,
+    0.8,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Magistratul are 26 de ani de experiență.\", \"Magistratul a lucrat 19 ani la Curtea de Apel București.\", \"Magistratul a fost formator la Institutul Național de Magistratură.\", \"Magi"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 5.2,
+   "n_claims": 5,
+   "claims": [
+    "Recorder a realizat o investigație.",
+    "Realitatea a realizat o investigație.",
+    "Lord Acton a spus că puterea corupe.",
+    "Argentina a votat pentru un libertarian, Pemilei.",
+    "Soluția pentru justiție este curtea cu jurați."
+   ],
+   "grounded": [
+    0.33,
+    0.33,
+    0.8,
+    0.8,
+    0.83
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Recorder a realizat o investigație.\", \"Realitatea a realizat o investigație.\", \"Lord Acton a spus că puterea corupe.\", \"Argentina a votat pentru un libertarian, Pemilei.\", \"Soluți"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 5.9,
+   "n_claims": 5,
+   "claims": [
+    "Fragmentele de dronă erau Shahed.",
+    "Dronele Shahed sunt foarte recognoscibile.",
+    "Distanța de la malul ucrainean până la locul unde a căzut drona în Galați este de 14 km.",
+    "Rusia a atacat România intenționat.",
+    "Ucraina nu este responsabilă pentru prăbușirea dronei."
+   ],
+   "grounded": [
+    0.75,
+    0.8,
+    1.0,
+    1.0,
+    0.83
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Fragmentele de dronă erau Shahed.\", \"Dronele Shahed sunt foarte recognoscibile.\", \"Distanța de la malul ucrainean până la locul unde a căzut drona în Galați este de 14 km.\", \"Rusi"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 7.0,
+   "n_claims": 5,
+   "claims": [
+    "Norma de predare săptămânală va fi de 20 de ore.",
+    "Germania are o normă de predare de 24-25 de ore.",
+    "Vor fi 30.000 de posturi la plata cu ora.",
+    "Vor fi peste 40.000 de posturi susținute de suplinitori.",
+    "Numărul posturilor la plata cu ora va fi redus la jumătate."
+   ],
+   "grounded": [
+    0.67,
+    1.0,
+    1.0,
+    1.0,
+    0.4
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Norma de predare săptămânală va fi de 20 de ore.\", \"Germania are o normă de predare de 24-25 de ore.\", \"Vor fi 30.000 de posturi la plata cu ora.\", \"Vor fi peste 40.000 de posturi"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "baseline",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 0.7,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "```json\n{\"claims\": []}\n```"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 22.5,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+    "Două persoane sunt internate în spital cu răni în urma acestei explozie.",
+    "Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina.",
+    "Blocul se află pe bulevardul Brăila din orașul Galați.",
+    "Drona a lovit acest bloc la ora două noaptea."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n  \"O dronă rusească a explodat pe un bloc de locuințe din Galați.\",\n  \"Două persoane sunt internate în spital cu răni în urma acestei explozie.\",\n  \"Este cel mai grav incident cu "
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 7.4,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură",
+    "19 la Curtea de Aperi București la secția 1-i penal",
+    "conferința survine în contextul evenimentelor din ultimele două săptămâni",
+    "urmărirea penală a durat opt ani",
+    "dosarul Burci-Rom-Vag"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n  \"Am 26 de ani de magistratură\",\n  \"19 la Curtea de Aperi București la secția 1-i penal\",\n  \"conferința survine în contextul evenimentelor din ultimele două săptămâni\",\n  \"urmări"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 3.8,
+   "n_claims": 2,
+   "claims": [
+    "Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut.",
+    "Argentina a votat pentru prima oară un libertarian, Pemilei."
+   ],
+   "grounded": [
+    1.0,
+    0.86
+   ],
+   "tautology": [
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n  \"Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut.\",\n  \"Argentina a votat pentru prima oară un libertarian, Pemilei.\"\n]}\n```"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 11.0,
+   "n_claims": 5,
+   "claims": [
+    "Am văzut o sumedenie, habar n-am câte drone Shahed am văzut în viața mea.",
+    "Dronele Shahed sunt foarte recognoștibile, dronele ucraineane nici măcar nu seamănă cu ele.",
+    "n-a existat niciun fel de semnal din partea României că, după toate atacurile cu drone, România o să dizloce trupe NATO în Ucraina, ca să apere Ucraina.",
+    "distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă",
+    "Rusia a atacat România intenționat"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n  \"Am văzut o sumedenie, habar n-am câte drone Shahed am văzut în viața mea.\",\n  \"Dronele Shahed sunt foarte recognoștibile, dronele ucraineane nici măcar nu seamănă cu ele.\",\n  \""
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 7.7,
+   "n_claims": 5,
+   "claims": [
+    "se va preda 20 de ore",
+    "suntem într-o medie europeană de 20 de ore",
+    "Germania 24-25 de ore",
+    "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora",
+    "peste 40.000 de posturi care erau susținute de suplinitori"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n  \"se va preda 20 de ore\",\n  \"suntem într-o medie europeană de 20 de ore\",\n  \"Germania 24-25 de ore\",\n  \"în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora\",\n  \"pest"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "strict",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 0.7,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "```json\n{\"claims\": []}\n```"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 12.4,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+    "Două persoane sunt internate în spital cu răni în urma acestei explozie.",
+    "Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina.",
+    "Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Federația Rusă.",
+    "Drona de tip Gheran II a lovit acoperișul acestui bloc de 10 etaje."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\n  \"claims\": [\n    \"O dronă rusească a explodat pe un bloc de locuințe din Galați.\",\n    \"Două persoane sunt internate în spital cu răni în urma acestei explozie.\",\n    \"Este cel mai grav inc"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 9.4,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.",
+    "Conducerea nu ne ajută de niciun fel.",
+    "Am fost formator la Institutul Național de Magistratură și la școala.",
+    "Am fost națională de grefiere aproape 15 ani.",
+    "Urmărirea penală a durat opt ani."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\n  \"claims\": [\n    \"Am 26 de ani de magistratură, din care 19 la Curtea de Apel București la secția 1-i penal.\",\n    \"Conducerea nu ne ajută de niciun fel.\",\n    \"Am fost formator la Institut"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 6.1,
+   "n_claims": 5,
+   "claims": [
+    "Recorder a realizat o investigație",
+    "Realitatea a realizat o investigație",
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli",
+    "Politicienii fură prin tot felul de șmecherii",
+    "Argentina a votat pentru prima oară un libertarian, Pemilei"
+   ],
+   "grounded": [
+    0.33,
+    0.33,
+    1.0,
+    1.0,
+    0.86
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Recorder a realizat o investigație\", \"Realitatea a realizat o investigație\", \"Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli\", \"Politicienii f"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 6.6,
+   "n_claims": 5,
+   "claims": [
+    "Fragmentele de dronă erau drone Shahed.",
+    "Dronele Shahed sunt foarte recognoscibile, dronele ucraineane nici măcar nu seamănă cu ele.",
+    "Distanța de la malul ucrainean până în Galați este de 14 km.",
+    "Rusia a atacat România intenționat.",
+    "Ucraina nu este responsabilă pentru prăbușirea acelei drone."
+   ],
+   "grounded": [
+    0.8,
+    0.89,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Fragmentele de dronă erau drone Shahed.\", \"Dronele Shahed sunt foarte recognoscibile, dronele ucraineane nici măcar nu seamănă cu ele.\", \"Distanța de la malul ucrainean până în Ga"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 6.4,
+   "n_claims": 5,
+   "claims": [
+    "Se va preda 20 de ore pe săptămână.",
+    "România este într-o medie europeană de 20 de ore.",
+    "În Germania se predă 24-25 de ore.",
+    "Vor fi 30.000 de posturi la plata cu ora.",
+    "Vor fi mai mulți copii din România care vor beneficia de profesori titulari la clasă."
+   ],
+   "grounded": [
+    1.0,
+    0.8,
+    0.5,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Se va preda 20 de ore pe săptămână.\", \"România este într-o medie europeană de 20 de ore.\", \"În Germania se predă 24-25 de ore.\", \"Vor fi 30.000 de posturi la plata cu ora.\", \"Vor "
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "fewshot",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 4.3,
+   "n_claims": 5,
+   "claims": [
+    "Șobolanii au fost descoperiți.",
+    "El a fost în cușca cu șobolanii până acum.",
+    "El a ieșit din cușcă.",
+    "El a aprins lumina.",
+    "Alții sunt șobolanii."
+   ],
+   "grounded": [
+    0.67,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Șobolanii au fost descoperiți.\", \"El a fost în cușca cu șobolanii până acum.\", \"El a ieșit din cușcă.\", \"El a aprins lumina.\", \"Alții sunt șobolanii.\"]}\n```"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00834",
+   "user": "acct_0479",
+   "t_len": 4000,
+   "gen_s": 11.5,
+   "n_claims": 5,
+   "claims": [
+    "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+    "Două persoane sunt internate în spital cu răni în urma acestei explozie.",
+    "Este cel mai grav incident cu o dronă rusească în România de la începutul războiului din Ucraina.",
+    "Acesta este blocul care a fost lovit de drona rusească, blocul care se află pe bulevardul Brăila din orașul Galați.",
+    "Drona a fost identificată în momentul în care a intrat pe teritoriul României de radarele militare."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n  \"O dronă rusească a explodat pe un bloc de locuințe din Galați.\",\n  \"Două persoane sunt internate în spital cu răni în urma acestei explozie.\",\n  \"Este cel mai grav incident cu "
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_01417",
+   "user": "acct_0531",
+   "t_len": 4000,
+   "gen_s": 8.6,
+   "n_claims": 5,
+   "claims": [
+    "Am 26 de ani de magistratură, din care 19 la Curtea de Aperi București la secția 1-i penal.",
+    "Am fost națională de grefiere aproape 15 ani",
+    "Conferința survine în contextul evenimentelor din ultimele două săptămâni",
+    "urmărirea penală a durat opt ani",
+    "Dosarul este pe rol"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n  \"Am 26 de ani de magistratură, din care 19 la Curtea de Aperi București la secția 1-i penal.\",\n  \"Am fost națională de grefiere aproape 15 ani\",\n  \"Conferința survine în context"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00059",
+   "user": "acct_0232",
+   "t_len": 2819,
+   "gen_s": 12.0,
+   "n_claims": 5,
+   "claims": [
+    "M-am uitat la investigația Recorder și apoi la răspunsul dat de investigația de la Realitatea",
+    "Justiția funcționează pentru acte simple de certuri și probleme între oameni simpli",
+    "Dosare blocate, acte de corupție blocate, abuzuri blocate, pentru că politicienii după ce au acces la banul public și încep și fură prin tot felul de șmecherii.",
+    "Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut.",
+    "Ani de zile după Revoluție am văzut partide politice care ne-au scos tot felul de politicieni în față"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n    \"M-am uitat la investigația Recorder și apoi la răspunsul dat de investigația de la Realitatea\",\n    \"Justiția funcționează pentru acte simple de certuri și probleme între oam"
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00179",
+   "user": "acct_0137",
+   "t_len": 1770,
+   "gen_s": 10.5,
+   "n_claims": 5,
+   "claims": [
+    "Am văzut o sumedenie, habar n-am câte drone Shahed am văzut în viața mea.",
+    "Dronele Shahed sunt foarte recognoștibile, dronele ucraineane nici măcar nu seamănă cu ele.",
+    "Distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă.",
+    "Rusia a atacat România intenționat, spun că aceea nu a fost o dronă ucraineană.",
+    "Singura responsabilă este Rusia care își permite să atace Ucraina atât de aproape de granița cu România."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n    \"Am văzut o sumedenie, habar n-am câte drone Shahed am văzut în viața mea.\",\n    \"Dronele Shahed sunt foarte recognoștibile, dronele ucraineane nici măcar nu seamănă cu ele.\","
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00188",
+   "user": "acct_0851",
+   "t_len": 938,
+   "gen_s": 11.1,
+   "n_claims": 5,
+   "claims": [
+    "Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore.",
+    "Vi s-au dat datele că suntem într-o medie europeană de 20 de ore.",
+    "În Germania 24-25 de ore.",
+    "În loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora.",
+    "Vor trebui să lucreze două ore în plus."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\n  \"Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore.\",\n  \"Vi s-au dat datele că suntem într-o medie europeană de 20 de ore.\",\n  \"În Germania 24-25 de ore.\""
+  },
+  {
+   "run": "prompt_bench_gemma3_bf16",
+   "model": "google/gemma-3-12b-it",
+   "prompt": "extractive",
+   "video_id": "vid_00597",
+   "user": "acct_0634",
+   "t_len": 300,
+   "gen_s": 4.3,
+   "n_claims": 5,
+   "claims": [
+    "Dintr-o dată descoperă șobolanii",
+    "el a fost în cușca cu șobolanii până acum",
+    "La toate au fost împreună",
+    "ei aprind lumina",
+    "chiar dacă dau din întrerupător"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "```json\n{\"claims\": [\"Dintr-o dată descoperă șobolanii\", \"el a fost în cușca cu șobolanii până acum\", \"La toate au fost împreună\", \"ei aprind lumina\", \"chiar dacă dau din întrerupător\"]}\n```"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "https://www.tiktok.com/@acct_0856/video/vid_01804",
+   "user": "acct_0856",
+   "t_len": 4000,
+   "gen_s": 10.6,
+   "n_claims": 5,
+   "claims": [
+    "Romii sunt o categorie defavorizată",
+    "Romii sunt o categorie defavorizată",
+    "Romii sunt o categorie defavorizată",
+    "Romii sunt o categorie defavorizată",
+    "Romii sunt o categorie defavorizată"
+   ],
+   "grounded": [
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n \"afirmații\": [\n \"Romii sunt o categorie defavorizată\",\n \"Romii sunt o categorie defavorizată\",\n \"Romii sunt o categorie defavorizată\",\n \"Romii sunt o categorie defavorizată\",\n \"Romii sunt o categor"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_01680",
+   "user": "acct_0989",
+   "t_len": 2820,
+   "gen_s": 12.7,
+   "n_claims": 5,
+   "claims": [
+    "Premierul Ilie Bolojan a pus diagnosticul rece, tăios și corect, direct la TV",
+    "Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în aceste zile este inadmisibil",
+    "Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în aceste zile este inadmisibil",
+    "Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în aceste zile este inadmisibil",
+    "Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în aceste zile este inadmisibil"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Premierul Ilie Bolojan a pus diagnosticul rece, tăios și corect, direct la TV”,\n „Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în ace"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00943",
+   "user": "acct_0858",
+   "t_len": 2230,
+   "gen_s": 13.0,
+   "n_claims": 5,
+   "claims": [
+    "pentru cei care nu mă cunosc, eu sunt un contabil autorizat în Marea Britanie",
+    "pentru cei care nu mă cunosc până asta, foarte mulți clienți vin și apelează să aplic la dosarul de pensie în Marea Britanie",
+    "pentru cei care nu mă cunosc până asta, foarte mulți clienți vin și apelează să aplic la dosarul de pensie în Marea Britanie",
+    "pentru cei care nu mă cunosc până asta, foarte mulți clienți vin și apelează să aplic la dosarul de pensie în Marea Britanie",
+    "pentru cei care nu mă cunosc până asta, foarte mulți clienți vin și apelează să aplic la dosarul de pensie în Marea Britanie"
+   ],
+   "grounded": [
+    0.88,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „pentru cei care nu mă cunosc, eu sunt un contabil autorizat în Marea Britanie”,\n „pentru cei care nu mă cunosc până asta, foarte mulți clienți vin și apelează să aplic la dosarul"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00983",
+   "user": "acct_0400",
+   "t_len": 1255,
+   "gen_s": 10.5,
+   "n_claims": 5,
+   "claims": [
+    "Dacă săvârșești o infracțiune, dar fapta ta este justificată, poți scăpa de răspunderea penală",
+    "Această cauză justificativă se numește starea de necesitate",
+    "Un alt exemplu, auzi țipete dintr-o locuință și îți dai seama că viața persoanei din interior este pusă în pericol",
+    "Spargi ușa și intri pentru a salva victima",
+    "În această situație, atât distrugerea bunului, cât și pătrunzarea fără drept în locuință pot reprezenta fapte justificate de starea de necesitate"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.93
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Dacă săvârșești o infracțiune, dar fapta ta este justificată, poți scăpa de răspunderea penală”,\n „Această cauză justificativă se numește starea de necesitate”,\n „Un alt exemplu,"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_00391",
+   "user": "acct_0116",
+   "t_len": 705,
+   "gen_s": 7.0,
+   "n_claims": 5,
+   "claims": [
+    "Există 2000-2500 de posturi de jandarmi în România",
+    "Jandarmii sunt în serviciu 24 de ore pe zi",
+    "Jandarmii sunt în serviciu în afara programului de lucru",
+    "Jandarmii sunt în serviciu în afara programului de lucru",
+    "Jandarmii sunt în serviciu în afara programului de lucru"
+   ],
+   "grounded": [
+    0.83,
+    0.0,
+    0.33,
+    0.33,
+    0.33
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Există 2000-2500 de posturi de jandarmi în România”,\n „Jandarmii sunt în serviciu 24 de ore pe zi”,\n „Jandarmii sunt în serviciu în afara programului de lucru”,\n „Jandarmii sunt "
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "baseline",
+   "video_id": "vid_01491",
+   "user": "acct_0079",
+   "t_len": 109,
+   "gen_s": 6.0,
+   "n_claims": 5,
+   "claims": [
+    "Domnul Vlad Oprea este primarul Borfașului",
+    "Domnul Vlad Oprea este primarul Borfașului",
+    "Domnul Vlad Oprea este primarul Borfașului",
+    "Domnul Vlad Oprea este primarul Borfașului",
+    "Domnul Vlad Oprea este primarul Borfașului"
+   ],
+   "grounded": [
+    0.67,
+    0.67,
+    0.67,
+    0.67,
+    0.67
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Domnul Vlad Oprea este primarul Borfașului”,\n „Domnul Vlad Oprea este primarul Borfașului”,\n „Domnul Vlad Oprea este primarul Borfașului”,\n „Domnul Vlad Oprea este primarul Borfa"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "https://www.tiktok.com/@acct_0856/video/vid_01804",
+   "user": "acct_0856",
+   "t_len": 4000,
+   "gen_s": 19.3,
+   "n_claims": 1,
+   "claims": [
+    "comedia dell'arte"
+   ],
+   "grounded": [
+    1.0
+   ],
+   "tautology": [
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Haurențiu”,\n „romi”,\n „gabori”,\n „minorități”,\n „sexuale”,\n „comedia dell'arte”,\n „teatru”,\n „film”,\n „clipuri”,\n „reprezentare”,\n „reprezentare”,\n „reprezentare”,\n „reprezentare"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_01680",
+   "user": "acct_0989",
+   "t_len": 2820,
+   "gen_s": 11.6,
+   "n_claims": 5,
+   "claims": [
+    "Premierul Ilie Bolojan a pus diagnosticul rece, tăios și corect, direct la TV",
+    "Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în aceste zile este inadmisibil",
+    "Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în aceste zile este inadmisibil",
+    "Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în aceste zile este inadmisibil",
+    "Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în aceste zile este inadmisibil"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Premierul Ilie Bolojan a pus diagnosticul rece, tăios și corect, direct la TV”,\n „Premierul Bolojan nu mai face scut în jurul castei și recunoaște că ceea ce s-a întâmplat în ace"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00943",
+   "user": "acct_0858",
+   "t_len": 2230,
+   "gen_s": 4.6,
+   "n_claims": 4,
+   "claims": [
+    "Sunt contabil autorizat în Marea Britanie",
+    "Casa Națională de Pensie din România",
+    "pentru a crea un cont online",
+    "pentru a accesa informații despre servicii"
+   ],
+   "grounded": [
+    0.8,
+    1.0,
+    1.0,
+    0.8
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Sunt contabil autorizat în Marea Britanie”,\n „Casa Națională de Pensie din România”,\n „pentru a crea un cont online”,\n „pentru a accesa informații despre servicii”\n ]\n}"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00983",
+   "user": "acct_0400",
+   "t_len": 1255,
+   "gen_s": 14.0,
+   "n_claims": 5,
+   "claims": [
+    "Dacă săvârșești o infracțiune, dar fapta ta este justificată, poți scăpa de răspunderea penală",
+    "Această cauză justificativă se numește starea de necesitate",
+    "Exemplu, ești în concediu într-o zonă montană, destul de greu accesibilă și poate fără semnal la telefon",
+    "Ai consumat băuturi alcoolice, dar soția ta este pe cale să nască sau un prieten din grupul vostru a făcut un atac cerebral și trebuie transportat de urgență la spital",
+    "Exemplu, auzi țipete dintr-o locuință și îți dai seama că viața persoanei din interior este pusă în pericol"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    0.92,
+    0.88,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Dacă săvârșești o infracțiune, dar fapta ta este justificată, poți scăpa de răspunderea penală”,\n „Această cauză justificativă se numește starea de necesitate”,\n „Exemplu, ești î"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_00391",
+   "user": "acct_0116",
+   "t_len": 705,
+   "gen_s": 9.8,
+   "n_claims": 5,
+   "claims": [
+    "Avem în pază, în România, mii de jandarmi, cu normă întreagă la foarte multe instituții",
+    "Aș da un exemplu, sediile curții de conturi din România",
+    "Acolo nu ai activitate după miaza",
+    "Nu ai activitate sâmbăta-duminica",
+    "La fiecare sediu de curte de conturi poți să ai un singur jandarmi de dimineață"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Avem în pază, în România, mii de jandarmi, cu normă întreagă la foarte multe instituții”,\n „Aș da un exemplu, sediile curții de conturi din România”,\n „Acolo nu ai activitate dup"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "strict",
+   "video_id": "vid_01491",
+   "user": "acct_0079",
+   "t_len": 109,
+   "gen_s": 4.3,
+   "n_claims": 5,
+   "claims": [
+    "Domnul Vlad Oprea",
+    "Primarul Borfaș",
+    "Primarul Borfaș dă banii înapoi",
+    "Primarul Borfaș dă banii înapoi",
+    "Primarul Borfaș dă banii înapoi"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Domnul Vlad Oprea”,\n „Primarul Borfaș”,\n „Primarul Borfaș dă banii înapoi”,\n „Primarul Borfaș dă banii înapoi”,\n „Primarul Borfaș dă banii înapoi”\n ]\n}"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "https://www.tiktok.com/@acct_0856/video/vid_01804",
+   "user": "acct_0856",
+   "t_len": 4000,
+   "gen_s": 17.5,
+   "n_claims": 0,
+   "claims": [],
+   "grounded": [],
+   "tautology": [],
+   "raw_head": "{\"claims\": [\"Bob, vreau să te întreb, pentru că probabil știi cât sunt mulți oameni care se uită la personajul Haurent și interpretarea ta și spun, bă, asta e rasism. Adică ce vă legați de o categorie"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_01680",
+   "user": "acct_0989",
+   "t_len": 2820,
+   "gen_s": 2.5,
+   "n_claims": 1,
+   "claims": [
+    "Dunărea a ajuns la cel mai mic debit din ultimii 50 de ani"
+   ],
+   "grounded": [
+    0.0
+   ],
+   "tautology": [
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Dunărea a ajuns la cel mai mic debit din ultimii 50 de ani\"]}"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00943",
+   "user": "acct_0858",
+   "t_len": 2230,
+   "gen_s": 3.0,
+   "n_claims": 2,
+   "claims": [
+    "Pensia este un subiect foarte important",
+    "Se poate face online doar printr-un singur cont la Casa Națională de Pensie din România"
+   ],
+   "grounded": [
+    0.8,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Pensia este un subiect foarte important\", \"Se poate face online doar printr-un singur cont la Casa Națională de Pensie din România\"]}"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00983",
+   "user": "acct_0400",
+   "t_len": 1255,
+   "gen_s": 2.5,
+   "n_claims": 1,
+   "claims": [
+    "Dacă săvârșești o infracțiune, dar fapta ta este justificată, poți scăpa de răspunderea penală"
+   ],
+   "grounded": [
+    1.0
+   ],
+   "tautology": [
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Dacă săvârșești o infracțiune, dar fapta ta este justificată, poți scăpa de răspunderea penală\"]}"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_00391",
+   "user": "acct_0116",
+   "t_len": 705,
+   "gen_s": 6.3,
+   "n_claims": 5,
+   "claims": [
+    "Avem în pază, în România, mii de jandarmi, cu normă întreagă la foarte multe instituții",
+    "La fiecare sediu de curte de conturi poți să ai un singur jandarmi de dimineață",
+    "În afara programului, un sistem de dispecerat, cu camere de lua vedere, așa cum este în mii de companii private din România",
+    "Asigură paza obiectivului cu un personal mult redus",
+    "Asigură siguranța cetățenilor"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\"Avem în pază, în România, mii de jandarmi, cu normă întreagă la foarte multe instituții\", \"La fiecare sediu de curte de conturi poți să ai un singur jandarmi de dimineață\", \"În afara prog"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "fewshot",
+   "video_id": "vid_01491",
+   "user": "acct_0079",
+   "t_len": 109,
+   "gen_s": 2.6,
+   "n_claims": 4,
+   "claims": [
+    "Ce faceți, domnul Vlad Oprea?",
+    "Primarul Borfaș, excrocule, dă banii înapoi",
+    "Borfașule Oprea",
+    "Borfașule"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "raw_head": "{\"claims\": [\"Ce faceți, domnul Vlad Oprea?\", \"Primarul Borfaș, excrocule, dă banii înapoi\", \"Borfașule Oprea\", \"Borfașule\"]}"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "https://www.tiktok.com/@acct_0856/video/vid_01804",
+   "user": "acct_0856",
+   "t_len": 4000,
+   "gen_s": 7.6,
+   "n_claims": 5,
+   "claims": [
+    "Bătrânii orașului, tinerii orașului, infractorii orașului, îndrăgostiții",
+    "Oamenii cu care am crescut",
+    "Oamenii cu care am crescut",
+    "Oamenii cu care am crescut",
+    "Oamenii cu care am crescut"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\"claims\": [\n\"Bătrânii orașului, tinerii orașului, infractorii orașului, îndrăgostiții\",\n\"Oamenii cu care am crescut\",\n\"Oamenii cu care am crescut\",\n\"Oamenii cu care am crescut\",\n\"Oamenii cu care am c"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_01680",
+   "user": "acct_0989",
+   "t_len": 2820,
+   "gen_s": 12.9,
+   "n_claims": 5,
+   "claims": [
+    "De când a explodat bomba cu documentarul Recorder, am văzut politicieni care au fugit sau bâlbâit sau au răspuns nu știu, nu eram în țară.",
+    "În timp ce alții încearcă să ne amețească cu modificări legislative și proceduri complexe",
+    "Bolojan simplifică totul la o realitate dureroasă, pe care o simțim toți",
+    "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru",
+    "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „De când a explodat bomba cu documentarul Recorder, am văzut politicieni care au fugit sau bâlbâit sau au răspuns nu știu, nu eram în țară.”,\n „În timp ce alții încearcă să ne ame"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00943",
+   "user": "acct_0858",
+   "t_len": 2230,
+   "gen_s": 7.8,
+   "n_claims": 5,
+   "claims": [
+    "Contul online este accesibil prin intermediul site-ului Casa Națională de Pensie din România",
+    "Este necesar un cont de e-mail valid pentru a crea un cont",
+    "Formularul de creare a contului necesită informații personale",
+    "Formularul de creare a contului necesită informații personale",
+    "Formularul de creare a contului necesită informații personale"
+   ],
+   "grounded": [
+    0.58,
+    0.71,
+    0.33,
+    0.33,
+    0.33
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Contul online este accesibil prin intermediul site-ului Casa Națională de Pensie din România”,\n „Este necesar un cont de e-mail valid pentru a crea un cont”,\n „Formularul de crea"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00983",
+   "user": "acct_0400",
+   "t_len": 1255,
+   "gen_s": 9.3,
+   "n_claims": 5,
+   "claims": [
+    "Dacă săvârșești o infracțiune, dar fapta ta este justificată, poți scăpa de răspunderea penală",
+    "Această cauză justificativă se numește starea de necesitate",
+    "Exemplu, ești în concediu într-o zonă montană, destul de greu accesibilă și poate fără semnal la telefon",
+    "Ai consumat băuturi alcoolice, dar soția ta este pe cale să nască sau un prieten din grupul vostru a făcut un atac cerebral și trebuie transportat de urgență la spital",
+    "Te urci la bolan și conduci până la cea mai apropiată unitate medicală"
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    0.92,
+    0.88,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Dacă săvârșești o infracțiune, dar fapta ta este justificată, poți scăpa de răspunderea penală”,\n „Această cauză justificativă se numește starea de necesitate”,\n „Exemplu, ești î"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_00391",
+   "user": "acct_0116",
+   "t_len": 705,
+   "gen_s": 10.1,
+   "n_claims": 5,
+   "claims": [
+    "Avem în pază, în România, mii de jandarmi cu normă întreagă la multe instituții",
+    "Aș da un exemplu, sediile curții de conturi din România",
+    "Acolo nu ai activitate după miezul nopții, nu ai activitate sâmbăta-duminica",
+    "La fiecare sediu de curte de conturi poți să ai un singur jandarmi de dimineață",
+    "În afara programului, un sistem de dispecerat, cu camere de lua vedere, așa cum este în mii de companii private din România, asigură paza obiectivului cu un personal mult redus și, bineînțeles, cu costuri mult reduse."
+   ],
+   "grounded": [
+    1.0,
+    1.0,
+    0.71,
+    1.0,
+    1.0
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Avem în pază, în România, mii de jandarmi cu normă întreagă la multe instituții”,\n „Aș da un exemplu, sediile curții de conturi din România”,\n „Acolo nu ai activitate după miezul"
+  },
+  {
+   "run": "prompt_bench_local_RoGemma3-4B",
+   "model": "OpenLLM-Ro/RoGemma3-4B-Instruct",
+   "prompt": "extractive",
+   "video_id": "vid_01491",
+   "user": "acct_0079",
+   "t_len": 109,
+   "gen_s": 5.6,
+   "n_claims": 5,
+   "claims": [
+    "Domnul Vlad Oprea este un primar",
+    "Primarul Borfaș este un escroc",
+    "Primarul Borfaș dă banii înapoi",
+    "Primarul Borfaș este numit Borfașule",
+    "Primarul Borfaș este numit Borfașule"
+   ],
+   "grounded": [
+    0.6,
+    0.5,
+    1.0,
+    0.6,
+    0.6
+   ],
+   "tautology": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "raw_head": "{\n „revendicări”: [\n „Domnul Vlad Oprea este un primar”,\n „Primarul Borfaș este un escroc”,\n „Primarul Borfaș dă banii înapoi”,\n „Primarul Borfaș este numit Borfașule”,\n „Primarul Borfaș este numit Bo"
+  }
+ ]
+}

@@ -1,0 +1,1414 @@
+CLUSTERE DE AFIRMATII
+==============================================================================
+sursa            : #dronagalati, 200 scraped / 99 usable transcripts
+model / prompt   : google/gemma-4-12B-it / structured
+videoclipuri     : 99   conturi: 75
+grupuri          : 152
+metoda           : cosinus >= 0.6 ca filtru de recall, apoi judecator LLM pe fiecare pereche
+judecator        : google/gemma-4-12B-it
+
+'frecventa' = numarul de CONTURI distincte care sustin afirmatia, nu numarul
+de repetari. Eticheta fiecarui grup este varianta cea mai scurta - de aceea
+grupurile mari primesc etichete generice, care este chiar problema semnalata
+in raport: componentele conexe inlantuie A-B-C prin afirmatii generice.
+==============================================================================
+
+[  1] Drona s-a prăbușit
+      conturi: 44   mentiuni: 153   variante: 133
+      @acct_0442, @acct_0332, @acct_0282, @acct_0453, @acct_0753, @acct_0482, @acct_0697, @acct_0021, @acct_0851, @acct_0071, @acct_0727, @acct_0808, @acct_0942, @acct_0954, @acct_0828, @acct_0966, @acct_0648, @acct_1046, @acct_0148, @acct_0624, @acct_0483, @acct_0560, @acct_0280, @acct_0571, @acct_0152, @acct_0842, @acct_0922, @acct_0051, @acct_0010, @acct_0936, @acct_0137, @acct_1029, @acct_0124, @acct_0699, @acct_1054, @acct_0196, @acct_0247, @acct_0445, @acct_0327, @acct_0428, @acct_0336, @acct_0119, @acct_0629, @acct_0269
+      --------------------------------------------------------------------
+        Alerta a comunicat că ceva va cădea de sus și că oamenii trebuie să rămână în casă.
+          [@acct_0648]
+        Alerta indica posibilitatea ca ceva să cadă din cer.
+          [@acct_0336]
+        Alerta s-a dat azi noapte la ora 2 și jumătate.
+          [@acct_0196]
+        Anexa unei gospodării a fost distrusă de prăbușirea dronei.
+          [@acct_0808]
+        Aparatul de zbor conține încărcătură explosivă.
+          [@acct_0021]
+        Au fost trimise drone de către Rusia către Ucraina (presupus implicit prin contextul 'către noi').
+          [@acct_0124]
+        Autoritățile au emis un mesaj ro-alert.
+          [@acct_0851]
+        Autoritățile intenționează să ridice drona din locul în care a căzut, să o transporte și să o detoneze într-un loc sigur.
+          [@acct_0445]
+        Blocul afectat de explozie se află în municipiul Galați.
+          [@acct_0119]
+        Bucăți din dronă au căzut pe jos și în curțile alăturate.
+          [@acct_0445]
+        Corona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.
+          [@acct_1046]
+        Cu 30 de minute înainte de bubuitură, a venit o alertă.
+          [@acct_0648]
+        Droana se afla la aproximativ 24 de kilometri în nord de Galați.
+          [@acct_1029]
+        Drona a avariat proprietatea privată și publică.
+          [@acct_0560]
+        Drona a avut explozibil.
+          [@acct_0282]
+        Drona a căzut în gospodăria unui locatar, mai precis pe un atelier de tâmplărie.
+          [@acct_0445]
+        Drona a căzut într-o zonă nepopulată din județul Tulcea.
+          [@acct_0196]
+        Drona a distrus un apartament în Galaț.
+          [@acct_0699]
+        Drona a explodat pe acoperișul unui bloc din Galaț.
+          [@acct_0727]
+        Drona a fost adoborată la ora 5.01 de către o aeronavă spaniolă.
+          [@acct_0280]
+        Drona a fost detectată ulterior deasupra județului Galați.
+          [@acct_0851]
+        Drona a fost distrusă într-o zonă nelocuită de un avion de luptă F-18 al Forțelor Aeriene Spaniole.
+          [@acct_0247]
+        Drona a fost lovită kinetic.
+          [@acct_0453]
+        Drona a intrat în spațiul aerian românesc la 24 de kilometri nord de orașul Galați.
+          [@acct_0247]
+        Drona a lovit un bloc de 10 etaje din Galați.
+          [@acct_0942]
+        Drona a parcurs aproximativ 45 de kilometri în 17 minute.
+          [@acct_0247]
+        Drona a venit dinspre Republica Moldova.
+          [@acct_0247]
+        Drona care a lovit blocul de locuințe din Galața este de tip Geran-2.
+          [@acct_0247]
+        Drona care a lovit blocul din Galața avea la bord 30 de kg de explozibil.
+          [@acct_0247]
+        Drona de această dată a fost neutralizată.
+          [@acct_0280]
+        Drona este o dronă a Federației Ruse.
+          [@acct_0282]
+        Drona este rusoacă.
+          [@acct_0428]
+      * Drona s-a prăbușit
+          [@acct_0152]
+        Drona s-a prăbușit în cartierul Bariera Traian din Galați.
+          [@acct_0247]
+        Drona s-a prăbușit în orașul Galați.
+          [@acct_0247]
+        Drona s-a prăbușit într-un cartier din municipiul Galați.
+          [@acct_0021]
+        Dronea a trecut prin Ucraina înainte de a intra în România.
+          [@acct_0753]
+        Dronele au traversat Ucraina.
+          [@acct_0453]
+        Dronele au traversat la o distanță de 20-30 de kilometri de la nord de Dunăre.
+          [@acct_0453]
+        Evenimentul are loc în zona de nord a orașului Galați, în cartierul Bariera Traianei.
+          [@acct_0445]
+        Evenimentul din Galați s-a întâmplat la 5 minute după alerta de la Brăila.
+          [@acct_0922]
+        Evenimentul s-a întâmplat la Galație la 5 minute după alertă.
+          [@acct_0922]
+        Există o dronă GERAN la Galați.
+          [@acct_0842]
+        Există pagube materiale în urma prăbușirii dronei.
+          [@acct_0021]
+        Există posibilitatea caderii unor obiecte din spațiul aerian.
+          [@acct_0327]
+        Există rămășiți de drone.
+          [@acct_0624]
+        Fragmente de dronă au căzut în timpul nopții în zona Bariera Traian din Galați.
+          [@acct_0629]
+        Fragmente din drona au lovit o anexă și un stâlp de electricitate.
+          [@acct_0247]
+        Fragmentele găsite în Galați aparțin unei drone de tip Shahed.
+          [@acct_0137]
+        Impactul dronei a fost urmat de o explozie puternică și de un incendiu.
+          [@acct_0196]
+        Impactul dronului a provocat o explozie mare și un incendiu în unul dintre pisoanele superioare ale edificiului.
+          [@acct_0966]
+        Incidentul din Galați a lovit un bloc dintr-un oraș mare, provocând un incendiu, geamuri sparte și uși smulse.
+          [@acct_0280]
+        Informația despre prăbușirea dronei rusești este prezentă pe internet.
+          [@acct_0332]
+        La ora 4.44, ținta aeriană a intrat dinspre Republica Moldova, la aproximativ 24 de kilometri nord de Galați.
+          [@acct_0280]
+        Locuitorii au primit un mesaj ro-alert înainte de explozie.
+          [@acct_0280]
+        Locuitorii din cartierul Gălățean Bariera Traian au fost treziți de mesajul RoAlert.
+          [@acct_0196]
+        Lovitura dronei a provocat un incendiu.
+          [@acct_0942]
+        Ministerul Apărării Naționale a declarat că sistemul de supraveghere radar a detectat semnale intermitente în spațiul aerian al Republicii Moldova în zona Cahul.
+          [@acct_0697]
+        Ministerul Apărării a anunțat că au fost găsite fragmentele de dronă care au fost prăbușite la aproximativ 4 km de localitatea Grindu, din județul Tulcea.
+          [@acct_0196]
+        Ministerul Apărării a declarat că a detectat mai multe drone în timpul nopții.
+          [@acct_0808]
+        Ministerul Apărării a declarat că au urmărit o dronă pe radar.
+          [@acct_0571]
+        Ministerul Apărării a declarat că incidentul a avut loc în contextul unor atacuri rusești în Ucraina, în apropierea graniței cu România.
+          [@acct_0629]
+        Ministerul Apărării a emis un comunicat în care afirmă că obiectivul a fost urmărit de radare.
+          [@acct_0727]
+        Noaptea trecută, Galațiul a fost zguduit de explozii și foc.
+          [@acct_0482]
+        O aeronavă F-18 a Forțelor Aeriene și Spațiale Spaniole din Serviciul de Luptă Poliție Aeriană a realizat contact radar cu ținta.
+          [@acct_1029]
+        O altă dronă a căzut în județul Tulcea într-un perimetru nelocuit.
+          [@acct_0247]
+        O dronă a căzut pe un bloc.
+          [@acct_0327]
+        O dronă a căzut într-un oraș mare din România.
+          [@acct_0629]
+        O dronă a fost detectată în spațiul aerian românesc în apropiere de municipiul Galați.
+          [@acct_0196]
+        O dronă a fost doborită ieri de piloții spanioli.
+          [@acct_0148]
+        O dronă a lovit un bloc din Galație, Ucraina.
+          [@acct_0071]
+        O dronă care a pătruns neautorizat în spațiul aerian românesc a fost dobârâtă în județul Galați.
+          [@acct_0247]
+        O dronă cu 50 de kg explozibil a fost lansată în zona Galați.
+          [@acct_0828]
+        O dronă cu încărcătură explozivă s-a prăbușit peste o casă din orașul Galați, la periferie, în timpul nopții.
+          [@acct_0808]
+        O dronă cu încărcătură explozivă s-a prăbușit într-un oraș din România pentru prima dată de la începutul conflictului din Ucraina.
+          [@acct_0247]
+        O dronă de război rusă, modelul Geran-2, a plecat din Rusia.
+          [@acct_0753]
+        O dronă folosită de Federația Rusă împotriva infrastructurii civile din Ucraina a pătruns neautorizat în spațiul aerian național.
+          [@acct_0560]
+        O dronă marină ucraineană a explodat lângă un terminal petrolier în Constanța.
+          [@acct_0828]
+        O dronă rusească a căzut pe un bloc cu 10 etaje din centrul orașului Galați.
+          [@acct_0196]
+        O dronă rusească a căzut pe un bloc din centru Galațiului.
+          [@acct_0942]
+        O dronă rusească a intrat în spațiul aerian al României.
+          [@acct_0021]
+        O dronă rusească a intrat într-un bloc din Galaț.
+          [@acct_0699]
+        O dronă rusească de tip Gerand 2 s-a prăbușit la sfârșitul lunii mai peste acoperișul unui bloc din Galați.
+          [@acct_0280]
+        O dronă rusească s-a prăbușit peste un bloc de locuințe în Galați.
+          [@acct_0936]
+        O dronă rusească s-a prăbușit peste un bloc în Galați.
+          [@acct_0332]
+        O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un stâlp de electricitate în Galație.
+          [@acct_0196]
+        O dronă rusească încărcată cu explozibil s-a prăbușit peste o gospodărie și un săpt de electricitate în Galație.
+          [@acct_0152]
+        O dronă rusă a intrat în spațiul aerian românesc.
+          [@acct_0727]
+        O dronă s-a prăbușit pe acoperișul unui imobil de locuințe.
+          [@acct_0753]
+        O dronă s-a prăbușit în Galați.
+          [@acct_0483]
+        O echipă de specialiști a ridicat și a transportat resturile dronei într-un loc sigur pentru o detonare controlată.
+          [@acct_0808]
+        O explozie a zguduit un bloc cu 10 etaje din Galați.
+          [@acct_0119]
+        O parte din drone a fost dobărită.
+          [@acct_0453]
+        Oamenii au primit mesaje Ro-Alert.
+          [@acct_0697]
+        Oamenii au primit ro-alert pe telefoane cu câteva minute înainte ca drona să lovească blocul.
+          [@acct_0196]
+        Oamenii din Galați au fugit în întuneric după explozii.
+          [@acct_0482]
+        Oborona a căzut într-un anumit loc.
+          [@acct_0269]
+        Persoanele din Brăila au primit alertă.
+          [@acct_0922]
+        Persoanele din Galați au primit alertă.
+          [@acct_0922]
+        Piloții spanioli au controlat drona în colaborare cu militarii români de la Centrul de Monitorizare și Control.
+          [@acct_0148]
+        Populația din zona a fost avertizată printr-un mesaj ro-alert.
+          [@acct_0196]
+        Primarul a declarat că obiectul era o dronă de mici dimensiuni.
+          [@acct_0571]
+        Radarele MAP au detectat un atac cu drone al Federației Rusă în jurul orei două dimineața în proximitatea frontierei cu Ucraina la nord de Dunăre.
+          [@acct_0560]
+        Radarele Ministerului Apărării au detectat dronele rusești în apropierea graniței, în dreptul județului Tulcea, la ora 2.
+          [@acct_0247]
+        Radarele armate au detectat drona la intrarea în spațiul aerian național.
+          [@acct_0942]
+        Radarele au detectat drona în jurul orei 4 și 44 de minute.
+          [@acct_0247]
+        Radarele au surprins o dronă inițial în Republica Moldova.
+          [@acct_0851]
+        Republica Moldova a tras în dronă.
+          [@acct_0010]
+        Ro-alertul a venit la ora 6 și 12 minute.
+          [@acct_0851]
+        RoAlert a emis o alertă.
+          [@acct_0336]
+        Rusia a atacat seara.
+          [@acct_0010]
+        S-a emis o alertă de drone în județul Galați.
+          [@acct_0697]
+        S-a emis o alertă la Brăila.
+          [@acct_0922]
+        S-a emis un alert la Brăila.
+          [@acct_0922]
+        S-a produs o dronă la blocul întreg.
+          [@acct_1054]
+        S-a produs o explozie.
+          [@acct_0624]
+        Sistemele de supraveghere ale Ministerului Apărării Naționale au detectat pătrunderea unei drone în spațiul aerian românesc în noaptea de 15 spre 16 august.
+          [@acct_0280]
+        Sistemele de supraveghere ale Ministerului Apărării au detectat o țintă aeriană în județul Galați la ora 4:44.
+          [@acct_1029]
+        Sistemul Republicii Moldova împotriva dronelor a funcționat.
+          [@acct_0010]
+        Sistemul de alertă a trimis mesaje ro-alert către cetățeni.
+          [@acct_0727]
+        Specialiștii de la MAP au declarat că drona este de provenință rusească.
+          [@acct_0051]
+        Specificațiile tehnice ale dronelor Gerbera includ o încărcătură explozibilă de aproximativ 5 kilograme.
+          [@acct_0051]
+        Spre deosebire de alte locații, evenimentul a avut loc în județul Galați.
+          [@acct_0336]
+        Telefoanele au început să emită alerte simultan.
+          [@acct_0922]
+        Traiectoria dronei din Galați a fost schimbată pentru a ajunge în România.
+          [@acct_0828]
+        Traiectoria dronelor a fost dinspre est spre vest pe măsură ce au trecut pe teritoriul ucrainian.
+          [@acct_0453]
+        Un dron a lovit într-un apartament.
+          [@acct_0442]
+        Un dron de atac rus a impactat un edificiu rezidențial în Galația, în România.
+          [@acct_0966]
+        Un dron româties a atins un bărbat în România în noaptea de azi.
+          [@acct_0954]
+        Un grup de 43 de drone a venit din partea estică.
+          [@acct_0453]
+        Un stâlp de electricitate a fost afectat de prăbușirea dronei.
+          [@acct_0808]
+        Unul dintre semnalele radar a apărut în zona localităților Gălățene, Târgu și Bujor.
+          [@acct_0697]
+        Ținta aeriană a intrat în spațiul aerian românesc dinspre Republica Moldova.
+          [@acct_1029]
+
+[  2] Oamenii au fost uciși cu drone.
+      conturi: 10   mentiuni: 12   variante: 10
+      @acct_0442, @acct_0275, @acct_0753, @acct_0942, @acct_0280, @acct_0936, @acct_0124, @acct_0699, @acct_1054, @acct_0196
+      --------------------------------------------------------------------
+        Doi locatari de la etajul superior au ajuns la spital cu arsuri.
+          [@acct_0196]
+        Doi oameni au fost răniți în urma incidentului din Galați.
+          [@acct_0936]
+        Două persoane au fost rănite în urma incidentului cu drona din Galaț.
+          [@acct_0699]
+        Două persoane au fost ușor rănite.
+          [@acct_0942]
+        Două persoane au suferit răni după incident.
+          [@acct_0753]
+      * Oamenii au fost uciși cu drone.
+          [@acct_1054]
+        Persoane au fost ucite sau rănite în urma loviturii dronului.
+          [@acct_0442]
+        Prăbușirea dronei a rănit două persoane cu arsuri.
+          [@acct_0280]
+        Un coleg subofițer a fost afectat de drona.
+          [@acct_0275]
+        Victimele colaterale în război pot fi rănite sau decedate din cauza impactului exploziilor asupra construcțiilor vecine.
+          [@acct_0124]
+
+[  3] Autoritățile au evacuat oamenii din zonă.
+      conturi: 4   mentiuni: 4   variante: 4
+      @acct_0808, @acct_0966, @acct_0196, @acct_0445
+      --------------------------------------------------------------------
+      * Autoritățile au evacuat oamenii din zonă.
+          [@acct_0196]
+        Echipe de intervenție au evacuat zona incidentului.
+          [@acct_0966]
+        Evacuarea este efectuată în mod preventiv pe o rază de 200 de metri.
+          [@acct_0445]
+        Peste 500 de persoane au fost evacuate din zona incidentului.
+          [@acct_0808]
+
+[  4] Autoritățile au intervenit imediat.
+      conturi: 3   mentiuni: 4   variante: 3
+      @acct_0624, @acct_0571, @acct_0629
+      --------------------------------------------------------------------
+        Armata a fost implicată în evenimentul respectiv.
+          [@acct_0624]
+      * Autoritățile au intervenit imediat.
+          [@acct_0629]
+        Brigada antiterror a intervenit în zona incidentului.
+          [@acct_0571]
+
+[  5] Există o dronă GERAN din Ucraina.
+      conturi: 3   mentiuni: 4   variante: 4
+      @acct_0828, @acct_0842, @acct_0647
+      --------------------------------------------------------------------
+        Drona căzută la Galați este ucrainiană.
+          [@acct_0647]
+        Drona căzută la Galați nu este o dronă rusească.
+          [@acct_0647]
+      * Există o dronă GERAN din Ucraina.
+          [@acct_0842]
+        Ucrainenii au recunoscut că drona din Galați a fost trimisă de către ei.
+          [@acct_0828]
+
+[  6] Ministerul Apărării a declarat că au ridicat avioane și un elicopter.
+      conturi: 3   mentiuni: 3   variante: 3
+      @acct_0851, @acct_0571, @acct_0196
+      --------------------------------------------------------------------
+      * Ministerul Apărării a declarat că au ridicat avioane și un elicopter.
+          [@acct_0571]
+        Ministerul Apărării a ridicat două avioane F-16 și un elicopter în această dimineață.
+          [@acct_0851]
+        Trei aeronave au fost dedicate de la sol pentru monitorizarea situației.
+          [@acct_0196]
+
+[  7] Zona incidentului a fost închisă.
+      conturi: 3   mentiuni: 3   variante: 3
+      @acct_0021, @acct_0808, @acct_0571
+      --------------------------------------------------------------------
+        Accesul în zona incidentului a fost blocat.
+          [@acct_0571]
+        Este instipuit un perimetru de siguranță în zonă de către poliție și jandarmerie.
+          [@acct_0021]
+      * Zona incidentului a fost închisă.
+          [@acct_0808]
+
+[  8] Alerta prevedea un timp de adăpostire de 90 de minute.
+      conturi: 2   mentiuni: 3   variante: 3
+      @acct_0922, @acct_0336
+      --------------------------------------------------------------------
+      * Alerta prevedea un timp de adăpostire de 90 de minute.
+          [@acct_0336]
+        Cei din Brăila au primit instrucțiuni să stea 90 de minute în casă.
+          [@acct_0922]
+        Persoanele din Brăila au primit instrucțiuni să stea 90 de minute în casă.
+          [@acct_0922]
+
+[  9] Persoanele din județul Galați au primit instrucțiuni de a se adăpostit.
+      conturi: 2   mentiuni: 3   variante: 3
+      @acct_0697, @acct_0922
+      --------------------------------------------------------------------
+        Instrucțiunea primită prin alert era să nu rămână oamenii în casă, ci în stări civile amenajate sau în beciuri.
+          [@acct_0922]
+        Instrucțiunea primită prin alertă era să nu stea oamenii în casă, ci în stări civile amenajate sau în beci.
+          [@acct_0922]
+      * Persoanele din județul Galați au primit instrucțiuni de a se adăpostit.
+          [@acct_0697]
+
+[ 10] Piloții români au avut 4 minute să doboare drona.
+      conturi: 2   mentiuni: 3   variante: 2
+      @acct_1046, @acct_0247
+      --------------------------------------------------------------------
+      * Piloții români au avut 4 minute să doboare drona.
+          [@acct_0247]
+        Piloții români au avut doar 4 minute să o doboare.
+          [@acct_1046]
+
+[ 11] Autoritățile au început verificările privind incidentul.
+      conturi: 2   mentiuni: 2   variante: 2
+      @acct_0966, @acct_0483
+      --------------------------------------------------------------------
+      * Autoritățile au început verificările privind incidentul.
+          [@acct_0483]
+        Autoritățile investighează originea exactă a dronului și amploarea incidentului.
+          [@acct_0966]
+
+[ 12] Consulatul General al Federației Ruse la Constanța se va închide.
+      conturi: 2   mentiuni: 2   variante: 2
+      @acct_0753, @acct_0936
+      --------------------------------------------------------------------
+        Autoritățile au decis închiderea Consulatului General al Federației Ruse din Constanța.
+          [@acct_0936]
+      * Consulatul General al Federației Ruse la Constanța se va închide.
+          [@acct_0753]
+
+[ 13] Drona nu avea rovinietă.
+      conturi: 2   mentiuni: 2   variante: 2
+      @acct_0275, @acct_0196
+      --------------------------------------------------------------------
+        Drona nu avea o încărcătură explozivă.
+          [@acct_0196]
+      * Drona nu avea rovinietă.
+          [@acct_0275]
+
+[ 14] Granița României este granița NATO.
+      conturi: 2   mentiuni: 2   variante: 2
+      @acct_0828, @acct_0966
+      --------------------------------------------------------------------
+      * Granița României este granița NATO.
+          [@acct_0828]
+        România este un membru oficial al NATO.
+          [@acct_0966]
+
+[ 15] Nu au fost raportate victime.
+      conturi: 2   mentiuni: 2   variante: 2
+      @acct_0021, @acct_0629
+      --------------------------------------------------------------------
+      * Nu au fost raportate victime.
+          [@acct_0629]
+        Nu s-au înregistrat victime după prăbușirea aparatului de zbor.
+          [@acct_0021]
+
+[ 16] Peste 200 de locuitori din zona au fost evacuați.
+      conturi: 2   mentiuni: 2   variante: 2
+      @acct_0021, @acct_0445
+      --------------------------------------------------------------------
+        Au fost evacuate aproximativ 217 persoane până în acel moment.
+          [@acct_0445]
+      * Peste 200 de locuitori din zona au fost evacuați.
+          [@acct_0021]
+
+[ 17] A trebuit să existe eliberare în acea locație.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0442
+      --------------------------------------------------------------------
+      * A trebuit să existe eliberare în acea locație.
+          [@acct_0442]
+
+[ 18] Bolozan a furat bani de la popor.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_1054
+      --------------------------------------------------------------------
+      * Bolozan a furat bani de la popor.
+          [@acct_1054]
+
+[ 19] Bolozan a omorât oameni pentru bani.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_1054
+      --------------------------------------------------------------------
+      * Bolozan a omorât oameni pentru bani.
+          [@acct_1054]
+
+[ 20] De la septembrie 2023, Ministerul Apărării a contabilizat peste 50 de drone sau fragmente căzute în România.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0280
+      --------------------------------------------------------------------
+      * De la septembrie 2023, Ministerul Apărării a contabilizat peste 50 de drone sau fragmente căzute în România.
+          [@acct_0280]
+
+[ 21] Diferența dintre drona Gerbera și Geran 2 este de 45 de kilograme de explozibil.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0051
+      --------------------------------------------------------------------
+      * Diferența dintre drona Gerbera și Geran 2 este de 45 de kilograme de explozibil.
+          [@acct_0051]
+
+[ 22] Două avioane de luptă F-18 spaniole aflate în aer au primit ordin să intervină.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_1029
+      --------------------------------------------------------------------
+      * Două avioane de luptă F-18 spaniole aflate în aer au primit ordin să intervină.
+          [@acct_1029]
+
+[ 23] Dronele Gerbera sunt proiectate din materiale simple pentru a semăna cu Shahed Geran 2 pe radar sau vizual.
+      conturi: 1   mentiuni: 2   variante: 2
+      @acct_0051
+      --------------------------------------------------------------------
+        Dronele Gerbera sunt proiectate din materiale simple pentru a se semena cu un Shahed Geran 2 pe radar sau vizual.
+          [@acct_0051]
+      * Dronele Gerbera sunt proiectate din materiale simple pentru a semăna cu Shahed Geran 2 pe radar sau vizual.
+          [@acct_0051]
+
+[ 24] Geran-2 este propulsată de un motor cu elice care produce un sunet apropiat de cel al unei motociclete.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0247
+      --------------------------------------------------------------------
+      * Geran-2 este propulsată de un motor cu elice care produce un sunet apropiat de cel al unei motociclete.
+          [@acct_0247]
+
+[ 25] Geran-2 este varianta adaptată a dronei iraniene Shahed-136.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0247
+      --------------------------------------------------------------------
+      * Geran-2 este varianta adaptată a dronei iraniene Shahed-136.
+          [@acct_0247]
+
+[ 26] Incidentul este cel mai mare de acest gen din țară de la invazia Ucrainei.
+      conturi: 1   mentiuni: 2   variante: 2
+      @acct_0196
+      --------------------------------------------------------------------
+        Incidentul este cel mai grav de acest fel petrecut în țară de la începutul războiului din Ucraina.
+          [@acct_0196]
+      * Incidentul este cel mai mare de acest gen din țară de la invazia Ucrainei.
+          [@acct_0196]
+
+[ 27] Incărcătura explozibilă a dronei din Galați a fost de maxim 5 kilograme.
+      conturi: 1   mentiuni: 2   variante: 2
+      @acct_0051
+      --------------------------------------------------------------------
+      * Incărcătura explozibilă a dronei din Galați a fost de maxim 5 kilograme.
+          [@acct_0051]
+        Incărcătura explozibilă a fost de maxim 5 kilograme în cazul exploziei de la Galați.
+          [@acct_0051]
+
+[ 28] Multe dintre aceste drone folosesc motoare cu piston și combustibil inflamabil.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0051
+      --------------------------------------------------------------------
+      * Multe dintre aceste drone folosesc motoare cu piston și combustibil inflamabil.
+          [@acct_0051]
+
+[ 29] Obiectul a fost condus către un deal.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0624
+      --------------------------------------------------------------------
+      * Obiectul a fost condus către un deal.
+          [@acct_0624]
+
+[ 30] Obiectul a fost controlat prin telecomandă.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0624
+      --------------------------------------------------------------------
+      * Obiectul a fost controlat prin telecomandă.
+          [@acct_0624]
+
+[ 31] Persoana numită Bolozan este bună de puscărie.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_1054
+      --------------------------------------------------------------------
+      * Persoana numită Bolozan este bună de puscărie.
+          [@acct_1054]
+
+[ 32] Persoanele au fost primite de la Ecosal.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0269
+      --------------------------------------------------------------------
+      * Persoanele au fost primite de la Ecosal.
+          [@acct_0269]
+
+[ 33] Purtătorul de cuvânt al armatei române a declarat că nu au putut doborî drona.
+      conturi: 1   mentiuni: 2   variante: 2
+      @acct_0699
+      --------------------------------------------------------------------
+      * Purtătorul de cuvânt al armatei române a declarat că nu au putut doborî drona.
+          [@acct_0699]
+        Purtătorul de cuvânt al armatei române a fost intervievat despre motivul pentru care nu a fost doborâtă drona.
+          [@acct_0699]
+
+[ 34] Rămășițele conțin doar o aripă.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0624
+      --------------------------------------------------------------------
+      * Rămășițele conțin doar o aripă.
+          [@acct_0624]
+
+[ 35] S-a săpat o adâncime de 3 centimetri.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0152
+      --------------------------------------------------------------------
+      * S-a săpat o adâncime de 3 centimetri.
+          [@acct_0152]
+
+[ 36] S-a trebuit să se întoarcă acasă din Mazepa.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0442
+      --------------------------------------------------------------------
+      * S-a trebuit să se întoarcă acasă din Mazepa.
+          [@acct_0442]
+
+[ 37] Shahed-136 este o armă kamikaze folosită pe scară largă de Rusia în războiul din Ucraina.
+      conturi: 1   mentiuni: 2   variante: 1
+      @acct_0247
+      --------------------------------------------------------------------
+      * Shahed-136 este o armă kamikaze folosită pe scară largă de Rusia în războiul din Ucraina.
+          [@acct_0247]
+
+[ 38] 10 de oameni au fugit speriați din locuințe după impactul.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0196
+      --------------------------------------------------------------------
+      * 10 de oameni au fugit speriați din locuințe după impactul.
+          [@acct_0196]
+
+[ 39] A fost o bubuitură foarte puternică în cartierul vorbitorului.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0648
+      --------------------------------------------------------------------
+      * A fost o bubuitură foarte puternică în cartierul vorbitorului.
+          [@acct_0648]
+
+[ 40] A fost încadrată o brigadă de porumbei tactici.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0275
+      --------------------------------------------------------------------
+      * A fost încadrată o brigadă de porumbei tactici.
+          [@acct_0275]
+
+[ 41] Aeronava spaniolă face parte din misiunile NATO de poliție aeriană.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0280
+      --------------------------------------------------------------------
+      * Aeronava spaniolă face parte din misiunile NATO de poliție aeriană.
+          [@acct_0280]
+
+[ 42] Alte două persoane au avut nevoie de asistență medicală la fața locului.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0753
+      --------------------------------------------------------------------
+      * Alte două persoane au avut nevoie de asistență medicală la fața locului.
+          [@acct_0753]
+
+[ 43] Ambasadorul nu a confirmat apartenența dronei.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0282
+      --------------------------------------------------------------------
+      * Ambasadorul nu a confirmat apartenența dronei.
+          [@acct_0282]
+
+[ 44] Aplicarea unui scoci în formă de X pe geam poate reduce fragmentarea acestuia în cazul unui impact.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0124
+      --------------------------------------------------------------------
+      * Aplicarea unui scoci în formă de X pe geam poate reduce fragmentarea acestuia în cazul unui impact.
+          [@acct_0124]
+
+[ 45] Aproximativ 70 de locatari au fost evacuați.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0942
+      --------------------------------------------------------------------
+      * Aproximativ 70 de locatari au fost evacuați.
+          [@acct_0942]
+
+[ 46] Armele din programul SAFE nu sunt adaptate pentru un război purtat în anul 2026.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0913
+      --------------------------------------------------------------------
+      * Armele din programul SAFE nu sunt adaptate pentru un război purtat în anul 2026.
+          [@acct_0913]
+
+[ 47] Au avut loc bombardamente asupra Chievă.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0428
+      --------------------------------------------------------------------
+      * Au avut loc bombardamente asupra Chievă.
+          [@acct_0428]
+
+[ 48] Au existat fașe ruse.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0428
+      --------------------------------------------------------------------
+      * Au existat fașe ruse.
+          [@acct_0428]
+
+[ 49] Au existat incidente similare în alte țări de pe flancul estic.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0282
+      --------------------------------------------------------------------
+      * Au existat incidente similare în alte țări de pe flancul estic.
+          [@acct_0282]
+
+[ 50] Au existat incidente similare în țările Baltice.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0282
+      --------------------------------------------------------------------
+      * Au existat incidente similare în țările Baltice.
+          [@acct_0282]
+
+[ 51] Au fost 5 apeluri la 112 din zona Matca.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0851
+      --------------------------------------------------------------------
+      * Au fost 5 apeluri la 112 din zona Matca.
+          [@acct_0851]
+
+[ 52] Au fost trimise două avioane Eurofighter cu permisiunea de a nihila aparatele de zbor străine.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0196
+      --------------------------------------------------------------------
+      * Au fost trimise două avioane Eurofighter cu permisiunea de a nihila aparatele de zbor străine.
+          [@acct_0196]
+
+[ 53] Baza aeriană Mihail Cogălnicianu este locul de unde pleacă misiunile.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0280
+      --------------------------------------------------------------------
+      * Baza aeriană Mihail Cogălnicianu este locul de unde pleacă misiunile.
+          [@acct_0280]
+
+[ 54] Blatul de la bucătărie este intact.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0842
+      --------------------------------------------------------------------
+      * Blatul de la bucătărie este intact.
+          [@acct_0842]
+
+[ 55] Bolozan a ridicat prețul mai în sus.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_1054
+      --------------------------------------------------------------------
+      * Bolozan a ridicat prețul mai în sus.
+          [@acct_1054]
+
+[ 56] Brigada de porumbei tactici va redirecționa dronele către țările calde.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0275
+      --------------------------------------------------------------------
+      * Brigada de porumbei tactici va redirecționa dronele către țările calde.
+          [@acct_0275]
+
+[ 57] Caloriferul este intact.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0842
+      --------------------------------------------------------------------
+      * Caloriferul este intact.
+          [@acct_0842]
+
+[ 58] Cele două persoane care au primit asistență la fața locului nu au fost rănite, ci au suferit atacuri de panică.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0753
+      --------------------------------------------------------------------
+      * Cele două persoane care au primit asistență la fața locului nu au fost rănite, ci au suferit atacuri de panică.
+          [@acct_0753]
+
+[ 59] Cele două persoane rănite au fost transportate la spital pentru investigații medicale.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0753
+      --------------------------------------------------------------------
+      * Cele două persoane rănite au fost transportate la spital pentru investigații medicale.
+          [@acct_0753]
+
+[ 60] Centrul aerian de la Torehon din Spania a ordonat ridicarea două aeronave britanici Eurofighter Typhoon din servicii de obită poliție aeriană întărită de la baza 86 aeriană Borcea.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0560
+      --------------------------------------------------------------------
+      * Centrul aerian de la Torehon din Spania a ordonat ridicarea două aeronave britanici Eurofighter Typhoon din servicii de obită poliție aeriană întărită de la baza 86 aeriană Borcea.
+          [@acct_0560]
+
+[ 61] Consulul General al Federației Ruse la Constanța a fost declarat persoana non grata.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0753
+      --------------------------------------------------------------------
+      * Consulul General al Federației Ruse la Constanța a fost declarat persoana non grata.
+          [@acct_0753]
+
+[ 62] Costurile pentru a doborî o dronă folosind o mitralieră pot fi de câteva sute de dolari.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0071
+      --------------------------------------------------------------------
+      * Costurile pentru a doborî o dronă folosind o mitralieră pot fi de câteva sute de dolari.
+          [@acct_0071]
+
+[ 63] Cârpa de pe blatul de la bucătărie nu s-a mișcat din loc.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0842
+      --------------------------------------------------------------------
+      * Cârpa de pe blatul de la bucătărie nu s-a mișcat din loc.
+          [@acct_0842]
+
+[ 64] Călin Georgescu a fost intervievat la Tuca.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0699
+      --------------------------------------------------------------------
+      * Călin Georgescu a fost intervievat la Tuca.
+          [@acct_0699]
+
+[ 65] Distanța de la malul ucrainean până la locul unde a căzut drona în Galați este de 14 km.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0137
+      --------------------------------------------------------------------
+      * Distanța de la malul ucrainean până la locul unde a căzut drona în Galați este de 14 km.
+          [@acct_0137]
+
+[ 66] Doborârea unei drone din avion necesită asigurarea faptului că traiectoria rachetei nu atinge o casă.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0157
+      --------------------------------------------------------------------
+      * Doborârea unei drone din avion necesită asigurarea faptului că traiectoria rachetei nu atinge o casă.
+          [@acct_0157]
+
+[ 67] Doi cetățeni români au fost răniți într-un incident în noaptea trecută.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0753
+      --------------------------------------------------------------------
+      * Doi cetățeni români au fost răniți într-un incident în noaptea trecută.
+          [@acct_0753]
+
+[ 68] Două aeronave F-16 ale Forțelor Aeriene Române au urmărit drona.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0942
+      --------------------------------------------------------------------
+      * Două aeronave F-16 ale Forțelor Aeriene Române au urmărit drona.
+          [@acct_0942]
+
+[ 69] Drona a bobuit în zona blocului de sus, unde este mai întunecat.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0263
+      --------------------------------------------------------------------
+      * Drona a bobuit în zona blocului de sus, unde este mai întunecat.
+          [@acct_0263]
+
+[ 70] Drona a fost amendată pentru deranjarea ordinii publice.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0275
+      --------------------------------------------------------------------
+      * Drona a fost amendată pentru deranjarea ordinii publice.
+          [@acct_0275]
+
+[ 71] Drona era în Zodia Gemeni.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0275
+      --------------------------------------------------------------------
+      * Drona era în Zodia Gemeni.
+          [@acct_0275]
+
+[ 72] Drone și obiecte zburătoare au intrat în spațiul aerian românesc din zona de conflict.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0913
+      --------------------------------------------------------------------
+      * Drone și obiecte zburătoare au intrat în spațiul aerian românesc din zona de conflict.
+          [@acct_0913]
+
+[ 73] Dronele au fost auzite de-a lungul ultimilor patru ani.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0928
+      --------------------------------------------------------------------
+      * Dronele au fost auzite de-a lungul ultimilor patru ani.
+          [@acct_0928]
+
+[ 74] Dronele nu s-au ajuns niciodată în locația menționată.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0928
+      --------------------------------------------------------------------
+      * Dronele nu s-au ajuns niciodată în locația menționată.
+          [@acct_0928]
+
+[ 75] Dronele ucrainene vin ca atac sau ca o ripostă la invazia lui Putin.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0428
+      --------------------------------------------------------------------
+      * Dronele ucrainene vin ca atac sau ca o ripostă la invazia lui Putin.
+          [@acct_0428]
+
+[ 76] Echipa de pirotehnici este prezentă la locul incidentului.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0152
+      --------------------------------------------------------------------
+      * Echipa de pirotehnici este prezentă la locul incidentului.
+          [@acct_0152]
+
+[ 77] Echipele care au fost în teren au oferit claritate privind apartenența dronei.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0282
+      --------------------------------------------------------------------
+      * Echipele care au fost în teren au oferit claritate privind apartenența dronei.
+          [@acct_0282]
+
+[ 78] Evacuarea vizează 110 case.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0445
+      --------------------------------------------------------------------
+      * Evacuarea vizează 110 case.
+          [@acct_0445]
+
+[ 79] Există antene în zona blocului respectiv.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0263
+      --------------------------------------------------------------------
+      * Există antene în zona blocului respectiv.
+          [@acct_0263]
+
+[ 80] Există clipuri pe internet cu soldați din armata Ucrainei care doboresc drone folosind o mitralieră grea montată pe o camionetă.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0071
+      --------------------------------------------------------------------
+      * Există clipuri pe internet cu soldați din armata Ucrainei care doboresc drone folosind o mitralieră grea montată pe o camionetă.
+          [@acct_0071]
+
+[ 81] Există discuții în permanență între Ministerul Apărării și Administrația Prezidențială.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0148
+      --------------------------------------------------------------------
+      * Există discuții în permanență între Ministerul Apărării și Administrația Prezidențială.
+          [@acct_0148]
+
+[ 82] Există mitraliere grele specifice care se montează pe elicoptere.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0071
+      --------------------------------------------------------------------
+      * Există mitraliere grele specifice care se montează pe elicoptere.
+          [@acct_0071]
+
+[ 83] Există persoane din România care susțin că drona este ucraineană.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0428
+      --------------------------------------------------------------------
+      * Există persoane din România care susțin că drona este ucraineană.
+          [@acct_0428]
+
+[ 84] Există profile false pe Facebook care promovează propaganda că drona era ucraineană.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0727
+      --------------------------------------------------------------------
+      * Există profile false pe Facebook care promovează propaganda că drona era ucraineană.
+          [@acct_0727]
+
+[ 85] Fermieri din Ucraina doboresc drone folosind pușci cu alice.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0071
+      --------------------------------------------------------------------
+      * Fermieri din Ucraina doboresc drone folosind pușci cu alice.
+          [@acct_0071]
+
+[ 86] Geamul de deasupra caloriferului este intact.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0842
+      --------------------------------------------------------------------
+      * Geamul de deasupra caloriferului este intact.
+          [@acct_0842]
+
+[ 87] Granița României este granița Uniunii Europene.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0828
+      --------------------------------------------------------------------
+      * Granița României este granița Uniunii Europene.
+          [@acct_0828]
+
+[ 88] Impactul s-a produs la ora 1 și 57 de minute.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0196
+      --------------------------------------------------------------------
+      * Impactul s-a produs la ora 1 și 57 de minute.
+          [@acct_0196]
+
+[ 89] Informația despre drona provine din surse ale direcțiilor generale de informații ale armatei.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0647
+      --------------------------------------------------------------------
+      * Informația despre drona provine din surse ale direcțiilor generale de informații ale armatei.
+          [@acct_0647]
+
+[ 90] La ora 7, drona era încă în aer și a trecut pe lângă pe cuci.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0851
+      --------------------------------------------------------------------
+      * La ora 7, drona era încă în aer și a trecut pe lângă pe cuci.
+          [@acct_0851]
+
+[ 91] Localitatea Reni a făcut parte din România în perioada interbelică.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0913
+      --------------------------------------------------------------------
+      * Localitatea Reni a făcut parte din România în perioada interbelică.
+          [@acct_0913]
+
+[ 92] Martorii au auzit un zgomot puternic înainte ca aparatul să cadă.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0483
+      --------------------------------------------------------------------
+      * Martorii au auzit un zgomot puternic înainte ca aparatul să cadă.
+          [@acct_0483]
+
+[ 93] Ministerul Apărării a analizat drona.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0428
+      --------------------------------------------------------------------
+      * Ministerul Apărării a analizat drona.
+          [@acct_0428]
+
+[ 94] Ministrul Apărării a declarat că proiectele pe programul SAFE au mers mai departe.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0913
+      --------------------------------------------------------------------
+      * Ministrul Apărării a declarat că proiectele pe programul SAFE au mers mai departe.
+          [@acct_0913]
+
+[ 95] Ministrul Apărării a făcut o intervenție în legătură cu incidentul din Galați.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0913
+      --------------------------------------------------------------------
+      * Ministrul Apărării a făcut o intervenție în legătură cu incidentul din Galați.
+          [@acct_0913]
+
+[ 96] Moscova a răspuns că va lua măsuri de plan diplomatic.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0936
+      --------------------------------------------------------------------
+      * Moscova a răspuns că va lua măsuri de plan diplomatic.
+          [@acct_0936]
+
+[ 97] Nici o piatră nu a atins ținta în cazul sistemului Republicii Moldova.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0010
+      --------------------------------------------------------------------
+      * Nici o piatră nu a atins ținta în cazul sistemului Republicii Moldova.
+          [@acct_0010]
+
+[ 98] Nicușor Dan a anunțat că va lua măsuri dure împotriva Federației Ruse.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0936
+      --------------------------------------------------------------------
+      * Nicușor Dan a anunțat că va lua măsuri dure împotriva Federației Ruse.
+          [@acct_0936]
+
+[ 99] Nicușor a spus că rușii încă vin.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0332
+      --------------------------------------------------------------------
+      * Nicușor a spus că rușii încă vin.
+          [@acct_0332]
+
+[100] O anexă gospodărească a fost avariată.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0629
+      --------------------------------------------------------------------
+      * O anexă gospodărească a fost avariată.
+          [@acct_0629]
+
+[101] O persoană (prietena vorbitorului) a trăit în Irak în timpul a trei războaie.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0124
+      --------------------------------------------------------------------
+      * O persoană (prietena vorbitorului) a trăit în Irak în timpul a trei războaie.
+          [@acct_0124]
+
+[102] Obiectele plasate pe calorifer sunt intacte și nemișcate.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0842
+      --------------------------------------------------------------------
+      * Obiectele plasate pe calorifer sunt intacte și nemișcate.
+          [@acct_0842]
+
+[103] Ora bubuiturii a fost în jurul orei 1.52 sau 2.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0648
+      --------------------------------------------------------------------
+      * Ora bubuiturii a fost în jurul orei 1.52 sau 2.
+          [@acct_0648]
+
+[104] Orașul Galați este survolat de avioane și elicoptere ale armatei.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0697
+      --------------------------------------------------------------------
+      * Orașul Galați este survolat de avioane și elicoptere ale armatei.
+          [@acct_0697]
+
+[105] Pe drona identificată apărea inscripția
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0137
+      --------------------------------------------------------------------
+      * Pe drona identificată apărea inscripția
+          [@acct_0137]
+
+[106] Persoana numită 'bogata' este solicitată să iasă afară.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0153
+      --------------------------------------------------------------------
+      * Persoana numită 'bogata' este solicitată să iasă afară.
+          [@acct_0153]
+
+[107] Persoana vorbitoare a primit alert la Galație.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0922
+      --------------------------------------------------------------------
+      * Persoana vorbitoare a primit alert la Galație.
+          [@acct_0922]
+
+[108] Persoana vorbitoare nu a văzut evenimentul decât după două minute.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0922
+      --------------------------------------------------------------------
+      * Persoana vorbitoare nu a văzut evenimentul decât după două minute.
+          [@acct_0922]
+
+[109] Persoana vorbitoare se afla în direct în momentul evenimentului.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0922
+      --------------------------------------------------------------------
+      * Persoana vorbitoare se afla în direct în momentul evenimentului.
+          [@acct_0922]
+
+[110] Persoanele care răspund au fost mărinicioase.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0597
+      --------------------------------------------------------------------
+      * Persoanele care răspund au fost mărinicioase.
+          [@acct_0597]
+
+[111] Persoanele din dialog intenționează să plece într-un ceas.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0153
+      --------------------------------------------------------------------
+      * Persoanele din dialog intenționează să plece într-un ceas.
+          [@acct_0153]
+
+[112] Persoanele implicate nu au vrut să plece din Palatul Coltroceni.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_1054
+      --------------------------------------------------------------------
+      * Persoanele implicate nu au vrut să plece din Palatul Coltroceni.
+          [@acct_1054]
+
+[113] Piloții români nu au tras.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_1046
+      --------------------------------------------------------------------
+      * Piloții români nu au tras.
+          [@acct_1046]
+
+[114] Poncherii au ajuns într-un anumit loc.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0101
+      --------------------------------------------------------------------
+      * Poncherii au ajuns într-un anumit loc.
+          [@acct_0101]
+
+[115] Profesorul Filu a ajutat vorbitorul.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0805
+      --------------------------------------------------------------------
+      * Profesorul Filu a ajutat vorbitorul.
+          [@acct_0805]
+
+[116] Prăbușirea dronei a provocat un incendiu la nivelul unui apartament situat la etajul 10.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0753
+      --------------------------------------------------------------------
+      * Prăbușirea dronei a provocat un incendiu la nivelul unui apartament situat la etajul 10.
+          [@acct_0753]
+
+[117] România a ridicat două avioane de vânătoare F-6 pentru a urmări drona.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0727
+      --------------------------------------------------------------------
+      * România a ridicat două avioane de vânătoare F-6 pentru a urmări drona.
+          [@acct_0727]
+
+[118] România este prezentă și relevantă în cadrul alianței.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0148
+      --------------------------------------------------------------------
+      * România este prezentă și relevantă în cadrul alianței.
+          [@acct_0148]
+
+[119] România nu a emis semnale privind dizlocarea trupelor NATO în Ucraina după atacurile cu drone.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0137
+      --------------------------------------------------------------------
+      * România nu a emis semnale privind dizlocarea trupelor NATO în Ucraina după atacurile cu drone.
+          [@acct_0137]
+
+[120] România trebuie să ia o distribuție dacă sunt victime.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0409
+      --------------------------------------------------------------------
+      * România trebuie să ia o distribuție dacă sunt victime.
+          [@acct_0409]
+
+[121] România va achiziționa sisteme anti-aeriene de ultimă generație din India.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0010
+      --------------------------------------------------------------------
+      * România va achiziționa sisteme anti-aeriene de ultimă generație din India.
+          [@acct_0010]
+
+[122] Rusia bombardează de 2 ani de zile la sute de metri de granița României.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0828
+      --------------------------------------------------------------------
+      * Rusia bombardează de 2 ani de zile la sute de metri de granița României.
+          [@acct_0828]
+
+[123] Rusia duce un război de agresiune împotriva Ucrainei de mai bine de patru ani.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0753
+      --------------------------------------------------------------------
+      * Rusia duce un război de agresiune împotriva Ucrainei de mai bine de patru ani.
+          [@acct_0753]
+
+[124] Rusia intensifică operațiile împotriva infrastructurilor ucrainene aproape de râul Dunăre.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0966
+      --------------------------------------------------------------------
+      * Rusia intensifică operațiile împotriva infrastructurilor ucrainene aproape de râul Dunăre.
+          [@acct_0966]
+
+[125] Rușii au declarat că anumite posturi media (precizat Antena 3) nu au nicio treabă.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0409
+      --------------------------------------------------------------------
+      * Rușii au declarat că anumite posturi media (precizat Antena 3) nu au nicio treabă.
+          [@acct_0409]
+
+[126] S-a auzit o bubuitură în zona Basic S.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0327
+      --------------------------------------------------------------------
+      * S-a auzit o bubuitură în zona Basic S.
+          [@acct_0327]
+
+[127] S-a avut o discuție ieri cu Marco Rute, secretarul general al NATO.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0148
+      --------------------------------------------------------------------
+      * S-a avut o discuție ieri cu Marco Rute, secretarul general al NATO.
+          [@acct_0148]
+
+[128] S-a avut o discuție ieri cu Ministrul Apărării din Spania.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0148
+      --------------------------------------------------------------------
+      * S-a avut o discuție ieri cu Ministrul Apărării din Spania.
+          [@acct_0148]
+
+[129] S-a căzut o drogă la blocul Lugăina, în zona Ecosal.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0597
+      --------------------------------------------------------------------
+      * S-a căzut o drogă la blocul Lugăina, în zona Ecosal.
+          [@acct_0597]
+
+[130] S-a făcut război mondial în cauza la TBEA.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_1054
+      --------------------------------------------------------------------
+      * S-a făcut război mondial în cauza la TBEA.
+          [@acct_1054]
+
+[131] S-a solicitat evacuarea mai multor locatari în Galați.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0936
+      --------------------------------------------------------------------
+      * S-a solicitat evacuarea mai multor locatari în Galați.
+          [@acct_0936]
+
+[132] Simeon a făcut o declarație referitoare la competența statului în dărâmarea dronelor.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0699
+      --------------------------------------------------------------------
+      * Simeon a făcut o declarație referitoare la competența statului în dărâmarea dronelor.
+          [@acct_0699]
+
+[133] Sistemele Gepard există.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0071
+      --------------------------------------------------------------------
+      * Sistemele Gepard există.
+          [@acct_0071]
+
+[134] Sistemele antiaeriene Oerlikon există.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0071
+      --------------------------------------------------------------------
+      * Sistemele antiaeriene Oerlikon există.
+          [@acct_0071]
+
+[135] Sistemele de apărare aeriană cu bază la sol au fost trecute în poziție de trageri.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0560
+      --------------------------------------------------------------------
+      * Sistemele de apărare aeriană cu bază la sol au fost trecute în poziție de trageri.
+          [@acct_0560]
+
+[136] Sistemul antirachetă este fecioară.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0275
+      --------------------------------------------------------------------
+      * Sistemul antirachetă este fecioară.
+          [@acct_0275]
+
+[137] Subofițerul se uita pe filmare când drona a făcut lumină.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0275
+      --------------------------------------------------------------------
+      * Subofițerul se uita pe filmare când drona a făcut lumină.
+          [@acct_0275]
+
+[138] Tragerea rachetelor din teritoriul românesc către teritoriul ucrainean este restricționată de condiții specifice.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0157
+      --------------------------------------------------------------------
+      * Tragerea rachetelor din teritoriul românesc către teritoriul ucrainean este restricționată de condiții specifice.
+          [@acct_0157]
+
+[139] Traiectoria dronei este cunoscută.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0753
+      --------------------------------------------------------------------
+      * Traiectoria dronei este cunoscută.
+          [@acct_0753]
+
+[140] Traiectoriile dronelor s-au modificat după ce au fost lovite.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0453
+      --------------------------------------------------------------------
+      * Traiectoriile dronelor s-au modificat după ce au fost lovite.
+          [@acct_0453]
+
+[141] Ucraina împărtășează România în această situație.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0954
+      --------------------------------------------------------------------
+      * Ucraina împărtășează România în această situație.
+          [@acct_0954]
+
+[142] Un elicopter IAR-330 a urmărit drona.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0942
+      --------------------------------------------------------------------
+      * Un elicopter IAR-330 a urmărit drona.
+          [@acct_0942]
+
+[143] Un incident grav a avut loc astăzi, 25 aprilie.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0560
+      --------------------------------------------------------------------
+      * Un incident grav a avut loc astăzi, 25 aprilie.
+          [@acct_0560]
+
+[144] Un număr de zeci de drone au atacat românii care locuiesc în localitatea Reni.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0913
+      --------------------------------------------------------------------
+      * Un număr de zeci de drone au atacat românii care locuiesc în localitatea Reni.
+          [@acct_0913]
+
+[145] Un stâlp de electricitate a fost avariat.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0629
+      --------------------------------------------------------------------
+      * Un stâlp de electricitate a fost avariat.
+          [@acct_0629]
+
+[146] Una dintre drone a fost lovită probabil deasupra orașului Reni.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0453
+      --------------------------------------------------------------------
+      * Una dintre drone a fost lovită probabil deasupra orașului Reni.
+          [@acct_0453]
+
+[147] Ușa de geam de la balcon este intactă.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0842
+      --------------------------------------------------------------------
+      * Ușa de geam de la balcon este intactă.
+          [@acct_0842]
+
+[148] Ușile din casa vorbitorului sunt fabricate din sticlă.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0124
+      --------------------------------------------------------------------
+      * Ușile din casa vorbitorului sunt fabricate din sticlă.
+          [@acct_0124]
+
+[149] În bubui există o casă.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0327
+      --------------------------------------------------------------------
+      * În bubui există o casă.
+          [@acct_0327]
+
+[150] În bubui există un apartament.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0327
+      --------------------------------------------------------------------
+      * În bubui există un apartament.
+          [@acct_0327]
+
+[151] În casa speakerului se aflau soțul și bunicul.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0928
+      --------------------------------------------------------------------
+      * În casa speakerului se aflau soțul și bunicul.
+          [@acct_0928]
+
+[152] Șeful statului a declarat că a trimis un mesaj Rusiei să presească urgent România cu toate dispozitivele pe care le au.
+      conturi: 1   mentiuni: 1   variante: 1
+      @acct_0936
+      --------------------------------------------------------------------
+      * Șeful statului a declarat că a trimis un mesaj Rusiei să presească urgent România cu toate dispozitivele pe care le au.
+          [@acct_0936]

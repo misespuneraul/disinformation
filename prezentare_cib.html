@@ -1,0 +1,739 @@
+<meta charset="utf-8">
+<title>Detectarea CIB pe TikTok</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+  :root{
+    --paper:#F6F7F9; --card:#FFFFFF; --ground:#0F141B; --ink:#131A22;
+    --muted:#5A6675; --rule:#DCE1E7;
+    --data:#26688C; --data-soft:#E7EFF4;
+    --signal:#B5502F; --signal-soft:#F7EBE6;
+    --good:#37725A; --good-soft:#E8F1EC;
+    --warn:#8A6516;
+    --display:'Archivo',system-ui,sans-serif;
+    --sans:'Source Sans 3',system-ui,sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--sans);font-size:17px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    scroll-snap-type:y mandatory;overflow-y:scroll;height:100vh;
+  }
+  .slide{
+    min-height:100vh;scroll-snap-align:start;
+    display:flex;flex-direction:column;justify-content:center;
+    padding:clamp(2rem,5vh,4.5rem) clamp(1.5rem,5vw,5rem) 4rem;
+    position:relative;border-bottom:1px solid var(--rule);
+  }
+  .slide__inner{width:100%;max-width:1240px;margin:0 auto;
+                display:flex;flex-direction:column;gap:1.4rem}
+  .eyebrow{
+    font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--data);
+  }
+  h1{font-family:var(--display);font-weight:700;
+     font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.05;margin:0;
+     letter-spacing:-.02em;text-wrap:balance}
+  h2{font-family:var(--display);font-weight:600;
+     font-size:clamp(1.5rem,3.2vw,2.3rem);line-height:1.15;margin:0;
+     letter-spacing:-.015em;text-wrap:balance}
+  h3{font-family:var(--display);font-weight:600;font-size:1.02rem;margin:0;
+     letter-spacing:.01em}
+  p{margin:0;max-width:74ch}
+  .lead{font-size:1.12rem;color:var(--muted);max-width:70ch}
+  ul{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:.45rem;max-width:74ch}
+  li::marker{color:var(--data)}
+  code{font-family:var(--mono);font-size:.86em;background:var(--data-soft);
+       padding:.1em .34em;border-radius:3px}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  .slide__no{
+    position:absolute;right:clamp(1.5rem,5vw,5rem);bottom:1.4rem;
+    font-family:var(--mono);font-size:.72rem;color:var(--muted);
+  }
+  /* dark section dividers */
+  .slide--dark{background:var(--ground);color:#EEF2F6;border-bottom:none}
+  .slide--dark .eyebrow{color:#7FB2CD}
+  .slide--dark .lead{color:#A7B4C2}
+  .slide--dark code{background:rgba(255,255,255,.1)}
+
+  /* cards + grids */
+  .grid{display:grid;gap:.85rem}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--rule);border-radius:6px;
+    padding:.85rem 1rem;display:flex;flex-direction:column;gap:.3rem;
+  }
+  .card__k{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
+           text-transform:uppercase;color:var(--muted)}
+  .card__v{font-family:var(--display);font-weight:700;font-size:1.55rem;
+           line-height:1.1;font-variant-numeric:tabular-nums}
+  .card__n{font-size:.85rem;color:var(--muted);line-height:1.4}
+  .card--data{border-left:3px solid var(--data)}
+  .card--signal{border-left:3px solid var(--signal)}
+  .card--good{border-left:3px solid var(--good)}
+
+  /* tables */
+  .scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--card)}
+  table{border-collapse:collapse;width:100%;font-size:.84rem}
+  th,td{padding:.42rem .7rem;text-align:left;border-bottom:1px solid var(--rule);white-space:nowrap}
+  thead th{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;
+           text-transform:uppercase;color:var(--muted);font-weight:400;
+           border-bottom:1px solid var(--ink)}
+  tbody tr:last-child td{border-bottom:none}
+  td.n{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+  td.m{font-family:var(--mono);font-size:.8rem}
+  tr.hi td{background:var(--good-soft);font-weight:600}
+  tr.lo td{background:var(--signal-soft)}
+  .g{color:var(--good);font-weight:600} .b{color:var(--signal);font-weight:600}
+
+  /* pipeline diagram */
+  .pipe{display:flex;flex-direction:column;gap:.5rem}
+  .pipe__row{display:grid;grid-template-columns:132px 1fr;gap:.6rem;align-items:stretch}
+  .pipe__lane{
+    font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;
+    display:flex;align-items:center;justify-content:flex-end;text-align:right;
+    padding:.5rem .6rem;border-radius:5px;color:#fff;line-height:1.25;
+  }
+  .l1{background:#4E7C99}.l2{background:#5C8A6B}.l3{background:#A8813F}.l4{background:#7B6597}
+  .pipe__steps{display:flex;gap:.4rem;flex-wrap:wrap;align-items:stretch}
+  .step{
+    flex:1 1 150px;min-width:140px;background:var(--card);
+    border:1px solid var(--rule);border-radius:5px;padding:.5rem .6rem;
+    display:flex;flex-direction:column;gap:.15rem;
+  }
+  .step b{font-size:.83rem;font-family:var(--display);font-weight:600}
+  .step span{font-size:.72rem;color:var(--muted);line-height:1.35}
+  .step--alt{background:var(--good-soft);border-color:#B9D3C5}
+  .step--warn{background:var(--signal-soft);border-color:#E3C2B6}
+
+  .note{
+    border-left:3px solid var(--data);background:var(--data-soft);
+    padding:.7rem .95rem;border-radius:0 5px 5px 0;font-size:.93rem;max-width:78ch;
+    display:flex;flex-direction:column;gap:.4rem;
+  }
+  .note--signal{border-left-color:var(--signal);background:var(--signal-soft)}
+  .slide--dark .note{background:rgba(255,255,255,.06);border-left-color:#7FB2CD}
+
+  .shot{border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--card)}
+  .shot img{display:block;width:100%;height:auto}
+  .shot figcaption{padding:.5rem .75rem;font-size:.8rem;color:var(--muted);
+                   border-top:1px solid var(--rule);font-family:var(--mono)}
+  figure{margin:0}
+  .pending{
+    border:1px dashed var(--warn);border-radius:6px;padding:1rem 1.15rem;
+    background:#FFFCF4;font-size:.9rem;color:var(--ink);max-width:78ch;
+  }
+  a{color:var(--data)}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media print{
+    body{height:auto;overflow:visible;scroll-snap-type:none}
+    .slide{min-height:auto;page-break-after:always;border:none}
+  }
+</style>
+<style>
+  /* flow diagram */
+  .flow{display:flex;flex-direction:column;gap:.5rem}
+  .flow__row{display:flex;align-items:stretch;gap:.35rem}
+  .fnode{flex:1 1 0;min-width:0;background:var(--card);border:1.5px solid var(--data);
+         border-radius:8px;padding:.5rem .65rem;text-align:center;
+         display:flex;flex-direction:column;justify-content:center;gap:.12rem}
+  .fnode b{font-family:var(--display);font-weight:600;font-size:.86rem;line-height:1.2}
+  .fnode span{font-size:.71rem;color:var(--muted);line-height:1.3}
+  .fnode--solid{background:#6B5587;border-color:#6B5587;color:#fff}
+  .fnode--solid span{color:#E8EEF3}
+  .fnode--good{border-color:var(--good)}
+  .fnode--plum{border-color:#6B5587}
+  .ar{flex:0 0 auto;display:flex;align-items:center;color:#8D9AA8;font-size:1.05rem}
+  .ar small{font-family:var(--mono);font-size:.6rem;color:var(--muted)}
+  .ar--lbl{flex-direction:column;justify-content:center;gap:0}
+  .flow__lane{flex:0 0 92px;border-radius:6px;color:#fff;font-family:var(--mono);
+              font-size:.66rem;letter-spacing:.1em;display:flex;align-items:center;
+              justify-content:center}
+  .flow__split{display:flex;justify-content:center;color:#8D9AA8;font-size:1rem;line-height:1}
+  .flow__out{background:var(--signal);color:#fff;border-radius:8px;padding:.6rem 1rem;
+             text-align:center}
+  .flow__out b{font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;display:block;
+               color:#F6DED5;margin-bottom:.15rem}
+  .flow__out span{font-family:var(--display);font-weight:600;font-size:1rem;line-height:1.3}
+  .l3b{background:#6B5587}
+  .lnet{background:#37725A}
+  .flow__split small{font-family:var(--mono);font-size:.62rem;color:var(--muted);margin-left:.5rem;letter-spacing:.04em}
+  ol{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.5rem;max-width:74ch}
+  ol li::marker{color:var(--signal);font-weight:700}
+</style>
+
+<!-- ============================= 1 ============================= -->
+<section class="slide slide--dark">
+  <div class="slide__inner">
+    <span class="eyebrow">UPB · Procesarea limbajului natural · 2026</span>
+    <h1>Detectarea comportamentului coordonat neautentic (CIB) pe TikTok-ul românesc</h1>
+    <p class="lead">Întrebarea sistemului nu este <i>„ce s-a spus”</i>, ci
+       <b>„cine spune același lucru, în același interval, cu aceleași mijloace”</b>.
+       Transcrierea și extragerea afirmațiilor nu sunt scopul: sunt pasul prin care
+       conținutul vorbit devine comparabil între conturi.</p>
+    <div class="grid g4">
+      <div class="card card--data"><span class="card__v">conturi distincte</span>
+        <span class="card__k">Semnalul căutat</span>
+        <p class="card__n">nu un cont care se repetă, ci mai multe care converg</p></div>
+      <div class="card card--data"><span class="card__v">3 straturi</span>
+        <span class="card__k">Urme de coordonare</span>
+        <p class="card__n">temporal · audio · semantic, ponderate și combinate</p></div>
+      <div class="card card--data"><span class="card__v">S ≥ 0,60</span>
+        <span class="card__k">Pragul de verdict</span>
+        <p class="card__n">scorul peste care o comunitate e marcată suspectă</p></div>
+      <div class="card card--data"><span class="card__v">75 / 361</span>
+        <span class="card__k">Scara unei rulări</span>
+        <p class="card__n">conturi și afirmații pe un singur hashtag</p></div>
+    </div>
+  </div>
+  <span class="slide__no">1</span>
+</section>
+
+<!-- ============================= 2 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">01 · Obiectiv</span>
+    <h2>Ce este CIB și ce anume decide sistemul</h2>
+    <p class="lead"><i>Coordinated Inauthentic Behaviour</i>: mai multe conturi care acționează
+       împreună, ascunzându-și legătura, pentru a amplifica artificial un mesaj. Un singur cont
+       care postează insistent <b>nu</b> este CIB; mai multe conturi aparent fără legătură care
+       spun simultan același lucru, da.</p>
+    <div class="grid g3">
+      <div class="card card--data">
+        <h3>Semnalul, concret</h3>
+        <p class="card__n">Trei urme observabile lăsate de coordonare:</p>
+        <ul style="font-size:.85rem;gap:.28rem">
+          <li><b>același mesaj</b> — conturi diferite emit aceeași afirmație factuală</li>
+          <li><b>același moment</b> — postări pe același hashtag în ±60 de minute</li>
+          <li><b>același material</b> — reutilizarea aceluiași <code>sound_id</code></li>
+        </ul>
+      </div>
+      <div class="card card--signal">
+        <h3>Cele două verdicte produse</h3>
+        <ol style="font-size:.85rem;gap:.35rem">
+          <li>Lista afirmațiilor verificabile, fiecare cu conturile care o susțin, ordonată după
+              <b>numărul de conturi distincte</b>.</li>
+          <li>Comunitățile de conturi din graful de coordonare, fiecare cu un
+              <b>scor de suspiciune S</b>.</li>
+        </ol>
+      </div>
+      <div class="card card--good">
+        <h3>Ce NU face sistemul</h3>
+        <ul style="font-size:.85rem;gap:.28rem">
+          <li>nu decide dacă o afirmație este falsă — nu face fact-checking</li>
+          <li>nu afirmă intenție: coordonarea poate fi și organică (subiect viral)</li>
+          <li>produce materialul pe care un verificator uman îl ia mai departe</li>
+        </ul>
+      </div>
+    </div>
+    <div class="note">
+      <p><b>De ce e nevoie de NLP pentru asta.</b> Pe TikTok mesajul nu există ca text. Este vorbit,
+      iar coordonarea nu poate fi măsurată pe ceva ce nu poți compara.</p>
+      <p>Transcrierea transformă audio în text; extragerea afirmațiilor reduce fiecare clip la
+      conținutul lui factual — singurul lucru comparabil între două conturi care nu folosesc
+      aceleași cuvinte.</p>
+    </div>
+  </div>
+  <span class="slide__no">2</span>
+</section>
+
+<!-- ============================= 3 ============================= -->
+<section class="slide slide--dark">
+  <div class="slide__inner">
+    <span class="eyebrow">02 · Arhitectură</span>
+    <h2>Întâi fluxul, apoi detaliile</h2>
+    <p class="lead">Un trunchi comun de colectare și transcriere, apoi două ramuri paralele — una
+       <b>semantică</b> (ce se spune) și una <b>de rețea</b> (cine, când, cu ce sunet) — care se
+       reunesc într-un singur verdict.</p>
+  </div>
+  <span class="slide__no">3</span>
+</section>
+
+<!-- ============================= 4 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">02 · Arhitectură</span>
+    <h2>Fluxul, dintr-o privire</h2>
+    <div class="flow">
+      <div class="flow__row">
+        <div class="fnode fnode--solid"><b>#hashtag</b><span>intrarea utilizatorului</span></div>
+        <div class="ar">→</div>
+        <div class="fnode"><b>Colectare</b><span>pytok + Chrome sub xvfb</span></div>
+        <div class="ar">→</div>
+        <div class="fnode"><b>Clipuri + metadate</b><span>mp4 · autor · oră · <code>sound_id</code></span></div>
+        <div class="ar">→</div>
+        <div class="fnode"><b>Transcriere</b><span>faster-whisper large-v3</span></div>
+        <div class="ar">→</div>
+        <div class="fnode"><b>Transcrieri text</b><span>~55% din clipuri au vorbire</span></div>
+      </div>
+      <div class="flow__split">↓</div>
+      <div class="flow__row">
+        <div class="flow__lane l3">SEMANTIC</div>
+        <div class="fnode"><b>Extragere afirmații</b><span>LLM per transcriere → afirmații factuale, verificabile</span></div>
+        <div class="ar">→</div>
+        <div class="fnode"><b>Îmbinarea afirmațiilor</b><span>cosinus 0,60 → judecător LLM → legătură completă</span></div>
+        <div class="ar">→</div>
+        <div class="fnode"><b>Afirmații unice × conturi</b><span>câte conturi distincte susțin fiecare afirmație</span></div>
+      </div>
+      <div class="flow__row">
+        <div class="flow__lane lnet">REȚEA</div>
+        <div class="fnode fnode--good"><b>Trei straturi de similaritate</b><span>temporal 0,30 · audio 0,30 · semantic 0,40</span></div>
+        <div class="ar">→</div>
+        <div class="fnode fnode--good"><b>Graf ponderat între conturi</b><span>sumă ponderată → pruning: se păstrează top 15%</span></div>
+        <div class="ar">→</div>
+        <div class="fnode fnode--good"><b>Comunități + scor</b><span>Louvain · S = 0,35ρ + 0,40σ + 0,25α</span></div>
+      </div>
+      <div class="flow__split">↓</div>
+      <div class="flow__out">
+        <b>REZULTAT</b>
+        <span>afirmațiile ordonate după numărul de conturi distincte care le susțin &nbsp;·&nbsp;
+              comunitățile de conturi cu scor S ≥ 0,60, marcate ca suspecte</span>
+      </div>
+    </div>
+    <p style="font-size:.88rem;color:var(--muted);max-width:100ch">Cele două ramuri răspund la
+       întrebări diferite și se validează reciproc: ramura semantică spune <b>ce</b> afirmă
+       conturile, ramura de rețea spune <b>dacă</b> tiparul de postare arată a coordonare.
+       Un grup suspect este cel care apare în amândouă.</p>
+  </div>
+  <span class="slide__no">4</span>
+</section>
+
+<!-- ============================= 5 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">02 · Arhitectură</span>
+    <h2>Aceleași etape, cu detaliile de implementare</h2>
+    <div class="pipe">
+      <div class="pipe__row">
+        <div class="pipe__lane l1">1 · Colectare<br>run2_gpu.sh</div>
+        <div class="pipe__steps">
+          <div class="step"><b>Enumerare hashtag</b><span>pytok + Chrome (patchright, xvfb) · sesiunea 1 · deduplicare pe <code>video_id</code></span></div>
+          <div class="step"><b>Descărcare</b><span>sesiune nouă: <code>api.video(id)</code> → <code>info()</code> → <code>bytes()</code> — evită 403 Forbidden</span></div>
+          <div class="step"><b>Metadate</b><span>autor, dată, <code>sound_id</code>, hashtaguri din descriere, durată via ffprobe</span></div>
+          <div class="step step--warn"><b>Ritm: implicit oprit</b><span>200 clipuri în 25 min vs ~85 cu ritm · reîncercare cu ritm doar dacă apar 403</span></div>
+        </div>
+      </div>
+      <div class="pipe__row">
+        <div class="pipe__lane l2">2 · Transcriere<br>același job</div>
+        <div class="pipe__steps">
+          <div class="step"><b>faster-whisper large-v3</b><span>float16, CUDA · 1,55 mld. parametri · ales pe baza benchmark-ului ASR</span></div>
+          <div class="step"><b>JSON per hashtag</b><span><code>video_id</code>, link, cont, durată, transcriere, hashtaguri</span></div>
+          <div class="step"><b>Ștergerea clipurilor</b><span>.mp4 șters după transcriere; păstrat dacă ASR a eșuat, ca să poată fi reluat</span></div>
+          <div class="step"><b>Pâlnie raportată</b><span>colectate → fără vorbire → analizate → cu afirmații</span></div>
+        </div>
+      </div>
+      <div class="pipe__row">
+        <div class="pipe__lane l3">3A · Afirmații<br>analyze_claims.py</div>
+        <div class="pipe__steps">
+          <div class="step"><b>Extragere LLM</b><span>gemma-4-12B / Qwen3.6-27B · 7 prompturi · bfloat16 obligatoriu</span></div>
+          <div class="step"><b>Parser tolerant</b><span>strip &lt;think&gt; → ghilimele → JSON → salvare pe câmpuri → listă marcată</span></div>
+          <div class="step"><b>Filtre deterministe</b><span>elimină deicticele („El...”, „Vorbitorul...”) și cifrele absente din transcriere</span></div>
+          <div class="step"><b>Îmbinare</b><span>BGE-M3 cosinus ≥ 0,60 → judecător LLM pe pereche → legătură completă → etichetă medoid</span></div>
+        </div>
+      </div>
+      <div class="pipe__row">
+        <div class="pipe__lane l3b">3B · Coordonare<br>analyze_groups.py</div>
+        <div class="pipe__steps">
+          <div class="step"><b>Strat temporal (0,30)</b><span>același hashtag în ±60 min · ponderea = nr. de co-apariții</span></div>
+          <div class="step"><b>Strat audio (0,30)</b><span>reutilizarea aceluiași <code>sound_id</code> · plafon min(50; 0,3·|U|) exclude muzica virală</span></div>
+          <div class="step"><b>Strat semantic (0,40)</b><span>TF-IDF pe transcrieri, cosinus ≥ 0,42</span></div>
+          <div class="step step--alt"><b>Louvain + scor</b><span>normalizare → sumă ponderată → pruning (top 15%) → comunități · S = 0,35ρ + 0,40σ + 0,25α</span></div>
+        </div>
+      </div>
+      <div class="pipe__row">
+        <div class="pipe__lane l4">4 · Interfață<br>Flask</div>
+        <div class="pipe__steps">
+          <div class="step"><b>Progres live</b><span>descărcare / transcriere / extragere / îmbinare, cu numărători din log</span></div>
+          <div class="step"><b>Afirmații</b><span>top 3 în pagină, restul în fereastră derulabilă</span></div>
+          <div class="step"><b>Bară laterală conturi</b><span>selecție alfabetică + re-îmbinare doar pe conturile alese</span></div>
+          <div class="step"><b>Graf de coordonare</b><span>noduri pe grupuri, comunitățile suspecte evidențiate</span></div>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted)">Schemă editabilă:
+       <code>prezentare/arhitectura_cib.drawio</code> — se deschide în draw.io / diagrams.net,
+       cu două pagini: <i>1 · Fluxul</i> (schema de mai sus, de pe slide-ul 4) și
+       <i>2 · Arhitectura detaliată</i> (aceste benzi, cu explicații complete în fiecare cutie).</p>
+  </div>
+  <span class="slide__no">5</span>
+</section>
+
+<!-- ============================= 6 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">02 · Arhitectură</span>
+    <h2>Cum ajunge un click în interfață la un GPU</h2>
+    <div class="flow">
+      <div class="flow__row">
+        <div class="fnode fnode--plum"><b>Browser</b><span>laptopul utilizatorului · <code>localhost:8756</code></span></div>
+        <div class="ar ar--lbl">→<small>tunel SSH</small></div>
+        <div class="fnode"><b>Flask · app.py</b><span>rulează pe nodul de login <code>fep</code>, nu în container: are nevoie de <code>sbatch</code></span></div>
+        <div class="ar ar--lbl">→<small>sbatch</small></div>
+        <div class="fnode"><b>SLURM</b><span>coadă <code>dgxh100</code> · cont <code>student</code> · <code>--gres=gpu:1</code></span></div>
+        <div class="ar">→</div>
+        <div class="fnode"><b>Nod GPU</b><span>H100 · <code>apptainer exec --nv nlp_pytok.sif</code></span></div>
+      </div>
+      <div class="flow__split">↓<small>job-urile rulează pe nodul GPU</small></div>
+      <div class="flow__row">
+        <div class="fnode fnode--good"><b>Job 1 · colectare + transcriere</b><span><code>run2_gpu.sh</code> → xvfb + <code>--nv</code> → <code>download.py</code></span></div>
+        <div class="ar ar--lbl">→<small>afterok</small></div>
+        <div class="fnode fnode--good"><b>Job 2 · analiză</b><span><code>run_claims_gpu.sh</code> → <code>analyze_claims.py</code> + <code>analyze_groups.py</code></span></div>
+        <div class="ar ar--lbl">→<small>scrie</small></div>
+        <div class="fnode"><b>results/*.json + slurm-&lt;id&gt;.out</b><span>afirmațiile, grupurile, și log-ul cu progresul fiecărei etape</span></div>
+        <div class="ar ar--lbl">→<small>citit la 2 s</small></div>
+        <div class="fnode fnode--plum"><b>Progres live în browser</b><span><code>GET /api/jobs/&lt;id&gt;/progress</code></span></div>
+      </div>
+    </div>
+    <div class="grid g2">
+      <div class="note">
+        <p><b>De ce interfața nu rulează în container.</b> Imaginea Apptainer nu conține clientul
+        SLURM, deci <code>sbatch</code> nu există înăuntru. Flask stă pe nodul de login și trimite
+        job-uri, iar utilizatorul îl accesează prin
+        <code>ssh -L 8756:localhost:8756 fep</code>.</p>
+      </div>
+      <div class="note">
+        <p><b>De ce două job-uri și nu unul.</b> Analiza pornește doar dacă descărcarea a reușit
+        (<code>--dependency=afterok</code>), iar limita este de 2 job-uri simultane per utilizator.
+        Un job de analiză eșuat se reia fără a redescărca nimic.</p>
+      </div>
+    </div>
+  </div>
+  <span class="slide__no">6</span>
+</section>
+
+<!-- ============================= 7 ============================= -->
+<section class="slide slide--dark">
+  <div class="slide__inner">
+    <span class="eyebrow">03 · Experimente</span>
+    <h2>Trei întrebări, măsurate separat</h2>
+    <div class="grid g3">
+      <div class="card card--data"><h3>a) Ce model transcrie cel mai bine româna vorbită?</h3>
+        <p class="card__n">3 modele ASR, 94 de clipuri, referință transcrisă și corectată manual</p></div>
+      <div class="card card--data"><h3>b) Ce model și ce prompt extrag cele mai bune afirmații?</h3>
+        <p class="card__n">5 modele × 7 prompturi = 28 de celule, 2 632 de generări, plus regula de îmbinare</p></div>
+      <div class="card card--data"><h3>c) Cum se folosește infrastructura?</h3>
+        <p class="card__n">SLURM, imagine Apptainer, limitele întâlnite și felul în care au fost ocolite</p></div>
+    </div>
+  </div>
+  <span class="slide__no">7</span>
+</section>
+
+<!-- ============================= 8 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">03a · Transcriere</span>
+    <h2>Ce model transcrie româna vorbită</h2>
+    <p class="lead">94 de clipuri eșantionate stratificat pe clasă tematică și pe lungime,
+       transcrise automat cu trei modele și comparate cu o transcriere umană a acelorași clipuri.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Model</th><th>n</th><th>WER norm.</th><th>CER norm.</th><th>WER brut</th><th>Sim. semantică</th></tr></thead>
+      <tbody>
+        <tr class="hi"><td>Whisper large-v3</td><td class="n">94</td><td class="n">12,58%</td><td class="n">6,95%</td><td class="n">17,06%</td><td class="n">0,954</td></tr>
+        <tr><td>ro-fast-conformer</td><td class="n">94</td><td class="n">20,41%</td><td class="n">11,52%</td><td class="n">40,23%</td><td class="n">0,892</td></tr>
+        <tr><td>Parakeet tdt-0.6b-v3</td><td class="n">94</td><td class="n">25,70%</td><td class="n">12,47%</td><td class="n">33,56%</td><td class="n">0,895</td></tr>
+      </tbody>
+    </table></div>
+    <div class="grid g2">
+      <div class="note">
+        <p><b>Ce măsoară coloanele</b> — mai mic e mai bun la primele trei.</p>
+        <p><b>WER</b> = procentul de cuvinte greșite; <b>CER</b> = același lucru la nivel de
+        caracter, mai puțin sever la acorduri și diacritice.</p>
+        <p><b>„Normalizat”</b> = fără punctuație, majuscule și diacritice; <b>„brut”</b> = textul
+        exact. Diferența dintre ele arată cât din eroare e formatare, nu conținut.</p>
+        <p><b>Sim. semantică</b> = cosinusul dintre embeddingurile celor două transcrieri;
+        1,0 = același sens chiar dacă alte cuvinte.</p>
+      </div>
+      <div class="note note--signal">
+        <p><b>Concluzia:</b> Whisper large-v3 câștigă la toate metricile și devine componenta de
+        transcriere a sistemului.</p>
+        <p>ro-fast-conformer are WER brut 40,2% față de 20,4% normalizat, fiindcă nu produce deloc
+        punctuație și majuscule — o penalizare de formatare, nu de înțelegere. La Whisper diferența
+        e mică (17,1% vs 12,6%), semn că transcrie corect și formatarea.</p>
+        <p>Cea mai ușoară clasă: <code>justitiecapturata</code> (8,8%). Cea mai grea:
+        <code>guvernbolojan</code> (16,5%).</p>
+      </div>
+    </div>
+  </div>
+  <span class="slide__no">8</span>
+</section>
+
+<!-- ============================= 9 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">03b · Extragerea afirmațiilor</span>
+    <h2>Ce s-a evaluat și cu ce se măsoară</h2>
+    <p class="lead"><b>Sarcina:</b> dintr-o transcriere, o listă de afirmații factuale verificabile —
+       fiecare inteligibilă singură, fără clipul din care provine. 5 modele × 7 prompturi, pe
+       aceleași 94 de transcrieri: 2 632 de generări.</p>
+    <div class="grid g2">
+      <div class="card card--data">
+        <h3>Cele două prompturi care contează</h3>
+        <p class="card__n"><code>structured</code> — generat de GPT-5.6 Luna: cere explicit JSON, o
+        afirmație pe element, cu instrucțiunea de a elimina opiniile și întrebările. Este promptul
+        implicit al aplicației.</p>
+        <p class="card__n"><code>proposition</code> — preluat din <code>proposition_chunking.ipynb</code>
+        (Chen et al., 2023): cere descompunerea textului în <b>propoziții atomice și
+        auto-conținute</b> — o singură informație per afirmație, cu pronumele înlocuite prin numele
+        la care se referă.</p>
+      </div>
+      <div class="card card--data">
+        <h3>Ce înseamnă fiecare coloană</h3>
+        <ul style="font-size:.83rem;gap:.3rem">
+          <li><b>Afirmații</b> — total extrase pe cele 94 de transcrieri: acoperirea</li>
+          <li><b>Fără rezultat</b> — câte transcrieri au produs zero afirmații: eșecuri tăcute</li>
+          <li><b>Deictic</b> — % de afirmații care încep cu un referent nerezolvat („El…”,
+              „Vorbitorul…”), deci de neînțeles în afara clipului</li>
+          <li><b>Atomi</b> — câte informații distincte conține în medie o afirmație;
+              1,0 = perfect atomică</li>
+          <li><b>Fidel. num.</b> — ce fracțiune din cifrele apărute în afirmații se regăsesc și în
+              transcriere: detectează cifrele inventate</li>
+        </ul>
+      </div>
+    </div>
+    <div class="note note--signal">
+      <p><b>O metrică abandonată — ancorarea.</b> Măsura suprapunerea lexicală (n-grame comune)
+      dintre afirmația extrasă și transcrierea sursă, ca proxy pentru „nu a inventat nimic”.</p>
+      <p>Problema: exact reformularea pe care o cerem — înlocuirea pronumelor, adăugarea
+      subiectului, ca afirmația să fie inteligibilă singură — scade suprapunerea lexicală. Metrica
+      răsplătea copierea literală și penaliza tocmai comportamentul dorit, așa că a fost scoasă din
+      decizie. Fidelitatea numerică a rămas, fiindcă verifică fapte, nu formulări.</p>
+    </div>
+  </div>
+  <span class="slide__no">9</span>
+</section>
+
+<!-- ============================= 10 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">03b · Extragerea afirmațiilor</span>
+    <h2>Rezultatele: acoperire mare vs. cost de îmbinare</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Model</th><th>Prompt</th><th>Afirmații</th><th>Fără rezultat</th><th>Deictic</th><th>Atomi</th><th>Fidel. num.</th></tr></thead>
+      <tbody>
+        <tr class="hi"><td>gemma-4-12B</td><td class="m">proposition</td><td class="n">1 299</td><td class="n">0/94</td><td class="n">6,2%</td><td class="n">1,10</td><td class="n">0,96</td></tr>
+        <tr class="hi"><td>Qwen3.6-27B</td><td class="m">proposition</td><td class="n">1 160</td><td class="n">6/94</td><td class="n">3,1%</td><td class="n">1,16</td><td class="n">0,97</td></tr>
+        <tr><td>Qwen3.6-27B</td><td class="m">structured</td><td class="n">668</td><td class="n">14/94</td><td class="n">0,7%</td><td class="n">1,31</td><td class="n">0,98</td></tr>
+        <tr><td>gemma-4-12B</td><td class="m">structured</td><td class="n">466</td><td class="n">8/94</td><td class="n">3,4%</td><td class="n">1,29</td><td class="n">1,00</td></tr>
+        <tr><td>gemma-4-12B</td><td class="m">factual</td><td class="n">150</td><td class="n">37/94</td><td class="n">2,0%</td><td class="n">2,38</td><td class="n">1,00</td></tr>
+        <tr class="lo"><td>Qwen3.6-27B</td><td class="m">factual</td><td class="n">109</td><td class="n">50/94</td><td class="n">4,6%</td><td class="n">2,43</td><td class="n">1,00</td></tr>
+      </tbody>
+    </table></div>
+    <div class="grid g2">
+      <div class="note">
+        <p><b>Ce arată tabelul.</b> <code>gemma-4</code> + <code>proposition</code> câștigă la tot
+        ce contează pentru CIB: cele mai multe afirmații (1 299), zero transcrieri fără rezultat, și
+        afirmațiile cele mai atomice (1,10 informații pe afirmație).</p>
+        <p>Cele 6,2% „deictic” par rele, dar la inspecție sunt integral „Vorbitorul…” / „Autorul…”,
+        adăugate deliberat de prompt ca subiect — <b>niciun pronume nerezolvat</b>.</p>
+        <p><code>factual</code> e contraexemplul: extrage puțin și ratează jumătate din transcrieri
+        (50/94).</p>
+      </div>
+      <div class="note note--signal">
+        <p><b>Decizia.</b> <code>structured</code> rămâne promptul implicit, nu fiindcă e mai bun,
+        ci din cost.</p>
+        <p>Numărul de perechi de comparat la îmbinare crește <b>pătratic</b> cu numărul de
+        afirmații: de 2,8× mai multe afirmații înseamnă ~8× mai multe perechi de judecat, adică ore
+        în loc de minute pe o rulare obișnuită.</p>
+        <p><code>proposition</code> este disponibil în interfață, cu un avertisment explicit că
+        îmbinarea va dura mult — compromisul e lăsat în mâna utilizatorului, nu ascuns.</p>
+      </div>
+    </div>
+  </div>
+  <span class="slide__no">10</span>
+</section>
+
+<!-- ============================= 11 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">03b · Îmbinarea afirmațiilor</span>
+    <h2>De ce e nevoie de îmbinare și cum se face</h2>
+    <div class="note note--signal">
+      <p><b>Problema.</b> Două conturi care spun același lucru nu folosesc aceleași cuvinte:
+      „Drona a căzut lângă Galați” și „O dronă s-a prăbușit în zona Galați” sunt afirmații diferite
+      pentru calculator. Numărate separat, fiecare are un singur cont — și semnalul CIB, care este
+      tocmai <b>numărul de conturi distincte pe aceeași afirmație</b>, dispare.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card card--data"><h3>1 · Filtru de acoperire</h3>
+        <p class="card__n">Toate afirmațiile trec prin BGE-M3 și se rețin doar perechile cu cosinus
+        ≥ 0,60. Nu decide nimic — doar reduce ce merită judecat (din 8 109 perechi rămân cele
+        plauzibile).</p></div>
+      <div class="card card--data"><h3>2 · Judecător LLM, pe pereche</h3>
+        <p class="card__n">Același model primește cele două afirmații și răspunde DA / NU la „este
+        aceeași afirmație?”. Promptul cere explicit NU pentru perechi doar legate tematic: aceeași
+        persoană sau eveniment, dar lucruri diferite, sau cifre diferite.</p></div>
+      <div class="card card--data"><h3>3 · Regula de grupare</h3>
+        <p class="card__n"><b>Legătură completă:</b> două grupuri fuzionează doar dacă TOATE
+        perechile dintre ele au primit DA. Alternativa — componente conexe — unește tranzitiv și a
+        fost sursa greșelii de pe slide-ul următor.</p></div>
+      <div class="card card--data"><h3>4 · Eticheta grupului</h3>
+        <p class="card__n">Grupul e afișat cu <b>medoidul</b> — varianta cea mai apropiată de
+        centrul semantic al grupului — nu cu cea mai scurtă, care e adesea și cea mai
+        imprecisă.</p></div>
+    </div>
+    <div class="note">
+      <p><b>Ce se obține la final:</b> o listă de afirmații unice, fiecare cu setul de conturi
+      distincte care au emis o variantă a ei. Aceasta este intrarea directă în verdictul CIB —
+      clasamentul afirmațiilor după numărul de conturi, nu după numărul de clipuri.</p>
+    </div>
+  </div>
+  <span class="slide__no">11</span>
+</section>
+
+<!-- ============================= 12 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">03b · Îmbinarea afirmațiilor</span>
+    <h2>Ce s-a măsurat: regula de grupare bate regula de decizie</h2>
+    <p class="lead">Evaluare pe o rulare reală, nu pe corpusul de test: hashtagul
+       <code>#dronagalati</code>, 200 de clipuri colectate → 143 cu vorbire utilizabilă →
+       361 de afirmații → 8 109 perechi peste pragul de cosinus, dintre care judecătorul a acceptat
+       635.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Strategie de grupare</th><th>Grupuri cu ≥2 conturi</th><th>Cel mai mare grup</th></tr></thead>
+      <tbody>
+        <tr class="lo"><td>cosinus ≥ 0,60, fără judecător + componente conexe</td><td class="n">2</td><td class="n">341 din 361</td></tr>
+        <tr class="lo"><td>judecător LLM + componente conexe</td><td class="n">16</td><td class="n">153</td></tr>
+        <tr class="hi"><td>judecător LLM + legătură completă</td><td class="n">49</td><td class="n">8</td></tr>
+      </tbody>
+    </table></div>
+    <div class="grid g2">
+      <div class="note">
+        <p><b>Ce înseamnă coloanele.</b> „Grupuri cu ≥2 conturi” = câte afirmații finale sunt
+        susținute de cel puțin două conturi diferite — exact semnalul CIB; mai multe = semnal mai
+        fin. „Cel mai mare grup” = câte afirmații a înghițit cel mai mare cluster; o valoare mare
+        înseamnă colaps, nu acoperire.</p>
+      </div>
+      <div class="note note--signal">
+        <p><b>De ce colapsează componentele conexe.</b> Ele unesc tranzitiv: dacă A≈B și B≈C, atunci
+        A și C ajung în același grup <i>fără să fi fost comparate vreodată</i>. Aici afirmația
+        „Drona s-a prăbușit” a funcționat ca nod-punte și a strâns 153 de afirmații de la 44 din 75
+        de conturi într-un singur grup.</p>
+      </div>
+    </div>
+    <div class="note note--signal">
+      <p><b>Concluzia principală:</b> niciun verdict individual al judecătorului nu a fost greșit —
+      greșeala era în felul în care verdictele corecte erau <i>compuse</i>. Legătura completă cere
+      acordul tuturor perechilor și duce de la 16 la 49 de grupuri utile, cu cel mai mare grup scăzut
+      de la 153 la 8.</p>
+      <p><b>Corecție secundară:</b> „cea mai scurtă variantă” eticheta nouă afirmații despre două
+      persoane <b>rănite</b> cu varianta scurtă și falsă „Oamenii au fost uciși”; eticheta este acum
+      medoidul grupului.</p>
+    </div>
+  </div>
+  <span class="slide__no">12</span>
+</section>
+
+<!-- ============================= 13 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">03c · Infrastructură</span>
+    <h2>Cum se folosește clusterul FEP</h2>
+    <div class="grid g2">
+      <div class="card card--data"><h3>Imagine Apptainer</h3>
+        <p class="card__n"><code>nlp_pytok.sif</code>, 8,4 GB, în
+        <code>/export/projects/nlp/containers/</code>. CUDA 12.9, Python 3.12, torch 2.11,
+        transformers 5.16, faster-whisper, pytok fixat pe commit, Chromium și Chrome. Construită ca
+        job SLURM, nu pe nodul de login: acolo limita este 300 MB, iar <code>mksquashfs</code>
+        folosește ~33 GB.</p></div>
+      <div class="card card--data"><h3>Job-uri și partiții</h3>
+        <p class="card__n">Totul pe <code>dgxh100</code> cu <code>--gres=gpu:1</code>, pe contul
+        <code>student</code> — contul implicit <code>asc</code> limitează la 10 minute, insuficient
+        pentru transcriere. Două job-uri înlănțuite prin <code>--dependency=afterok</code>, cu
+        maximum 2 job-uri simultane per utilizator.</p></div>
+      <div class="card card--signal"><h3>Wrappere separate</h3>
+        <p class="card__n"><code>run2_gpu.sh</code> (xvfb + <code>--nv</code>, pentru colectarea cu
+        browser), <code>run_claims_gpu.sh</code> (<code>--nv</code>, fără xvfb),
+        <code>run2.sh</code> / <code>run_gpu.sh</code> (CPU). Toate forțează
+        <code>APPTAINERENV_HF_TOKEN_PATH</code>: fișierul de token din cache-ul partajat aparține
+        altui utilizator și are permisiuni 600.</p></div>
+      <div class="card card--good"><h3>Aplicația</h3>
+        <p class="card__n">Flask rulează pe nodul de login, fiindcă are nevoie de
+        <code>sbatch</code>, care nu există în container. Utilizatorul o accesează printr-un tunel:
+        <code>ssh -L 8756:localhost:8756 fep</code>. Progresul este citit direct din log-urile SLURM
+        ale celor două job-uri.</p></div>
+    </div>
+    <div class="note">
+      <p><b>Două constrângeri care au schimbat implementarea.</b></p>
+      <p>(1) În float16, gemma-3 și gemma-4 produc șiruri goale fără nicio eroare — 48 de rulări au
+      fost invalidate înainte ca bfloat16 să devină obligatoriu.</p>
+      <p>(2) TikTok returnează 403 dacă descărcarea folosește obiectul obținut la enumerare, de unde
+      tiparul cu două sesiuni separate.</p>
+    </div>
+  </div>
+  <span class="slide__no">13</span>
+</section>
+
+<!-- ============================= 14 ============================= -->
+<section class="slide slide--dark">
+  <div class="slide__inner">
+    <span class="eyebrow">04 · Rezultat</span>
+    <h2>Interfața, pe o analiză reală</h2>
+    <p class="lead">Capturi din aplicație rulând pe hashtagul <code>#dunareasecata</code> — clipuri
+       despre scăderea nivelului Dunării.</p>
+  </div>
+  <span class="slide__no">14</span>
+</section>
+
+<!-- ============================= 15 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">04 · Rezultat</span>
+    <h2>Capturi din interfață</h2>
+    <div class="pending">
+      <b>[ de inserat capturile din interfață ]</b><br>
+      formular · setări avansate · progres live · lista de afirmații · fereastra cu toate
+      afirmațiile · filtrul pe conturi · graful de coordonare
+    </div>
+  </div>
+  <span class="slide__no">15</span>
+</section>
+
+<!-- ============================= 16 ============================= -->
+<section class="slide">
+  <div class="slide__inner">
+    <span class="eyebrow">05 · Limitări</span>
+    <h2>Ce știm că nu știm</h2>
+    <div class="grid g2">
+      <div class="card card--signal">
+        <h3>Îmbinarea afirmațiilor — trei limitări legate</h3>
+        <ol style="font-size:.84rem;gap:.45rem;margin-top:.3rem">
+          <li><b>Pragul a fost ales pe alt tip de corpus.</b> Pe setul de evaluare, cu 4 teme
+          diferite, doar 0,3% dintre perechile de afirmații trec pragul de cosinus 0,60. Pe un
+          singur hashtag trec 12,5% — de 40 de ori mai multe, fiindcă toate afirmațiile sunt despre
+          același eveniment. Un prag calibrat pe primul caz nu are nicio garanție că se transferă pe
+          al doilea.</li>
+          <li><b>Precizia pe date reale nu este măsurată.</b> Cele 49 de grupuri de pe
+          <code>#dronagalati</code> au fost verificate prin citire, nu comparate cu etichete umane.
+          Setul etichetat manual are doar 63 de perechi, dintre care 2 pozitive — prea puțin pentru
+          o estimare stabilă a preciziei.</li>
+          <li><b>Costul crește pătratic.</b> 143 de transcrieri au produs 13 666 de perechi, adică
+          ~90 de minute doar de judecată LLM. Peste câteva sute de clipuri, îmbinarea devine
+          componenta dominantă și ar avea nevoie de o grupare prealabilă pe subiect.</li>
+        </ol>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:.85rem">
+        <div class="card card--data">
+          <h3>Ce nu vede sistemul</h3>
+          <p class="card__n">Aproape jumătate dintre clipurile colectate nu au vorbire utilizabilă.
+          Un mesaj livrat ca text scris pe ecran, cu muzică în fundal, este complet invizibil pentru
+          acest pipeline — nu există audio de transcris, deci nici afirmații de extras.</p>
+        </div>
+        <div class="card card--data">
+          <h3>Coordonarea nu are adevăr de teren</h3>
+          <p class="card__n">Nu există un set de conturi confirmate ca fiind coordonate, față de
+          care să validăm rețeaua. Ponderile straturilor (0,30 / 0,30 / 0,40), pragul semantic 0,42,
+          pruningul la top 15% și pragul S ≥ 0,60 sunt alese pe considerente de bun-simț și
+          verificate prin inspecția comunităților rezultate, nu calibrate pe date etichetate.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span class="slide__no">16</span>
+</section>

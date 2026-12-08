@@ -1,0 +1,168 @@
+Bootstrap: docker
+From: nvidia/cuda:12.9.1-cudnn-runtime-ubuntu24.04
+
+# Apptainer image for the CIB / disinformation project on FEP.
+#
+# Covers both halves of the pipeline in one .sif:
+#   * transcribe_hashtag_json.py  - pytok scraping + download, then Whisper /
+#     Parakeet / ro-fast-conformer transcription
+#   * dissinformation_upb/App     - the Flask front end and the SLURM scripts
+#     it submits (App/scripts/download.py; research/asr/transcribe_asr.py
+#     for the three-model ASR comparison)
+#
+# Python: Ubuntu 24.04's system python3 IS 3.12, the same interpreter the
+# project uses locally. That is deliberately the ONLY Python in the image - no
+# deadsnakes PPA, no second version that could shadow it.
+
+%post
+    set -e
+    export DEBIAN_FRONTEND=noninteractive
+
+    apt-get update -y
+
+    apt-get install -y --no-install-recommends \
+        python3 python3-venv python3-pip python-is-python3 \
+        ca-certificates curl wget git \
+        build-essential cmake \
+        ffmpeg \
+        xvfb
+
+    # Fail the build loudly if the base image ever stops shipping 3.12.
+    python3 -c 'import sys; assert sys.version_info[:2] == (3, 12), sys.version; print("python", sys.version)'
+
+    # Ubuntu 24.04's system python is externally managed (PEP 668), so every
+    # project package goes in a venv - the same pattern as the FEP GPU guide.
+    python3 -m venv /opt/venv
+    . /opt/venv/bin/activate
+    pip install --no-cache-dir --upgrade pip setuptools wheel
+
+    # ---- torch (CUDA) ------------------------------------------------------
+    # cu126 cp312 wheels; they run fine under the 12.9 runtime because --nv
+    # supplies the host driver. Pinned to the version that works locally.
+    # No torchaudio: it has no cu126 wheel past 2.9 and NeMo's ASR path uses
+    # librosa/soundfile instead (same as the working local 3.12 env).
+    pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cu126 \
+        torch==2.11.0
+
+    # ---- ASR: faster-whisper + NeMo (Parakeet, ro-fast-conformer) ----------
+    pip install --no-cache-dir \
+        faster-whisper==1.2.1 \
+        ctranslate2==4.8.1 \
+        "nemo_toolkit[asr]==2.7.3" \
+        huggingface_hub==0.36.2
+
+    # ---- quantised CPU inference for claim extraction ----------------------
+    # transformers on CPU runs RoGemma3-4B at ~1.4 tok/s, which is ~2 min per
+    # video; llama.cpp with a Q4_K_M GGUF is several times faster and makes
+    # k=200 practical without a GPU. Needs build-essential/cmake above: PyPI
+    # ships an sdist, not a wheel.
+    pip install --no-cache-dir llama-cpp-python
+
+    # ---- evaluation + spreadsheets ----------------------------------------
+    pip install --no-cache-dir \
+        openpyxl==3.1.5 \
+        jiwer==3.1.0 \
+        sentence-transformers==5.6.0
+
+    # ---- Flask front end (dissinformation_upb/App/app.py) ------------------
+    pip install --no-cache-dir flask
+
+    # ---- network analysis (the CIB half of the plan) -----------------------
+    pip install --no-cache-dir \
+        networkx \
+        pandas \
+        scipy \
+        scikit-learn \
+        matplotlib \
+        python-louvain \
+        igraph \
+        leidenalg
+
+    # ---- pytok, pinned to the PRE-zendriver commit -------------------------
+    # This exact commit is what transcribe_hashtag_json.py expects: it
+    # enumerates AND downloads without an account pool. Newer master switched
+    # to zendriver and needs a logged-in pooled account.
+    pip install --no-cache-dir \
+        "git+https://github.com/MEOMcGill/pytok.git@4c3bf44d4b912ae0d66fa69c72591be465f4c3d1"
+
+    # pytok.utils imports polars but never declares it, so pip won't pull it in
+    # and `from pytok.tiktok import PyTok` dies at import time without this.
+    pip install --no-cache-dir polars
+
+    # ---- transformers, installed LAST so it wins -----------------------------
+    # 4.57 cannot load gemma-4 ("'list' object has no attribute 'keys'") or
+    # Qwen3.6 ("model type qwen3_5 not recognized"). NeMo pins an older range,
+    # so this deliberately overrides it. Verified under 5.16.1 before pinning:
+    # faster-whisper, NeMo ASR, sentence-transformers, pytok and flask all
+    # import, and generation / embedding / whisper load all still run.
+    # Note for callers: apply_chat_template returns a BatchEncoding here, not a
+    # tensor - the project scripts accept both.
+    pip install --no-cache-dir --upgrade "transformers==5.16.1"
+
+    # ---- browser for pytok -------------------------------------------------
+    # The browsers MUST live inside the image. At runtime $HOME is the user's
+    # FEP home, not the container's, so anything installed under ~/.cache would
+    # be invisible and patchright would try to re-download it on a compute node.
+    # PLAYWRIGHT_BROWSERS_PATH pins them to a fixed path that %environment
+    # re-exports.
+    export PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright
+    patchright install --with-deps chromium
+    playwright install chromium
+
+    # pytok launches with channel='chrome' (tiktok.py:130), i.e. the BRANDED
+    # Google Chrome, not the bundled Chromium - without this it dies with
+    # "Chromium distribution 'chrome' is not found at /opt/google/chrome/chrome".
+    # This one installs system-wide to /opt/google/chrome, outside
+    # PLAYWRIGHT_BROWSERS_PATH, which is fine: it lives inside the image.
+    patchright install --with-deps chrome
+
+    # Jobs run as your unprivileged FEP user; make everything world-readable.
+    chmod -R a+rX /opt/venv /opt/ms-playwright
+
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
+
+%environment
+    export PYTHONUNBUFFERED=1
+
+    # Activate the venv for exec / run / shell.
+    export VIRTUAL_ENV=/opt/venv
+    export PATH="/opt/venv/bin:$PATH"
+
+    # Browsers baked into the image (see the note in %post).
+    export PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright
+
+    # Shared model cache on FEP, bind-mounted by run.sh / run2.sh. Override per
+    # job with APPTAINERENV_HF_HOME if you want a private cache.
+    export HF_HOME=/export/projects/nlp/.cache
+
+    # ...but NOT the token from that shared cache: it belongs to whoever wrote
+    # it and is mode 600, so huggingface_hub blows up with PermissionError
+    # (it only catches FileNotFoundError). Keep the token path private; the
+    # file need not exist, and these models are public.
+    export HF_TOKEN_PATH="$HOME/.cache/huggingface/token"
+
+    # torch bundles its own libomp and the BLAS stack loads another; two copies
+    # of the LLVM OpenMP runtime abort on init. Both copies here are the same
+    # runtime at the same ABI, so allowing the duplicate is safe.
+    export KMP_DUPLICATE_LIB_OK=TRUE
+
+%runscript
+    exec "$@"
+
+%labels
+    Author Raul-Ionut Nastasie
+    Python 3.12
+    Purpose pytok scraping + ASR transcription + Flask app + network analysis
+
+%help
+    Two entry points, matching the two run scripts:
+
+      run2.sh  CPU (haswell), wraps commands in xvfb-run for pytok's browser
+               sbatch -p haswell --time=1-0 --cpus-per-task=2 --mem=8G \
+                   run2.sh transcribe_hashtag_json.py --hashtag romania --count 25
+
+      run.sh   GPU (dgxa100), passes --nv
+               sbatch -p dgxa100 --gres gpu:1 --time=1-0 --cpus-per-task=16 \
+                   --mem=64G run.sh transcribe_hashtag_json.py \
+                   --hashtag romania --count 25 --device cuda

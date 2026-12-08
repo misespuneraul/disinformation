@@ -1,0 +1,42 @@
+# Python 3.12. On FEP none of this is needed: the jobs run inside nlp_pytok.sif
+# (fep_image/nlp_pytok.def is the authoritative, fully pinned environment) and
+# the Flask app only needs `flask` from the login node's python.
+#
+# This file is for running things locally: the app in mock mode, test_app.py,
+# and the research/ scripts. Versions match the image where it pins them.
+#
+#   python3.12 -m pip install -r requirements.txt
+
+# --- app (mock mode) and test suite -----------------------------------------
+flask==3.1.3
+
+# --- research scripts: tables, metrics, figures -----------------------------
+numpy
+openpyxl==3.1.5
+jiwer==3.1.0
+matplotlib
+
+# --- models: claim extraction, merge judge, embeddings, Whisper ------------
+# On a Mac, `import torch` can abort with "OMP: Error #15" when numpy comes
+# from Homebrew; `export KMP_DUPLICATE_LIB_OK=TRUE` works around it.
+torch==2.11.0
+transformers==5.16.1
+sentence-transformers==5.6.0
+huggingface_hub==0.36.2
+faster-whisper==1.2.1
+
+# --- coordination analysis (App/scripts/analyze_groups.py) ------------------
+networkx
+scikit-learn
+
+# --- optional: only for the steps that need them -----------------------------
+# NeMo ASR (Parakeet / ro-fast-conformer, research/asr/transcribe_asr.py):
+#   nemo_toolkit[asr]==2.7.3
+# gguf backend for claim extraction (analyze_claims.py --backend gguf):
+#   llama-cpp-python
+# TikTok scraping (App/scripts/download.py), pre-zendriver commit + its
+# undeclared polars dependency:
+#   git+https://github.com/MEOMcGill/pytok.git@4c3bf44d4b912ae0d66fa69c72591be465f4c3d1
+#   polars
+# URL rows in transcribe_asr.py:
+#   yt-dlp

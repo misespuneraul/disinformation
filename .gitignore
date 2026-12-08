@@ -1,0 +1,41 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Apptainer images are build artefacts: nlp_pytok.sif is ~7.8 GB, far past
+# GitHub's 100 MB per-file limit. fep_image/nlp_pytok.def rebuilds it.
+*.sif
+
+# Videos: ~9.5 GB, and the plan calls for deleting them after transcription.
+*.mp4
+
+# The raw scrape stays local: videos plus full TikTok metadata (captions, bios,
+# follower counts, user ids), which includes third parties' emails and phone
+# numbers. Nothing in research/ or results/ needs it to be read; the scripts
+# that regenerate it (download.py, transcribe_asr.py) recreate the folder.
+/data/dataset_export/
+/data/examples/
+
+# Runtime output of the app: per-run folders and SLURM logs written next to
+# the scripts. Curated copies of the runs that matter live in results/.
+/App/results/
+/App/**/slurm-*.out
+/App/scripts/*_transcriptions.json
+/App/scripts/claims_*.json
+/App/scripts/claims_analysis.json
+
+# The private pseudonym mapping (real accounts / video ids) must never be
+# committed. It lives outside the repo; this is a guard if it is copied in.
+*pseudonyms*.json
+
+# Exploratory app runs kept locally only (not part of the published results):
+# small/cancelled runs and the single coordination-network output.
+/results/runs/9522811ac3a346649c77f1f9495ca629/
+/results/runs/d27d7431a6514942ac4bb755e1850e60/
+/results/runs/00a9abe9bd7a4f89bc297eb599f01a2d/
+/results/runs/fcdfdc46077b42c19055e87076604554/
+
+# Working notes kept locally only: the truncation check and the standalone
+# extraction report.
+/results/claims/claims_long_extractive.json
+/results/claims/raport_extragere_afirmatii.html

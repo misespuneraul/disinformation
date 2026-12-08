@@ -1,0 +1,3636 @@
+{
+ "claims": [
+  {
+   "user": "acct_0479",
+   "topic": "dronagalati",
+   "claim": "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+   "video_id": "vid_00834"
+  },
+  {
+   "user": "acct_0479",
+   "topic": "dronagalati",
+   "claim": "Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Federația Rusă și se îndreptau către Ucraina.",
+   "video_id": "vid_00834"
+  },
+  {
+   "user": "acct_0479",
+   "topic": "dronagalati",
+   "claim": "Drona de tip Gheran II a lovit acoperișul acestui bloc de 10 etaje.",
+   "video_id": "vid_00834"
+  },
+  {
+   "user": "acct_0479",
+   "topic": "dronagalati",
+   "claim": "În urmă cu o lună, o dronă care... S-a prăbușit în orașul Gălația, a mai avut loc în urmă cu o lună, însă într-un alt cartier, în cartierul Bariera Traian, la aproximativ 5 km de locul unde ne aflăm noi în prezent.",
+   "video_id": "vid_00834"
+  },
+  {
+   "user": "acct_0077",
+   "topic": "justitiecapturata",
+   "claim": "Cristian Rizea este un fost pușcăriaș.",
+   "video_id": "vid_01409"
+  },
+  {
+   "user": "acct_0077",
+   "topic": "justitiecapturata",
+   "claim": "Doamna aceea de la DNA Suceava.",
+   "video_id": "vid_01409"
+  },
+  {
+   "user": "acct_0077",
+   "topic": "justitiecapturata",
+   "claim": "Ascultați-l pe doctorul Moldovan.",
+   "video_id": "vid_01409"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Am 26 de ani de magistratură, din care 19 la Curtea de Aperi București la secția 1-i penal.",
+   "video_id": "vid_01417"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Am fost și formator la Institutul Național de Magistratură și la școala.",
+   "video_id": "vid_01417"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Am fost națională de grefiere aproape 15 ani",
+   "video_id": "vid_01417"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "conducerea Curții de Apel București a decis într-un termen din martie anul acesta înlăcuirea domnului judecător Cătălin Pavel cu un alt judecător?",
+   "video_id": "vid_01417"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "urmărirea penală a durat opt ani",
+   "video_id": "vid_01417"
+  },
+  {
+   "user": "acct_1015",
+   "topic": "guvernbolojan",
+   "claim": "Conform datelor oficiale, 5,7 milioane de cetățeni români trăiesc în afara granițelor.",
+   "video_id": "vid_01625"
+  },
+  {
+   "user": "acct_1015",
+   "topic": "guvernbolojan",
+   "claim": "Guvernul condus de Bolojan a fost demis prin moțiune de cenzură, nu de dușmanii de afară, de propriol parlament.",
+   "video_id": "vid_01625"
+  },
+  {
+   "user": "acct_1015",
+   "topic": "guvernbolojan",
+   "claim": "Ilie Bolojan le transmite diasporei că le poartă respect și recunoștință.",
+   "video_id": "vid_01625"
+  },
+  {
+   "user": "acct_0645",
+   "topic": "other",
+   "claim": "Pentru că rechizitorul menționează că realitatea și Anca Alexandrescu, trust media, a fost implicată în această propagandă.",
+   "video_id": "https://www.tiktok.com/@acct_0645/video/vid_00480"
+  },
+  {
+   "user": "acct_0645",
+   "topic": "other",
+   "claim": "Nora lui Cosmin Gușe și trust-ul Gold, plus Bobby D de pe TikTok, influențări proroşi, așa spune rechizitorul.",
+   "video_id": "https://www.tiktok.com/@acct_0645/video/vid_00480"
+  },
+  {
+   "user": "acct_0645",
+   "topic": "other",
+   "claim": "Avocatul Marian Nazat, care oferă conciliere juridică strategică.",
+   "video_id": "https://www.tiktok.com/@acct_0645/video/vid_00480"
+  },
+  {
+   "user": "acct_0645",
+   "topic": "other",
+   "claim": "Patronul austriac Faf al Flylily, care este deja arrestat pentru transportul mercenar.",
+   "video_id": "https://www.tiktok.com/@acct_0645/video/vid_00480"
+  },
+  {
+   "user": "acct_0645",
+   "topic": "other",
+   "claim": "Și spune președintele Nicuși Ordan că sunt motive clare de ce nu se dorește desecretizarea în acest moment.",
+   "video_id": "https://www.tiktok.com/@acct_0645/video/vid_00480"
+  },
+  {
+   "user": "acct_1006",
+   "topic": "guvernbolojan",
+   "claim": "Nu mai există varianta unui premier de la PSD propus de Nicușor Dan, pentru că aceasta ar trebui să fie prima propunere.",
+   "video_id": "vid_00788"
+  },
+  {
+   "user": "acct_1006",
+   "topic": "guvernbolojan",
+   "claim": "Adică domnul Grindeanu este reprezentantul, este președintele partidului cu cele mai multe mandate în Parlament.",
+   "video_id": "vid_00788"
+  },
+  {
+   "user": "acct_1006",
+   "topic": "guvernbolojan",
+   "claim": "Partidul Social-Democrat, după ce a dărâmat guvernul, așa cum a spus, e responsabil, de trei săptămâni de zile a intrat prin boscheți, nu vine cu o propunere, ar fi trebuit să se ducă fără echivoc cu propunerea, s-o voteze după marea consultare a PSD-ului, pe care a făcut-o în forurile lor de conducere, să se ducă cu o propunere asumată, așa ar fi fost normal.",
+   "video_id": "vid_00788"
+  },
+  {
+   "user": "acct_1006",
+   "topic": "guvernbolojan",
+   "claim": "Astăzi, după moțiunea de cizură, am constatat că PSD a fost capabil să facă o majoritate, e adevărat cu aur.",
+   "video_id": "vid_00788"
+  },
+  {
+   "user": "acct_1006",
+   "topic": "guvernbolojan",
+   "claim": "Și PNL e un partid responsabil care a dovedit, că și anul trecut, într-o situație foarte dificilă, în care nu s-a înghesuit nimeni să fie premierul României, știind că nu are de luat decizii bune sau foarte bune, ci doar decizii dificile, am analizat cât se poate de serios o astfel de angajare, dar asta este o variantă secundară.",
+   "video_id": "vid_00788"
+  },
+  {
+   "user": "acct_0989",
+   "topic": "justitiecapturata",
+   "claim": "Dar astăzi, premierul Ilie Bolojan a făcut exact opusul.",
+   "video_id": "vid_01680"
+  },
+  {
+   "user": "acct_0989",
+   "topic": "justitiecapturata",
+   "claim": "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru.",
+   "video_id": "vid_01680"
+  },
+  {
+   "user": "acct_0989",
+   "topic": "justitiecapturata",
+   "claim": "Sunt două zone care țin de statul român, care în acești ani și-au scăzut încrederea în rândul cetățenilor români.",
+   "video_id": "vid_01680"
+  },
+  {
+   "user": "acct_0989",
+   "topic": "justitiecapturata",
+   "claim": "Una este zona politică și cealaltă este zona de justiție.",
+   "video_id": "vid_01680"
+  },
+  {
+   "user": "acct_0232",
+   "topic": "justitiecapturata",
+   "claim": "Lord Acton spunea, puterea corupe, iar puterea absolută corupe în mod absolut.",
+   "video_id": "vid_00059"
+  },
+  {
+   "user": "acct_0232",
+   "topic": "justitiecapturata",
+   "claim": "Ne-au fost scoși în față sfinți, vezi inclusiv Ilie Borjan și după aia rămânem dezamăgiți.",
+   "video_id": "vid_00059"
+  },
+  {
+   "user": "acct_0232",
+   "topic": "justitiecapturata",
+   "claim": "Trebuie înțeles că singura modalitate prin care putem schimba ceva cu adevărat în România este să luăm exemplul Argentinei care după zeci de ani de socialism a votat pentru prima oară un libertarian, Pemilei.",
+   "video_id": "vid_00059"
+  },
+  {
+   "user": "acct_0232",
+   "topic": "justitiecapturata",
+   "claim": "A dizolvat aproape toate instituțiile statului.",
+   "video_id": "vid_00059"
+  },
+  {
+   "user": "acct_0232",
+   "topic": "justitiecapturata",
+   "claim": "Pentru că este mai greu să corupi 12 jurați, oameni simpli, decât să corupi un judecător.",
+   "video_id": "vid_00059"
+  },
+  {
+   "user": "acct_0741",
+   "topic": "other",
+   "claim": "Sunt Baicu Florin, regizor și actor.",
+   "video_id": "https://www.tiktok.com/@acct_0741/video/vid_01203?q=nepalez%20lovit&t=1761143025439"
+  },
+  {
+   "user": "acct_0741",
+   "topic": "other",
+   "claim": "De vreo 20 de ani actor, de vreo 4 ani regizor.",
+   "video_id": "https://www.tiktok.com/@acct_0741/video/vid_01203?q=nepalez%20lovit&t=1761143025439"
+  },
+  {
+   "user": "acct_0741",
+   "topic": "other",
+   "claim": "În primul rând, polițistul a spus că era în timpul liber și el apare în tricoul.",
+   "video_id": "https://www.tiktok.com/@acct_0741/video/vid_01203?q=nepalez%20lovit&t=1761143025439"
+  },
+  {
+   "user": "acct_0741",
+   "topic": "other",
+   "claim": "Polițistul avea ceas verde.",
+   "video_id": "https://www.tiktok.com/@acct_0741/video/vid_01203?q=nepalez%20lovit&t=1761143025439"
+  },
+  {
+   "user": "acct_0741",
+   "topic": "other",
+   "claim": "era cu volanul pe dreaptă polițistul.",
+   "video_id": "https://www.tiktok.com/@acct_0741/video/vid_01203?q=nepalez%20lovit&t=1761143025439"
+  },
+  {
+   "user": "acct_0064",
+   "topic": "guvernbolojan",
+   "claim": "Bolojan a zis, nu e adevărat, am plătit facturile.",
+   "video_id": "vid_00473"
+  },
+  {
+   "user": "acct_0064",
+   "topic": "guvernbolojan",
+   "claim": "PNDL-ul vieții a scăzut la 3 miliarde în patru luni.",
+   "video_id": "vid_00473"
+  },
+  {
+   "user": "acct_0064",
+   "topic": "guvernbolojan",
+   "claim": "E scădere de 50% în general pe investiții.",
+   "video_id": "vid_00473"
+  },
+  {
+   "user": "acct_0064",
+   "topic": "guvernbolojan",
+   "claim": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine.",
+   "video_id": "vid_00473"
+  },
+  {
+   "user": "acct_0064",
+   "topic": "guvernbolojan",
+   "claim": "anvelopa e cu 3%.",
+   "video_id": "vid_00473"
+  },
+  {
+   "user": "acct_0934",
+   "topic": "justitiecapturata",
+   "claim": "Judecătorii de la Curtea Constituțională primesc, pe lângă salariul de aproape 10.000 de euro, un spor care se cheamă fix așa, de stres și supărare.",
+   "video_id": "vid_00703"
+  },
+  {
+   "user": "acct_0934",
+   "topic": "justitiecapturata",
+   "claim": "De la anul însă, legea salarizării unitare va plafona aceste beneficii extra la cel mult 20% din venit.",
+   "video_id": "vid_00703"
+  },
+  {
+   "user": "acct_0934",
+   "topic": "justitiecapturata",
+   "claim": "Dacă ați fi fost judecător acolo, ați fi avut lunar un spor de supărare echivalent a aproape 12.000 de lei.",
+   "video_id": "vid_00703"
+  },
+  {
+   "user": "acct_0934",
+   "topic": "justitiecapturata",
+   "claim": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "video_id": "vid_00703"
+  },
+  {
+   "user": "acct_0934",
+   "topic": "justitiecapturata",
+   "claim": "Unul dintre principiile legii este plafonarea sporurilor la maximum 20% din salariu.",
+   "video_id": "vid_00703"
+  },
+  {
+   "user": "acct_0539",
+   "topic": "dronagalati",
+   "claim": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "video_id": "vid_01798"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Le-am pe ale mele 200 de mii.",
+   "video_id": "vid_01158"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Te întreb așa, ca să... 300.000 de euro.",
+   "video_id": "vid_01158"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Da, aici Evanghelie, înregistrat acum o săptămână, povestește cum a adunat 200.000 de semnături pentru Gioană, care l-au costat 300.000 de euro.",
+   "video_id": "vid_01158"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "În august 2019 apare în Parlament proiectul de lege a persoanelor dispărute.",
+   "video_id": "vid_01158"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Se votează legea în Camera Deputaților abia în martie 2022.",
+   "video_id": "vid_01158"
+  },
+  {
+   "user": "acct_0858",
+   "topic": "justitiecapturata",
+   "claim": "Se poate face online doar printr-un singur cont la Casa Națională de Pensie din România.",
+   "video_id": "vid_00943"
+  },
+  {
+   "user": "acct_0196",
+   "topic": "justitiecapturata",
+   "claim": "Polițiștii de la crimă organizată au efectuat un flagrant în județul Mehedinți.",
+   "video_id": "vid_01333"
+  },
+  {
+   "user": "acct_0196",
+   "topic": "justitiecapturata",
+   "claim": "În ultimii 10 ani, consumul de droguri a crescut cu 23%.",
+   "video_id": "vid_01333"
+  },
+  {
+   "user": "acct_0196",
+   "topic": "justitiecapturata",
+   "claim": "devize au fost prinsi în flagrant în timp ce vindeau 3 kg de droguri tip cristal, în valoare de peste 300 de mii de euro.",
+   "video_id": "vid_01333"
+  },
+  {
+   "user": "acct_0196",
+   "topic": "justitiecapturata",
+   "claim": "Câinele Nino a descoperit îngropate alte 2 kg de cocaină.",
+   "video_id": "vid_01333"
+  },
+  {
+   "user": "acct_0196",
+   "topic": "justitiecapturata",
+   "claim": "În 2025, autoritățile au capturat 3 tone de droguri pe teritoriul României.",
+   "video_id": "vid_01333"
+  },
+  {
+   "user": "acct_0607",
+   "topic": "justitiecapturata",
+   "claim": "Vă referiți aici direct la Victor Ponta, care s-a dus la Mara Lago și lansează pe piață că...",
+   "video_id": "vid_01807"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari.",
+   "video_id": "vid_01459"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei.",
+   "video_id": "vid_01459"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "Doar pe diferența care depășește 3.000 de lei, ar urma să se plătească 10% această contribuție, pentru că toți seniorii noștri, toți vâznicii noștri, au nevoie de servicii de sănătate și această contribuție mică, poate mare din pensia lor, dar mică, raportat la un tratament complex, înseamnă o sumă foarte mică cu care contribuie.",
+   "video_id": "vid_01459"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "Problema este ce facem în situația în care nu mai ai bani, în care restanțele de plată la Casa de Sănătate sunt de câteva miliarde pe care nu am avut bani să le plătim.",
+   "video_id": "vid_01459"
+  },
+  {
+   "user": "acct_0796",
+   "topic": "justitiecapturata",
+   "claim": "George Simeon nu bate palma cu PSD-ul",
+   "video_id": "vid_01697"
+  },
+  {
+   "user": "acct_0796",
+   "topic": "justitiecapturata",
+   "claim": "George Simeon nu face alianță cu PSD-ul",
+   "video_id": "vid_01697"
+  },
+  {
+   "user": "acct_0796",
+   "topic": "justitiecapturata",
+   "claim": "Vreau să anunț că în perioada de sărbători românii consumă între 7 și 9 milioale de cozonaci.",
+   "video_id": "vid_01697"
+  },
+  {
+   "user": "acct_0137",
+   "topic": "dronagalati",
+   "claim": "distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă.",
+   "video_id": "vid_00179"
+  },
+  {
+   "user": "acct_0645",
+   "topic": "other",
+   "claim": "Explozie fără precedentă în Rahova, București, 17-a zecea 2025.",
+   "video_id": "https://www.tiktok.com/@acct_0645/video/vid_00576"
+  },
+  {
+   "user": "acct_0645",
+   "topic": "other",
+   "claim": "se vehiculează că distrigaz a intervenit anterior, a închis gazul, a sigilat instalația",
+   "video_id": "https://www.tiktok.com/@acct_0645/video/vid_00576"
+  },
+  {
+   "user": "acct_0419",
+   "topic": "other",
+   "claim": "pe scena principală au fost afișate mesaje blasfemitoare, inclusiv imaginea unei cruci întoarse pe care era restignit Iisus Hristos",
+   "video_id": "https://www.tiktok.com/@acct_0419/video/vid_00769"
+  },
+  {
+   "user": "acct_0419",
+   "topic": "other",
+   "claim": "Iar toată această impostură e susținută fără rezerve de Emil Bock și de Gașca lui",
+   "video_id": "https://www.tiktok.com/@acct_0419/video/vid_00769"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "de ce să dea pensionarii cu 3.000 de lei, încă 100 de lei pentru sănătate",
+   "video_id": "vid_01463"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "ca un director general unei companii de stat să ia 30.000 de lei pe lună",
+   "video_id": "vid_01463"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "Să-i tăiem mâine unui director cu 70% salariu",
+   "video_id": "vid_01463"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "tot n-am putea repara această gaură de 30 de miliarde",
+   "video_id": "vid_01463"
+  },
+  {
+   "user": "acct_0284",
+   "topic": "guvernbolojan",
+   "claim": "Combinatul Oltenia, 200 de milioane de euro pierdere doar anul trecut.",
+   "video_id": "vid_00004"
+  },
+  {
+   "user": "acct_0284",
+   "topic": "guvernbolojan",
+   "claim": "Am făcut bugetele în ședința de guvern și le-am spus de la începutul anului.",
+   "video_id": "vid_00004"
+  },
+  {
+   "user": "acct_0052",
+   "topic": "justitiecapturata",
+   "claim": "Zic, actualul procuror șef al Constanței, Jiriu Ștefan.",
+   "video_id": "vid_01084"
+  },
+  {
+   "user": "acct_0052",
+   "topic": "justitiecapturata",
+   "claim": "A trecut de atunci patru ani de zile.",
+   "video_id": "vid_01084"
+  },
+  {
+   "user": "acct_0052",
+   "topic": "justitiecapturata",
+   "claim": "Vă spun, 80% din ce vedeți la televizor e minciună.",
+   "video_id": "vid_01084"
+  },
+  {
+   "user": "acct_0026",
+   "topic": "justitiecapturata",
+   "claim": "conducerea Curții de Apel, a luat cuvântul doamna Raluca Moroșanu care a venit și a spus, oameni buni, să știți că absolut tot ce s-a spus în documentarul Recorder este adevărat.",
+   "video_id": "vid_00318"
+  },
+  {
+   "user": "acct_1010",
+   "topic": "guvernbolojan",
+   "claim": "în România aveam 16,5 milioane de beneficiari ai serviciilor de sănătate și plăteau 6,3 milioane.",
+   "video_id": "vid_01677"
+  },
+  {
+   "user": "acct_1010",
+   "topic": "guvernbolojan",
+   "claim": "Deci 60 de miliarde sunt doar dobândile.",
+   "video_id": "vid_01677"
+  },
+  {
+   "user": "acct_0916",
+   "topic": "justitiecapturata",
+   "claim": "Este ora 1 și 17 minute la New York.",
+   "video_id": "vid_00612"
+  },
+  {
+   "user": "acct_0301",
+   "topic": "justitiecapturata",
+   "claim": "Calitatea de a deveni acționar la societatea Sanimed va deveni o mândrie și o onoare.",
+   "video_id": "vid_00709"
+  },
+  {
+   "user": "acct_0301",
+   "topic": "justitiecapturata",
+   "claim": "Investiții de peste 23 de milioane de euro, prin proiecte cu fonduri europene, iar contribuția a companiei Sanimed a fost de peste 8 milioane de euro.",
+   "video_id": "vid_00709"
+  },
+  {
+   "user": "acct_0301",
+   "topic": "justitiecapturata",
+   "claim": "Vă rog să vă uitați pe site-ul oficial al companiei www.sanimed.ro la proiectele pe care dorim să le dezvoltăm împreună.",
+   "video_id": "vid_00709"
+  },
+  {
+   "user": "acct_0165",
+   "topic": "other",
+   "claim": "Nu am nimic cu românii, nici cu România.",
+   "video_id": "https://www.tiktok.com/@acct_0165/video/vid_01434?_r=1&_t=ZN-90QSE5UBoWc"
+  },
+  {
+   "user": "acct_0165",
+   "topic": "other",
+   "claim": "Problema e conducerea țării, care este una veninoasă, a declarat liderul de la Kremlin.",
+   "video_id": "https://www.tiktok.com/@acct_0165/video/vid_01434?_r=1&_t=ZN-90QSE5UBoWc"
+  },
+  {
+   "user": "acct_0165",
+   "topic": "other",
+   "claim": "Putin a continuat să explice că poporul român și Rusia au avut relații bune de-a lungul istoriei, dar că actuala conducere politică din București este cea care blochează orice posibilitate de dialog.",
+   "video_id": "https://www.tiktok.com/@acct_0165/video/vid_01434?_r=1&_t=ZN-90QSE5UBoWc"
+  },
+  {
+   "user": "acct_0165",
+   "topic": "other",
+   "claim": "TikTok, o companie de publicitate online, o rețea socială foarte, foarte mare, deținută de statul chinez și spune a fost un actor statal, care evident că nu poate să fie decât Rusia.",
+   "video_id": "https://www.tiktok.com/@acct_0165/video/vid_00199?_r=1&_t=ZN-90QS6QaeuWs"
+  },
+  {
+   "user": "acct_0165",
+   "topic": "other",
+   "claim": "Pentru că unul, în novembrie, a fost banii de 12 acțiuni, după aceea, al doilea a fost banii de 78 acțiuni, și celălalt a fost pentru recidivism, ceea ce înseamnă că a fost repetat, pentru a viola regiunile comunității noastre, au fost 11 acțiuni.",
+   "video_id": "https://www.tiktok.com/@acct_0165/video/vid_00199?_r=1&_t=ZN-90QS6QaeuWs"
+  },
+  {
+   "user": "acct_0165",
+   "topic": "other",
+   "claim": "Ați auzit ce spune directorul TikTok Europa?",
+   "video_id": "https://www.tiktok.com/@acct_0165/video/vid_00199?_r=1&_t=ZN-90QS6QaeuWs"
+  },
+  {
+   "user": "acct_0165",
+   "topic": "other",
+   "claim": "Nu a fost nici o interferență străină, nici un fel de ruși.",
+   "video_id": "https://www.tiktok.com/@acct_0165/video/vid_00199?_r=1&_t=ZN-90QS6QaeuWs"
+  },
+  {
+   "user": "acct_0486",
+   "topic": "other",
+   "claim": "Peste 100 de mii de români au fost deportați la canalul Dunăre, Marea Neagră.",
+   "video_id": "https://www.tiktok.com/@acct_0486/video/vid_01067"
+  },
+  {
+   "user": "acct_0486",
+   "topic": "other",
+   "claim": "Oameni cu vârstă între 14 și 80 de ani, copii de 14 ani și bătrâni de 80 de ani munceau aici 16 ore pe zi.",
+   "video_id": "https://www.tiktok.com/@acct_0486/video/vid_01067"
+  },
+  {
+   "user": "acct_0486",
+   "topic": "other",
+   "claim": "600 de grame de pâine neagră pe zi era rația unui deținut politic la canal.",
+   "video_id": "https://www.tiktok.com/@acct_0486/video/vid_01067"
+  },
+  {
+   "user": "acct_0486",
+   "topic": "other",
+   "claim": "Din 1949 până în 1953 a durat teroarea la canalul Dunăre, Marea Neagră.",
+   "video_id": "https://www.tiktok.com/@acct_0486/video/vid_01067"
+  },
+  {
+   "user": "acct_0898",
+   "topic": "guvernbolojan",
+   "claim": "marți este un Consiliu a Ministrului de Finanțe a Uniunii Europene în care România urmează să fie evaluată vis-a-vis de angajamentele pe care și le-a luat ca să își reducă diferența dintre venituri și cheltuieli",
+   "video_id": "vid_01021"
+  },
+  {
+   "user": "acct_0851",
+   "topic": "guvernbolojan",
+   "claim": "Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore.",
+   "video_id": "vid_00188"
+  },
+  {
+   "user": "acct_0851",
+   "topic": "guvernbolojan",
+   "claim": "Vi s-au dat datele că suntem într-o medie europeană de 20 de ore, în Germania 24-25 de ore.",
+   "video_id": "vid_00188"
+  },
+  {
+   "user": "acct_0851",
+   "topic": "guvernbolojan",
+   "claim": "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora și deci mai mulți copii din România vor beneficia de profesori titulari la clasă.",
+   "video_id": "vid_00188"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Prin redirecționarea a 3,5% din impozitul pe venit, bani pe care oricum îi plătiți la stat.",
+   "video_id": "vid_01369"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Așa am realizat investigații precum schema Nordis sau Palatul Împăratului.",
+   "video_id": "vid_01369"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Termenul limite este 26 mai.",
+   "video_id": "vid_01369"
+  },
+  {
+   "user": "acct_0184",
+   "topic": "guvernbolojan",
+   "claim": "AUR, prin moțiunea de cendură AUR, a reușit să vă scape de Bolojan și guvernul Bolojan.",
+   "video_id": "vid_01013"
+  },
+  {
+   "user": "acct_0184",
+   "topic": "guvernbolojan",
+   "claim": "Cu 281 de voturi, voturi de la AUR, PSD, SOS, POT și neafiliați, au votat și au scris istorie.",
+   "video_id": "vid_01013"
+  },
+  {
+   "user": "acct_0184",
+   "topic": "guvernbolojan",
+   "claim": "Cele mai multe voturi pentru o moțiune de cenzură va rămâne în istoria Parlamentului cu 281 de voturi pentru căderea guvernului Bolojan.",
+   "video_id": "vid_01013"
+  },
+  {
+   "user": "acct_0486",
+   "topic": "other",
+   "claim": "5 euro e intrarea, apoi de banii ăștia ar putea să o și restaurez, uite, n-arată prea bine.",
+   "video_id": "https://www.tiktok.com/@acct_0486/video/vid_00705"
+  },
+  {
+   "user": "acct_0486",
+   "topic": "other",
+   "claim": "italienii spun că de fapt Țepeș n-ar fi murit în bătălia cu turcii, așa cum mai învățăm noi pe la școală.",
+   "video_id": "https://www.tiktok.com/@acct_0486/video/vid_00705"
+  },
+  {
+   "user": "acct_0486",
+   "topic": "other",
+   "claim": "italienii spun că de fapt Țepeș ar fi fost luat prizonier și că ar fi ajuns aici prin Italia.",
+   "video_id": "https://www.tiktok.com/@acct_0486/video/vid_00705"
+  },
+  {
+   "user": "acct_0486",
+   "topic": "other",
+   "claim": "Dracula a fost personaj fictiv, vampirul ăla lui Bram Stoker, pe când Țepeș a fost totuși domnitorul țării românești.",
+   "video_id": "https://www.tiktok.com/@acct_0486/video/vid_00705"
+  },
+  {
+   "user": "acct_0355",
+   "topic": "justitiecapturata",
+   "claim": "Milioane de euro de alăstat pentru intermediarii din pandemie, peste o mie de contracte cu statul.",
+   "video_id": "vid_00400"
+  },
+  {
+   "user": "acct_0355",
+   "topic": "justitiecapturata",
+   "claim": "De statului paralel, de la ora 20 și 55 de minute, numai cu Anca Alexandrescu.",
+   "video_id": "vid_00400"
+  },
+  {
+   "user": "acct_0531",
+   "topic": "justitiecapturata",
+   "claim": "Și marcată de domnii de la ocolul Silvic de Alu Negru care l-au bătut pe omul ăsta că venise să-i întrebe de sănătate.",
+   "video_id": "vid_00287"
+  },
+  {
+   "user": "acct_0728",
+   "topic": "dronagalati",
+   "claim": "Doru Paraschiv tocmai a oprit o operatiune ampla, pregatita de ceva vreme si care era o nenorocire pentru Romania.",
+   "video_id": "vid_01482"
+  },
+  {
+   "user": "acct_0298",
+   "topic": "guvernbolojan",
+   "claim": "Astăzi la 8.30 toată lumea închide lumina, toată planeta închide lumina pentru 60 de minute, da, pentru că este ora pământului, sunt acele 60 de minute din an pe care le dedicăm și dăruim planetei noastre.",
+   "video_id": "vid_01307"
+  },
+  {
+   "user": "acct_0298",
+   "topic": "guvernbolojan",
+   "claim": "Prietenii de la WWF m-au anunțat, mi-au trimis niște broșuri drăguțe cu cum am putea să, cum aș putea eu și cum pot să vă învăț și pe voi să acord mai multă atenție planetei noastre și mai multă iubire.",
+   "video_id": "vid_01307"
+  },
+  {
+   "user": "acct_0298",
+   "topic": "guvernbolojan",
+   "claim": "Mi-au trimis și niște semințe de țuchini și de roșișerii negre să le plantez și îmi sugerează și ne sugerează tuturor ca la 8.30 să participăm la acest proiect grandios și important și să oferim mai multă iubire și recunoștință planetei noastre care ne susține și ne suportă.",
+   "video_id": "vid_01307"
+  },
+  {
+   "user": "acct_0298",
+   "topic": "guvernbolojan",
+   "claim": "La 8.30 toată lumea închide lumina.",
+   "video_id": "vid_01307"
+  },
+  {
+   "user": "acct_0116",
+   "topic": "guvernbolojan",
+   "claim": "La fiecare sediu de curte de conturi poți să ai un singur jandarmi de dimineață, iar în afara programului, un sistem de dispecerat, cu camere de lua vedere, așa cum este în mii de companii private din România, asigură paza obiectivului cu un personal mult redus și, bineînțeles, cu costuri mult reduse.",
+   "video_id": "vid_00391"
+  },
+  {
+   "user": "acct_0116",
+   "topic": "guvernbolojan",
+   "claim": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor.",
+   "video_id": "vid_00391"
+  },
+  {
+   "user": "acct_0647",
+   "topic": "dronagalati",
+   "claim": "Oameni cu flori în mâini cântându-i la mulțean lui Călin Georgescu.",
+   "video_id": "vid_01133"
+  },
+  {
+   "user": "acct_0647",
+   "topic": "dronagalati",
+   "claim": "nu există așa ceva în istoria acestor 35 de ani în România.",
+   "video_id": "vid_01133"
+  },
+  {
+   "user": "acct_0583",
+   "topic": "dronagalati",
+   "claim": "anul acesta Congresul American, înainte de a se arunța retragerea din tratat, a alocat bani pentru cercetare și dezvoltarea acestor rachete.",
+   "video_id": "vid_01150"
+  },
+  {
+   "user": "acct_0583",
+   "topic": "dronagalati",
+   "claim": "dezvoltarea acestor rachete e deja în bugetul pentagonului.",
+   "video_id": "vid_01150"
+  },
+  {
+   "user": "acct_0466",
+   "topic": "other",
+   "claim": "Potrivit Nexta TV, câteva țări europene, în frunte cu Marea Britanie și Franța, se pregătesc să trimită trupe în armate de război, deci nu pis pe de menținerea păcii, în Ucraina, în locul trupelor americane, dacă se ajunge la un acord.",
+   "video_id": "https://www.tiktok.com/@acct_0466/video/vid_01319?q=trimitere%20trupe%20in%20ucraina&t=1761141908561"
+  },
+  {
+   "user": "acct_0466",
+   "topic": "other",
+   "claim": "Zelenski a cerut să se trimită 150.000 de oameni.",
+   "video_id": "https://www.tiktok.com/@acct_0466/video/vid_01319?q=trimitere%20trupe%20in%20ucraina&t=1761141908561"
+  },
+  {
+   "user": "acct_0535",
+   "topic": "guvernbolojan",
+   "claim": "opoziția din Parlamentul României, partidele SOS România, Aur și Pot, înțeleg să demareze procedura moțiunii.",
+   "video_id": "vid_01724"
+  },
+  {
+   "user": "acct_0622",
+   "topic": "dronagalati",
+   "claim": "drona care a intrat în blocul din Galați, azi de dimineață, e cea mai pură dovadă că există un război în Ucraina.",
+   "video_id": "vid_00625"
+  },
+  {
+   "user": "acct_0622",
+   "topic": "dronagalati",
+   "claim": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo.",
+   "video_id": "vid_00625"
+  },
+  {
+   "user": "acct_0730",
+   "topic": "guvernbolojan",
+   "claim": "un colonel care a ieșit acum șapte ani la pensie",
+   "video_id": "vid_01324"
+  },
+  {
+   "user": "acct_0148",
+   "topic": "guvernbolojan",
+   "claim": "În Parlament trebuie să meargă nouă proiecte de legi.",
+   "video_id": "vid_01236"
+  },
+  {
+   "user": "acct_0414",
+   "topic": "dronagalati",
+   "claim": "evenimentul din Galații de azi noapte nu e unul plăcut",
+   "video_id": "vid_01732"
+  },
+  {
+   "user": "acct_0509",
+   "topic": "guvernbolojan",
+   "claim": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare.",
+   "video_id": "vid_01097"
+  },
+  {
+   "user": "acct_0509",
+   "topic": "guvernbolojan",
+   "claim": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie.",
+   "video_id": "vid_01097"
+  },
+  {
+   "user": "acct_0851",
+   "topic": "justitiecapturata",
+   "claim": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției",
+   "video_id": "vid_00829"
+  },
+  {
+   "user": "acct_0255",
+   "topic": "dronagalati",
+   "claim": "am convenit în această dimineață cu Ministerul de Externe acțiunea care va fi propusă în ședința CSIAT-ului pe cale diplomatică, în așa fel încât să adoptăm sancțiuni vis-a-vis de diplomații ruși la București.",
+   "video_id": "vid_01213"
+  },
+  {
+   "user": "acct_0419",
+   "topic": "other",
+   "claim": "Mă refer aici la Dominic Frinț, un individ cu evidente legături cu serviciile secrete germane.",
+   "video_id": "https://www.tiktok.com/@acct_0419/video/vid_00741"
+  },
+  {
+   "user": "acct_0310",
+   "topic": "justitiecapturata",
+   "claim": "conform prevederilor al 360 din 2002 prin statutul polițistilor, față de inspectorul șef de poliție județeană Constanța.",
+   "video_id": "vid_01283"
+  },
+  {
+   "user": "acct_0754",
+   "topic": "other",
+   "claim": "Bunicul meu a fost asasinat de ruși în momentul în care nu a vrut să le dea pământul și recolta în 1944.",
+   "video_id": "https://www.tiktok.com/@acct_0754/video/vid_00754?_r=1&_t=ZN-90QSOYKKYkA"
+  },
+  {
+   "user": "acct_0284",
+   "topic": "guvernbolojan",
+   "claim": "Azi s-a semnat procesul de dare în circulație a centurii St. Martin",
+   "video_id": "vid_01801"
+  },
+  {
+   "user": "acct_0284",
+   "topic": "guvernbolojan",
+   "claim": "mâine dimineața la 7 aceasta se deschide circulației",
+   "video_id": "vid_01801"
+  },
+  {
+   "user": "acct_0844",
+   "topic": "other",
+   "claim": "Azi dimineață, o delegație americană a descins la birou electoral central în vederea anulării alegerilor.",
+   "video_id": "https://www.tiktok.com/@acct_0844/video/vid_01525"
+  }
+ ],
+ "pairs": [
+  {
+   "id": 0,
+   "cos": 0.7524,
+   "i": 0,
+   "j": 132,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0622",
+   "a": "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+   "b": "drona care a intrat în blocul din Galați, azi de dimineață, e cea mai pură dovadă că există un război în Ucraina."
+  },
+  {
+   "id": 1,
+   "cos": 0.7524,
+   "i": 62,
+   "j": 84,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_1010",
+   "a": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari.",
+   "b": "în România aveam 16,5 milioane de beneficiari ai serviciilor de sănătate și plăteau 6,3 milioane."
+  },
+  {
+   "id": 2,
+   "cos": 0.6539,
+   "i": 3,
+   "j": 69,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0137",
+   "a": "În urmă cu o lună, o dronă care... S-a prăbușit în orașul Gălația, a mai avut loc în urmă cu o lună, însă într-un alt cartier, în cartierul Bariera Traian, la aproximativ 5 km de locul unde ne aflăm noi în prezent.",
+   "b": "distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă."
+  },
+  {
+   "id": 3,
+   "cos": 0.6508,
+   "i": 51,
+   "j": 63,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0898",
+   "a": "Te întreb așa, ca să... 300.000 de euro.",
+   "b": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei."
+  },
+  {
+   "id": 4,
+   "cos": 0.6461,
+   "i": 13,
+   "j": 108,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_0184",
+   "a": "Guvernul condus de Bolojan a fost demis prin moțiune de cenzură, nu de dușmanii de afară, de propriol parlament.",
+   "b": "AUR, prin moțiunea de cendură AUR, a reușit să vă scape de Bolojan și guvernul Bolojan."
+  },
+  {
+   "id": 5,
+   "cos": 0.6296,
+   "i": 13,
+   "j": 110,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_0184",
+   "a": "Guvernul condus de Bolojan a fost demis prin moțiune de cenzură, nu de dușmanii de afară, de propriol parlament.",
+   "b": "Cele mai multe voturi pentru o moțiune de cenzură va rămâne în istoria Parlamentului cu 281 de voturi pentru căderea guvernului Bolojan."
+  },
+  {
+   "id": 6,
+   "cos": 0.6237,
+   "i": 12,
+   "j": 62,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_0898",
+   "a": "Conform datelor oficiale, 5,7 milioane de cetățeni români trăiesc în afara granițelor.",
+   "b": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari."
+  },
+  {
+   "id": 7,
+   "cos": 0.6217,
+   "i": 42,
+   "j": 138,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0064",
+   "user_b": "acct_0509",
+   "a": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine.",
+   "b": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie."
+  },
+  {
+   "id": 8,
+   "cos": 0.6125,
+   "i": 0,
+   "j": 69,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0137",
+   "a": "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+   "b": "distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă."
+  },
+  {
+   "id": 9,
+   "cos": 0.6107,
+   "i": 69,
+   "j": 132,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0137",
+   "user_b": "acct_0622",
+   "a": "distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă.",
+   "b": "drona care a intrat în blocul din Galați, azi de dimineață, e cea mai pură dovadă că există un război în Ucraina."
+  },
+  {
+   "id": 10,
+   "cos": 0.6077,
+   "i": 13,
+   "j": 25,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_1015",
+   "user_b": "acct_0989",
+   "a": "Guvernul condus de Bolojan a fost demis prin moțiune de cenzură, nu de dușmanii de afară, de propriol parlament.",
+   "b": "Dar astăzi, premierul Ilie Bolojan a făcut exact opusul."
+  },
+  {
+   "id": 11,
+   "cos": 0.6057,
+   "i": 133,
+   "j": 136,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0622",
+   "user_b": "acct_0414",
+   "a": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo.",
+   "b": "evenimentul din Galații de azi noapte nu e unul plăcut"
+  },
+  {
+   "id": 12,
+   "cos": 0.601,
+   "i": 49,
+   "j": 51,
+   "topic_a": "dronagalati",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0539",
+   "user_b": "acct_0531",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Te întreb așa, ca să... 300.000 de euro."
+  },
+  {
+   "id": 13,
+   "cos": 0.5991,
+   "i": 23,
+   "j": 131,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1006",
+   "user_b": "acct_0535",
+   "a": "Astăzi, după moțiunea de cizură, am constatat că PSD a fost capabil să facă o majoritate, e adevărat cu aur.",
+   "b": "opoziția din Parlamentul României, partidele SOS România, Aur și Pot, înțeleg să demareze procedura moțiunii."
+  },
+  {
+   "id": 14,
+   "cos": 0.599,
+   "i": 90,
+   "j": 126,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0165",
+   "user_b": "acct_0647",
+   "a": "Nu am nimic cu românii, nici cu România.",
+   "b": "nu există așa ceva în istoria acestor 35 de ani în România."
+  },
+  {
+   "id": 15,
+   "cos": 0.5965,
+   "i": 23,
+   "j": 108,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1006",
+   "user_b": "acct_0184",
+   "a": "Astăzi, după moțiunea de cizură, am constatat că PSD a fost capabil să facă o majoritate, e adevărat cu aur.",
+   "b": "AUR, prin moțiunea de cendură AUR, a reușit să vă scape de Bolojan și guvernul Bolojan."
+  },
+  {
+   "id": 16,
+   "cos": 0.5936,
+   "i": 139,
+   "j": 140,
+   "topic_a": "justitiecapturata",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0851",
+   "user_b": "acct_0255",
+   "a": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției",
+   "b": "am convenit în această dimineață cu Ministerul de Externe acțiunea care va fi propusă în ședința CSIAT-ului pe cale diplomatică, în așa fel încât să adoptăm sancțiuni vis-a-vis de diplomații ruși la București."
+  },
+  {
+   "id": 17,
+   "cos": 0.5934,
+   "i": 17,
+   "j": 139,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0645",
+   "user_b": "acct_0851",
+   "a": "Avocatul Marian Nazat, care oferă conciliere juridică strategică.",
+   "b": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției"
+  },
+  {
+   "id": 18,
+   "cos": 0.5928,
+   "i": 35,
+   "j": 81,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0741",
+   "user_b": "acct_0052",
+   "a": "De vreo 20 de ani actor, de vreo 4 ani regizor.",
+   "b": "A trecut de atunci patru ani de zile."
+  },
+  {
+   "id": 19,
+   "cos": 0.5918,
+   "i": 53,
+   "j": 135,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0148",
+   "a": "În august 2019 apare în Parlament proiectul de lege a persoanelor dispărute.",
+   "b": "În Parlament trebuie să meargă nouă proiecte de legi."
+  },
+  {
+   "id": 20,
+   "cos": 0.5894,
+   "i": 25,
+   "j": 39,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0064",
+   "a": "Dar astăzi, premierul Ilie Bolojan a făcut exact opusul.",
+   "b": "Bolojan a zis, nu e adevărat, am plătit facturile."
+  },
+  {
+   "id": 21,
+   "cos": 0.5883,
+   "i": 23,
+   "j": 109,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1006",
+   "user_b": "acct_0184",
+   "a": "Astăzi, după moțiunea de cizură, am constatat că PSD a fost capabil să facă o majoritate, e adevărat cu aur.",
+   "b": "Cu 281 de voturi, voturi de la AUR, PSD, SOS, POT și neafiliați, au votat și au scris istorie."
+  },
+  {
+   "id": 22,
+   "cos": 0.5873,
+   "i": 3,
+   "j": 132,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0622",
+   "a": "În urmă cu o lună, o dronă care... S-a prăbușit în orașul Gălația, a mai avut loc în urmă cu o lună, însă într-un alt cartier, în cartierul Bariera Traian, la aproximativ 5 km de locul unde ne aflăm noi în prezent.",
+   "b": "drona care a intrat în blocul din Galați, azi de dimineață, e cea mai pură dovadă că există un război în Ucraina."
+  },
+  {
+   "id": 23,
+   "cos": 0.5855,
+   "i": 43,
+   "j": 63,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0064",
+   "user_b": "acct_0898",
+   "a": "anvelopa e cu 3%.",
+   "b": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei."
+  },
+  {
+   "id": 24,
+   "cos": 0.5855,
+   "i": 47,
+   "j": 49,
+   "topic_a": "justitiecapturata",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0934",
+   "user_b": "acct_0539",
+   "a": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "b": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva."
+  },
+  {
+   "id": 25,
+   "cos": 0.5849,
+   "i": 49,
+   "j": 111,
+   "topic_a": "dronagalati",
+   "topic_b": "other",
+   "user_a": "acct_0539",
+   "user_b": "acct_0486",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "5 euro e intrarea, apoi de banii ăștia ar putea să o și restaurez, uite, n-arată prea bine."
+  },
+  {
+   "id": 26,
+   "cos": 0.5807,
+   "i": 1,
+   "j": 69,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0137",
+   "a": "Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Federația Rusă și se îndreptau către Ucraina.",
+   "b": "distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă."
+  },
+  {
+   "id": 27,
+   "cos": 0.5804,
+   "i": 43,
+   "j": 105,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0064",
+   "user_b": "acct_0531",
+   "a": "anvelopa e cu 3%.",
+   "b": "Prin redirecționarea a 3,5% din impozitul pe venit, bani pe care oricum îi plătiți la stat."
+  },
+  {
+   "id": 28,
+   "cos": 0.5802,
+   "i": 51,
+   "j": 75,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0898",
+   "a": "Te întreb așa, ca să... 300.000 de euro.",
+   "b": "ca un director general unei companii de stat să ia 30.000 de lei pe lună"
+  },
+  {
+   "id": 29,
+   "cos": 0.579,
+   "i": 25,
+   "j": 138,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0509",
+   "a": "Dar astăzi, premierul Ilie Bolojan a făcut exact opusul.",
+   "b": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie."
+  },
+  {
+   "id": 30,
+   "cos": 0.5771,
+   "i": 0,
+   "j": 136,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0414",
+   "a": "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+   "b": "evenimentul din Galații de azi noapte nu e unul plăcut"
+  },
+  {
+   "id": 31,
+   "cos": 0.5744,
+   "i": 62,
+   "j": 104,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_0851",
+   "a": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari.",
+   "b": "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora și deci mai mulți copii din România vor beneficia de profesori titulari la clasă."
+  },
+  {
+   "id": 32,
+   "cos": 0.5719,
+   "i": 15,
+   "j": 116,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0645",
+   "user_b": "acct_0355",
+   "a": "Pentru că rechizitorul menționează că realitatea și Anca Alexandrescu, trust media, a fost implicată în această propagandă.",
+   "b": "De statului paralel, de la ora 20 și 55 de minute, numai cu Anca Alexandrescu."
+  },
+  {
+   "id": 33,
+   "cos": 0.5715,
+   "i": 45,
+   "j": 64,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0898",
+   "a": "De la anul însă, legea salarizării unitare va plafona aceste beneficii extra la cel mult 20% din venit.",
+   "b": "Doar pe diferența care depășește 3.000 de lei, ar urma să se plătească 10% această contribuție, pentru că toți seniorii noștri, toți vâznicii noștri, au nevoie de servicii de sănătate și această contribuție mică, poate mare din pensia lor, dar mică, raportat la un tratament complex, înseamnă o sumă foarte mică cu care contribuie."
+  },
+  {
+   "id": 34,
+   "cos": 0.5707,
+   "i": 65,
+   "j": 84,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_1010",
+   "a": "Problema este ce facem în situația în care nu mai ai bani, în care restanțele de plată la Casa de Sănătate sunt de câteva miliarde pe care nu am avut bani să le plătim.",
+   "b": "în România aveam 16,5 milioane de beneficiari ai serviciilor de sănătate și plăteau 6,3 milioane."
+  },
+  {
+   "id": 35,
+   "cos": 0.5689,
+   "i": 63,
+   "j": 105,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0898",
+   "user_b": "acct_0531",
+   "a": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei.",
+   "b": "Prin redirecționarea a 3,5% din impozitul pe venit, bani pe care oricum îi plătiți la stat."
+  },
+  {
+   "id": 36,
+   "cos": 0.5686,
+   "i": 2,
+   "j": 132,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0622",
+   "a": "Drona de tip Gheran II a lovit acoperișul acestui bloc de 10 etaje.",
+   "b": "drona care a intrat în blocul din Galați, azi de dimineață, e cea mai pură dovadă că există un război în Ucraina."
+  },
+  {
+   "id": 37,
+   "cos": 0.5685,
+   "i": 64,
+   "j": 84,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_1010",
+   "a": "Doar pe diferența care depășește 3.000 de lei, ar urma să se plătească 10% această contribuție, pentru că toți seniorii noștri, toți vâznicii noștri, au nevoie de servicii de sănătate și această contribuție mică, poate mare din pensia lor, dar mică, raportat la un tratament complex, înseamnă o sumă foarte mică cu care contribuie.",
+   "b": "în România aveam 16,5 milioane de beneficiari ai serviciilor de sănătate și plăteau 6,3 milioane."
+  },
+  {
+   "id": 38,
+   "cos": 0.5658,
+   "i": 122,
+   "j": 145,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0298",
+   "user_b": "acct_0284",
+   "a": "La 8.30 toată lumea închide lumina.",
+   "b": "mâine dimineața la 7 aceasta se deschide circulației"
+  },
+  {
+   "id": 39,
+   "cos": 0.5653,
+   "i": 13,
+   "j": 39,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_0064",
+   "a": "Guvernul condus de Bolojan a fost demis prin moțiune de cenzură, nu de dușmanii de afară, de propriol parlament.",
+   "b": "Bolojan a zis, nu e adevărat, am plătit facturile."
+  },
+  {
+   "id": 40,
+   "cos": 0.5651,
+   "i": 39,
+   "j": 138,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0064",
+   "user_b": "acct_0509",
+   "a": "Bolojan a zis, nu e adevărat, am plătit facturile.",
+   "b": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie."
+  },
+  {
+   "id": 41,
+   "cos": 0.5642,
+   "i": 14,
+   "j": 138,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_0509",
+   "a": "Ilie Bolojan le transmite diasporei că le poartă respect și recunoștință.",
+   "b": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie."
+  },
+  {
+   "id": 42,
+   "cos": 0.5631,
+   "i": 133,
+   "j": 140,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0622",
+   "user_b": "acct_0255",
+   "a": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo.",
+   "b": "am convenit în această dimineață cu Ministerul de Externe acțiunea care va fi propusă în ședința CSIAT-ului pe cale diplomatică, în așa fel încât să adoptăm sancțiuni vis-a-vis de diplomații ruși la București."
+  },
+  {
+   "id": 43,
+   "cos": 0.5621,
+   "i": 86,
+   "j": 145,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0916",
+   "user_b": "acct_0284",
+   "a": "Este ora 1 și 17 minute la New York.",
+   "b": "mâine dimineața la 7 aceasta se deschide circulației"
+  },
+  {
+   "id": 44,
+   "cos": 0.5607,
+   "i": 86,
+   "j": 122,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0916",
+   "user_b": "acct_0298",
+   "a": "Este ora 1 și 17 minute la New York.",
+   "b": "La 8.30 toată lumea închide lumina."
+  },
+  {
+   "id": 45,
+   "cos": 0.5606,
+   "i": 14,
+   "j": 25,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_1015",
+   "user_b": "acct_0989",
+   "a": "Ilie Bolojan le transmite diasporei că le poartă respect și recunoștință.",
+   "b": "Dar astăzi, premierul Ilie Bolojan a făcut exact opusul."
+  },
+  {
+   "id": 46,
+   "cos": 0.5604,
+   "i": 27,
+   "j": 41,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0064",
+   "a": "Sunt două zone care țin de statul român, care în acești ani și-au scăzut încrederea în rândul cetățenilor români.",
+   "b": "E scădere de 50% în general pe investiții."
+  },
+  {
+   "id": 47,
+   "cos": 0.5595,
+   "i": 96,
+   "j": 126,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0165",
+   "user_b": "acct_0647",
+   "a": "Nu a fost nici o interferență străină, nici un fel de ruși.",
+   "b": "nu există așa ceva în istoria acestor 35 de ani în România."
+  },
+  {
+   "id": 48,
+   "cos": 0.5587,
+   "i": 80,
+   "j": 142,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0052",
+   "user_b": "acct_0310",
+   "a": "Zic, actualul procuror șef al Constanței, Jiriu Ștefan.",
+   "b": "conform prevederilor al 360 din 2002 prin statutul polițistilor, față de inspectorul șef de poliție județeană Constanța."
+  },
+  {
+   "id": 49,
+   "cos": 0.5582,
+   "i": 28,
+   "j": 139,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0989",
+   "user_b": "acct_0851",
+   "a": "Una este zona politică și cealaltă este zona de justiție.",
+   "b": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției"
+  },
+  {
+   "id": 50,
+   "cos": 0.5581,
+   "i": 12,
+   "j": 84,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_1010",
+   "a": "Conform datelor oficiale, 5,7 milioane de cetățeni români trăiesc în afara granițelor.",
+   "b": "în România aveam 16,5 milioane de beneficiari ai serviciilor de sănătate și plăteau 6,3 milioane."
+  },
+  {
+   "id": 51,
+   "cos": 0.558,
+   "i": 51,
+   "j": 111,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0531",
+   "user_b": "acct_0486",
+   "a": "Te întreb așa, ca să... 300.000 de euro.",
+   "b": "5 euro e intrarea, apoi de banii ăștia ar putea să o și restaurez, uite, n-arată prea bine."
+  },
+  {
+   "id": 52,
+   "cos": 0.5574,
+   "i": 49,
+   "j": 88,
+   "topic_a": "dronagalati",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0539",
+   "user_b": "acct_0301",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Investiții de peste 23 de milioane de euro, prin proiecte cu fonduri europene, iar contribuția a companiei Sanimed a fost de peste 8 milioane de euro."
+  },
+  {
+   "id": 53,
+   "cos": 0.5573,
+   "i": 37,
+   "j": 86,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0741",
+   "user_b": "acct_0916",
+   "a": "Polițistul avea ceas verde.",
+   "b": "Este ora 1 și 17 minute la New York."
+  },
+  {
+   "id": 54,
+   "cos": 0.5566,
+   "i": 26,
+   "j": 138,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0509",
+   "a": "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru.",
+   "b": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie."
+  },
+  {
+   "id": 55,
+   "cos": 0.5561,
+   "i": 38,
+   "j": 56,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0741",
+   "user_b": "acct_0196",
+   "a": "era cu volanul pe dreaptă polițistul.",
+   "b": "Polițiștii de la crimă organizată au efectuat un flagrant în județul Mehedinți."
+  },
+  {
+   "id": 56,
+   "cos": 0.556,
+   "i": 49,
+   "j": 63,
+   "topic_a": "dronagalati",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0539",
+   "user_b": "acct_0898",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei."
+  },
+  {
+   "id": 57,
+   "cos": 0.5555,
+   "i": 42,
+   "j": 79,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0064",
+   "user_b": "acct_0284",
+   "a": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine.",
+   "b": "Am făcut bugetele în ședința de guvern și le-am spus de la începutul anului."
+  },
+  {
+   "id": 58,
+   "cos": 0.554,
+   "i": 0,
+   "j": 70,
+   "topic_a": "dronagalati",
+   "topic_b": "other",
+   "user_a": "acct_0479",
+   "user_b": "acct_0645",
+   "a": "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+   "b": "Explozie fără precedentă în Rahova, București, 17-a zecea 2025."
+  },
+  {
+   "id": 59,
+   "cos": 0.554,
+   "i": 86,
+   "j": 137,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0916",
+   "user_b": "acct_0509",
+   "a": "Este ora 1 și 17 minute la New York.",
+   "b": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare."
+  },
+  {
+   "id": 60,
+   "cos": 0.5524,
+   "i": 45,
+   "j": 105,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0934",
+   "user_b": "acct_0531",
+   "a": "De la anul însă, legea salarizării unitare va plafona aceste beneficii extra la cel mult 20% din venit.",
+   "b": "Prin redirecționarea a 3,5% din impozitul pe venit, bani pe care oricum îi plătiți la stat."
+  },
+  {
+   "id": 61,
+   "cos": 0.5509,
+   "i": 104,
+   "j": 124,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0851",
+   "user_b": "acct_0116",
+   "a": "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora și deci mai mulți copii din România vor beneficia de profesori titulari la clasă.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 62,
+   "cos": 0.5504,
+   "i": 139,
+   "j": 141,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0851",
+   "user_b": "acct_0419",
+   "a": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției",
+   "b": "Mă refer aici la Dominic Frinț, un individ cu evidente legături cu serviciile secrete germane."
+  },
+  {
+   "id": 63,
+   "cos": 0.5498,
+   "i": 79,
+   "j": 137,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0284",
+   "user_b": "acct_0509",
+   "a": "Am făcut bugetele în ședința de guvern și le-am spus de la începutul anului.",
+   "b": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare."
+  },
+  {
+   "id": 64,
+   "cos": 0.5497,
+   "i": 45,
+   "j": 63,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0898",
+   "a": "De la anul însă, legea salarizării unitare va plafona aceste beneficii extra la cel mult 20% din venit.",
+   "b": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei."
+  },
+  {
+   "id": 65,
+   "cos": 0.5497,
+   "i": 43,
+   "j": 51,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0064",
+   "user_b": "acct_0531",
+   "a": "anvelopa e cu 3%.",
+   "b": "Te întreb așa, ca să... 300.000 de euro."
+  },
+  {
+   "id": 66,
+   "cos": 0.5497,
+   "i": 14,
+   "j": 39,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_0064",
+   "a": "Ilie Bolojan le transmite diasporei că le poartă respect și recunoștință.",
+   "b": "Bolojan a zis, nu e adevărat, am plătit facturile."
+  },
+  {
+   "id": 67,
+   "cos": 0.5495,
+   "i": 14,
+   "j": 42,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_0064",
+   "a": "Ilie Bolojan le transmite diasporei că le poartă respect și recunoștință.",
+   "b": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine."
+  },
+  {
+   "id": 68,
+   "cos": 0.5491,
+   "i": 132,
+   "j": 136,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0622",
+   "user_b": "acct_0414",
+   "a": "drona care a intrat în blocul din Galați, azi de dimineață, e cea mai pură dovadă că există un război în Ucraina.",
+   "b": "evenimentul din Galații de azi noapte nu e unul plăcut"
+  },
+  {
+   "id": 69,
+   "cos": 0.548,
+   "i": 33,
+   "j": 46,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0232",
+   "user_b": "acct_0934",
+   "a": "Pentru că este mai greu să corupi 12 jurați, oameni simpli, decât să corupi un judecător.",
+   "b": "Dacă ați fi fost judecător acolo, ați fi avut lunar un spor de supărare echivalent a aproape 12.000 de lei."
+  },
+  {
+   "id": 70,
+   "cos": 0.5479,
+   "i": 109,
+   "j": 131,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0184",
+   "user_b": "acct_0535",
+   "a": "Cu 281 de voturi, voturi de la AUR, PSD, SOS, POT și neafiliați, au votat și au scris istorie.",
+   "b": "opoziția din Parlamentul României, partidele SOS România, Aur și Pot, înțeleg să demareze procedura moțiunii."
+  },
+  {
+   "id": 71,
+   "cos": 0.5478,
+   "i": 86,
+   "j": 119,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0916",
+   "user_b": "acct_0298",
+   "a": "Este ora 1 și 17 minute la New York.",
+   "b": "Astăzi la 8.30 toată lumea închide lumina, toată planeta închide lumina pentru 60 de minute, da, pentru că este ora pământului, sunt acele 60 de minute din an pe care le dedicăm și dăruim planetei noastre."
+  },
+  {
+   "id": 72,
+   "cos": 0.5472,
+   "i": 62,
+   "j": 124,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_0116",
+   "a": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 73,
+   "cos": 0.547,
+   "i": 0,
+   "j": 133,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0622",
+   "a": "O dronă rusească a explodat pe un bloc de locuințe din Galați.",
+   "b": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo."
+  },
+  {
+   "id": 74,
+   "cos": 0.5457,
+   "i": 1,
+   "j": 132,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0622",
+   "a": "Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Federația Rusă și se îndreptau către Ucraina.",
+   "b": "drona care a intrat în blocul din Galați, azi de dimineață, e cea mai pură dovadă că există un război în Ucraina."
+  },
+  {
+   "id": 75,
+   "cos": 0.5448,
+   "i": 51,
+   "j": 85,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_1010",
+   "a": "Te întreb așa, ca să... 300.000 de euro.",
+   "b": "Deci 60 de miliarde sunt doar dobândile."
+  },
+  {
+   "id": 76,
+   "cos": 0.5443,
+   "i": 49,
+   "j": 65,
+   "topic_a": "dronagalati",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0539",
+   "user_b": "acct_0898",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Problema este ce facem în situația în care nu mai ai bani, în care restanțele de plată la Casa de Sănătate sunt de câteva miliarde pe care nu am avut bani să le plătim."
+  },
+  {
+   "id": 77,
+   "cos": 0.5441,
+   "i": 50,
+   "j": 63,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0898",
+   "a": "Le-am pe ale mele 200 de mii.",
+   "b": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei."
+  },
+  {
+   "id": 78,
+   "cos": 0.544,
+   "i": 12,
+   "j": 68,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_1015",
+   "user_b": "acct_0796",
+   "a": "Conform datelor oficiale, 5,7 milioane de cetățeni români trăiesc în afara granițelor.",
+   "b": "Vreau să anunț că în perioada de sărbători românii consumă între 7 și 9 milioale de cozonaci."
+  },
+  {
+   "id": 79,
+   "cos": 0.5426,
+   "i": 12,
+   "j": 97,
+   "topic_a": "guvernbolojan",
+   "topic_b": "other",
+   "user_a": "acct_1015",
+   "user_b": "acct_0486",
+   "a": "Conform datelor oficiale, 5,7 milioane de cetățeni români trăiesc în afara granițelor.",
+   "b": "Peste 100 de mii de români au fost deportați la canalul Dunăre, Marea Neagră."
+  },
+  {
+   "id": 80,
+   "cos": 0.5424,
+   "i": 46,
+   "j": 51,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0934",
+   "user_b": "acct_0531",
+   "a": "Dacă ați fi fost judecător acolo, ați fi avut lunar un spor de supărare echivalent a aproape 12.000 de lei.",
+   "b": "Te întreb așa, ca să... 300.000 de euro."
+  },
+  {
+   "id": 81,
+   "cos": 0.5417,
+   "i": 47,
+   "j": 135,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0148",
+   "a": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "b": "În Parlament trebuie să meargă nouă proiecte de legi."
+  },
+  {
+   "id": 82,
+   "cos": 0.5405,
+   "i": 92,
+   "j": 140,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0165",
+   "user_b": "acct_0255",
+   "a": "Putin a continuat să explice că poporul român și Rusia au avut relații bune de-a lungul istoriei, dar că actuala conducere politică din București este cea care blochează orice posibilitate de dialog.",
+   "b": "am convenit în această dimineață cu Ministerul de Externe acțiunea care va fi propusă în ședința CSIAT-ului pe cale diplomatică, în așa fel încât să adoptăm sancțiuni vis-a-vis de diplomații ruși la București."
+  },
+  {
+   "id": 83,
+   "cos": 0.5402,
+   "i": 51,
+   "j": 74,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0898",
+   "a": "Te întreb așa, ca să... 300.000 de euro.",
+   "b": "de ce să dea pensionarii cu 3.000 de lei, încă 100 de lei pentru sănătate"
+  },
+  {
+   "id": 84,
+   "cos": 0.5398,
+   "i": 25,
+   "j": 30,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0989",
+   "user_b": "acct_0232",
+   "a": "Dar astăzi, premierul Ilie Bolojan a făcut exact opusul.",
+   "b": "Ne-au fost scoși în față sfinți, vezi inclusiv Ilie Borjan și după aia rămânem dezamăgiți."
+  },
+  {
+   "id": 85,
+   "cos": 0.5396,
+   "i": 77,
+   "j": 85,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_1010",
+   "a": "tot n-am putea repara această gaură de 30 de miliarde",
+   "b": "Deci 60 de miliarde sunt doar dobândile."
+  },
+  {
+   "id": 86,
+   "cos": 0.5395,
+   "i": 13,
+   "j": 26,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_1015",
+   "user_b": "acct_0989",
+   "a": "Guvernul condus de Bolojan a fost demis prin moțiune de cenzură, nu de dușmanii de afară, de propriol parlament.",
+   "b": "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru."
+  },
+  {
+   "id": 87,
+   "cos": 0.5393,
+   "i": 37,
+   "j": 124,
+   "topic_a": "other",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0741",
+   "user_b": "acct_0116",
+   "a": "Polițistul avea ceas verde.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 88,
+   "cos": 0.5392,
+   "i": 28,
+   "j": 38,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0989",
+   "user_b": "acct_0741",
+   "a": "Una este zona politică și cealaltă este zona de justiție.",
+   "b": "era cu volanul pe dreaptă polițistul."
+  },
+  {
+   "id": 89,
+   "cos": 0.5387,
+   "i": 25,
+   "j": 108,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0184",
+   "a": "Dar astăzi, premierul Ilie Bolojan a făcut exact opusul.",
+   "b": "AUR, prin moțiunea de cendură AUR, a reușit să vă scape de Bolojan și guvernul Bolojan."
+  },
+  {
+   "id": 90,
+   "cos": 0.5379,
+   "i": 62,
+   "j": 68,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0898",
+   "user_b": "acct_0796",
+   "a": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari.",
+   "b": "Vreau să anunț că în perioada de sărbători românii consumă între 7 și 9 milioale de cozonaci."
+  },
+  {
+   "id": 91,
+   "cos": 0.5362,
+   "i": 50,
+   "j": 85,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_1010",
+   "a": "Le-am pe ale mele 200 de mii.",
+   "b": "Deci 60 de miliarde sunt doar dobândile."
+  },
+  {
+   "id": 92,
+   "cos": 0.5354,
+   "i": 68,
+   "j": 84,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0796",
+   "user_b": "acct_1010",
+   "a": "Vreau să anunț că în perioada de sărbători românii consumă între 7 și 9 milioale de cozonaci.",
+   "b": "în România aveam 16,5 milioane de beneficiari ai serviciilor de sănătate și plăteau 6,3 milioane."
+  },
+  {
+   "id": 93,
+   "cos": 0.5352,
+   "i": 80,
+   "j": 141,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0052",
+   "user_b": "acct_0419",
+   "a": "Zic, actualul procuror șef al Constanței, Jiriu Ștefan.",
+   "b": "Mă refer aici la Dominic Frinț, un individ cu evidente legături cu serviciile secrete germane."
+  },
+  {
+   "id": 94,
+   "cos": 0.5346,
+   "i": 49,
+   "j": 64,
+   "topic_a": "dronagalati",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0539",
+   "user_b": "acct_0898",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Doar pe diferența care depășește 3.000 de lei, ar urma să se plătească 10% această contribuție, pentru că toți seniorii noștri, toți vâznicii noștri, au nevoie de servicii de sănătate și această contribuție mică, poate mare din pensia lor, dar mică, raportat la un tratament complex, înseamnă o sumă foarte mică cu care contribuie."
+  },
+  {
+   "id": 95,
+   "cos": 0.5344,
+   "i": 28,
+   "j": 124,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0116",
+   "a": "Una este zona politică și cealaltă este zona de justiție.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 96,
+   "cos": 0.534,
+   "i": 14,
+   "j": 26,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_1015",
+   "user_b": "acct_0989",
+   "a": "Ilie Bolojan le transmite diasporei că le poartă respect și recunoștință.",
+   "b": "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru."
+  },
+  {
+   "id": 97,
+   "cos": 0.5331,
+   "i": 51,
+   "j": 65,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0898",
+   "a": "Te întreb așa, ca să... 300.000 de euro.",
+   "b": "Problema este ce facem în situația în care nu mai ai bani, în care restanțele de plată la Casa de Sănătate sunt de câteva miliarde pe care nu am avut bani să le plătim."
+  },
+  {
+   "id": 98,
+   "cos": 0.5327,
+   "i": 26,
+   "j": 39,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0064",
+   "a": "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru.",
+   "b": "Bolojan a zis, nu e adevărat, am plătit facturile."
+  },
+  {
+   "id": 99,
+   "cos": 0.5306,
+   "i": 116,
+   "j": 137,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0355",
+   "user_b": "acct_0509",
+   "a": "De statului paralel, de la ora 20 și 55 de minute, numai cu Anca Alexandrescu.",
+   "b": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare."
+  },
+  {
+   "id": 100,
+   "cos": 0.5303,
+   "i": 14,
+   "j": 30,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_1015",
+   "user_b": "acct_0232",
+   "a": "Ilie Bolojan le transmite diasporei că le poartă respect și recunoștință.",
+   "b": "Ne-au fost scoși în față sfinți, vezi inclusiv Ilie Borjan și după aia rămânem dezamăgiți."
+  },
+  {
+   "id": 101,
+   "cos": 0.5302,
+   "i": 51,
+   "j": 58,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0531",
+   "user_b": "acct_0196",
+   "a": "Te întreb așa, ca să... 300.000 de euro.",
+   "b": "devize au fost prinsi în flagrant în timp ce vindeau 3 kg de droguri tip cristal, în valoare de peste 300 de mii de euro."
+  },
+  {
+   "id": 102,
+   "cos": 0.53,
+   "i": 28,
+   "j": 37,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0989",
+   "user_b": "acct_0741",
+   "a": "Una este zona politică și cealaltă este zona de justiție.",
+   "b": "Polițistul avea ceas verde."
+  },
+  {
+   "id": 103,
+   "cos": 0.53,
+   "i": 98,
+   "j": 103,
+   "topic_a": "other",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0486",
+   "user_b": "acct_0851",
+   "a": "Oameni cu vârstă între 14 și 80 de ani, copii de 14 ani și bătrâni de 80 de ani munceau aici 16 ore pe zi.",
+   "b": "Vi s-au dat datele că suntem într-o medie europeană de 20 de ore, în Germania 24-25 de ore."
+  },
+  {
+   "id": 104,
+   "cos": 0.5297,
+   "i": 24,
+   "j": 138,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1006",
+   "user_b": "acct_0509",
+   "a": "Și PNL e un partid responsabil care a dovedit, că și anul trecut, într-o situație foarte dificilă, în care nu s-a înghesuit nimeni să fie premierul României, știind că nu are de luat decizii bune sau foarte bune, ci doar decizii dificile, am analizat cât se poate de serios o astfel de angajare, dar asta este o variantă secundară.",
+   "b": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie."
+  },
+  {
+   "id": 105,
+   "cos": 0.5296,
+   "i": 84,
+   "j": 104,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1010",
+   "user_b": "acct_0851",
+   "a": "în România aveam 16,5 milioane de beneficiari ai serviciilor de sănătate și plăteau 6,3 milioane.",
+   "b": "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora și deci mai mulți copii din România vor beneficia de profesori titulari la clasă."
+  },
+  {
+   "id": 106,
+   "cos": 0.5293,
+   "i": 6,
+   "j": 95,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0077",
+   "user_b": "acct_0165",
+   "a": "Ascultați-l pe doctorul Moldovan.",
+   "b": "Ați auzit ce spune directorul TikTok Europa?"
+  },
+  {
+   "id": 107,
+   "cos": 0.5292,
+   "i": 106,
+   "j": 139,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0531",
+   "user_b": "acct_0851",
+   "a": "Așa am realizat investigații precum schema Nordis sau Palatul Împăratului.",
+   "b": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției"
+  },
+  {
+   "id": 108,
+   "cos": 0.5289,
+   "i": 8,
+   "j": 139,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0531",
+   "user_b": "acct_0851",
+   "a": "Am fost și formator la Institutul Național de Magistratură și la școala.",
+   "b": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției"
+  },
+  {
+   "id": 109,
+   "cos": 0.5287,
+   "i": 45,
+   "j": 104,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0851",
+   "a": "De la anul însă, legea salarizării unitare va plafona aceste beneficii extra la cel mult 20% din venit.",
+   "b": "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora și deci mai mulți copii din România vor beneficia de profesori titulari la clasă."
+  },
+  {
+   "id": 110,
+   "cos": 0.5285,
+   "i": 108,
+   "j": 131,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0184",
+   "user_b": "acct_0535",
+   "a": "AUR, prin moțiunea de cendură AUR, a reușit să vă scape de Bolojan și guvernul Bolojan.",
+   "b": "opoziția din Parlamentul României, partidele SOS România, Aur și Pot, înțeleg să demareze procedura moțiunii."
+  },
+  {
+   "id": 111,
+   "cos": 0.5283,
+   "i": 41,
+   "j": 105,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0064",
+   "user_b": "acct_0531",
+   "a": "E scădere de 50% în general pe investiții.",
+   "b": "Prin redirecționarea a 3,5% din impozitul pe venit, bani pe care oricum îi plătiți la stat."
+  },
+  {
+   "id": 112,
+   "cos": 0.5275,
+   "i": 47,
+   "j": 53,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0934",
+   "user_b": "acct_0531",
+   "a": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "b": "În august 2019 apare în Parlament proiectul de lege a persoanelor dispărute."
+  },
+  {
+   "id": 113,
+   "cos": 0.5272,
+   "i": 42,
+   "j": 49,
+   "topic_a": "guvernbolojan",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0064",
+   "user_b": "acct_0539",
+   "a": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine.",
+   "b": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva."
+  },
+  {
+   "id": 114,
+   "cos": 0.527,
+   "i": 38,
+   "j": 142,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0741",
+   "user_b": "acct_0310",
+   "a": "era cu volanul pe dreaptă polițistul.",
+   "b": "conform prevederilor al 360 din 2002 prin statutul polițistilor, față de inspectorul șef de poliție județeană Constanța."
+  },
+  {
+   "id": 115,
+   "cos": 0.5264,
+   "i": 36,
+   "j": 124,
+   "topic_a": "other",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0741",
+   "user_b": "acct_0116",
+   "a": "În primul rând, polițistul a spus că era în timpul liber și el apare în tricoul.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 116,
+   "cos": 0.5264,
+   "i": 39,
+   "j": 79,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0064",
+   "user_b": "acct_0284",
+   "a": "Bolojan a zis, nu e adevărat, am plătit facturile.",
+   "b": "Am făcut bugetele în ședința de guvern și le-am spus de la începutul anului."
+  },
+  {
+   "id": 117,
+   "cos": 0.5262,
+   "i": 64,
+   "j": 111,
+   "topic_a": "guvernbolojan",
+   "topic_b": "other",
+   "user_a": "acct_0898",
+   "user_b": "acct_0486",
+   "a": "Doar pe diferența care depășește 3.000 de lei, ar urma să se plătească 10% această contribuție, pentru că toți seniorii noștri, toți vâznicii noștri, au nevoie de servicii de sănătate și această contribuție mică, poate mare din pensia lor, dar mică, raportat la un tratament complex, înseamnă o sumă foarte mică cu care contribuie.",
+   "b": "5 euro e intrarea, apoi de banii ăștia ar putea să o și restaurez, uite, n-arată prea bine."
+  },
+  {
+   "id": 118,
+   "cos": 0.5262,
+   "i": 49,
+   "j": 128,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0539",
+   "user_b": "acct_0583",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "dezvoltarea acestor rachete e deja în bugetul pentagonului."
+  },
+  {
+   "id": 119,
+   "cos": 0.5261,
+   "i": 49,
+   "j": 133,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0539",
+   "user_b": "acct_0622",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo."
+  },
+  {
+   "id": 120,
+   "cos": 0.526,
+   "i": 54,
+   "j": 135,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0148",
+   "a": "Se votează legea în Camera Deputaților abia în martie 2022.",
+   "b": "În Parlament trebuie să meargă nouă proiecte de legi."
+  },
+  {
+   "id": 121,
+   "cos": 0.5257,
+   "i": 47,
+   "j": 65,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0898",
+   "a": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "b": "Problema este ce facem în situația în care nu mai ai bani, în care restanțele de plată la Casa de Sănătate sunt de câteva miliarde pe care nu am avut bani să le plătim."
+  },
+  {
+   "id": 122,
+   "cos": 0.5256,
+   "i": 79,
+   "j": 138,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0284",
+   "user_b": "acct_0509",
+   "a": "Am făcut bugetele în ședința de guvern și le-am spus de la începutul anului.",
+   "b": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie."
+  },
+  {
+   "id": 123,
+   "cos": 0.5253,
+   "i": 86,
+   "j": 146,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0916",
+   "user_b": "acct_0844",
+   "a": "Este ora 1 și 17 minute la New York.",
+   "b": "Azi dimineață, o delegație americană a descins la birou electoral central în vederea anulării alegerilor."
+  },
+  {
+   "id": 124,
+   "cos": 0.5251,
+   "i": 86,
+   "j": 103,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0916",
+   "user_b": "acct_0851",
+   "a": "Este ora 1 și 17 minute la New York.",
+   "b": "Vi s-au dat datele că suntem într-o medie europeană de 20 de ore, în Germania 24-25 de ore."
+  },
+  {
+   "id": 125,
+   "cos": 0.5247,
+   "i": 17,
+   "j": 28,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0645",
+   "user_b": "acct_0989",
+   "a": "Avocatul Marian Nazat, care oferă conciliere juridică strategică.",
+   "b": "Una este zona politică și cealaltă este zona de justiție."
+  },
+  {
+   "id": 126,
+   "cos": 0.5238,
+   "i": 92,
+   "j": 133,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0165",
+   "user_b": "acct_0622",
+   "a": "Putin a continuat să explice că poporul român și Rusia au avut relații bune de-a lungul istoriei, dar că actuala conducere politică din București este cea care blochează orice posibilitate de dialog.",
+   "b": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo."
+  },
+  {
+   "id": 127,
+   "cos": 0.5235,
+   "i": 37,
+   "j": 56,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0741",
+   "user_b": "acct_0196",
+   "a": "Polițistul avea ceas verde.",
+   "b": "Polițiștii de la crimă organizată au efectuat un flagrant în județul Mehedinți."
+  },
+  {
+   "id": 128,
+   "cos": 0.5235,
+   "i": 74,
+   "j": 84,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_1010",
+   "a": "de ce să dea pensionarii cu 3.000 de lei, încă 100 de lei pentru sănătate",
+   "b": "în România aveam 16,5 milioane de beneficiari ai serviciilor de sănătate și plăteau 6,3 milioane."
+  },
+  {
+   "id": 129,
+   "cos": 0.5234,
+   "i": 63,
+   "j": 111,
+   "topic_a": "guvernbolojan",
+   "topic_b": "other",
+   "user_a": "acct_0898",
+   "user_b": "acct_0486",
+   "a": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei.",
+   "b": "5 euro e intrarea, apoi de banii ăștia ar putea să o și restaurez, uite, n-arată prea bine."
+  },
+  {
+   "id": 130,
+   "cos": 0.5231,
+   "i": 41,
+   "j": 76,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0064",
+   "user_b": "acct_0898",
+   "a": "E scădere de 50% în general pe investiții.",
+   "b": "Să-i tăiem mâine unui director cu 70% salariu"
+  },
+  {
+   "id": 131,
+   "cos": 0.5225,
+   "i": 76,
+   "j": 134,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_0730",
+   "a": "Să-i tăiem mâine unui director cu 70% salariu",
+   "b": "un colonel care a ieșit acum șapte ani la pensie"
+  },
+  {
+   "id": 132,
+   "cos": 0.5222,
+   "i": 80,
+   "j": 139,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0052",
+   "user_b": "acct_0851",
+   "a": "Zic, actualul procuror șef al Constanței, Jiriu Ștefan.",
+   "b": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției"
+  },
+  {
+   "id": 133,
+   "cos": 0.5219,
+   "i": 140,
+   "j": 146,
+   "topic_a": "dronagalati",
+   "topic_b": "other",
+   "user_a": "acct_0255",
+   "user_b": "acct_0844",
+   "a": "am convenit în această dimineață cu Ministerul de Externe acțiunea care va fi propusă în ședința CSIAT-ului pe cale diplomatică, în așa fel încât să adoptăm sancțiuni vis-a-vis de diplomații ruși la București.",
+   "b": "Azi dimineață, o delegație americană a descins la birou electoral central în vederea anulării alegerilor."
+  },
+  {
+   "id": 134,
+   "cos": 0.5216,
+   "i": 21,
+   "j": 135,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1006",
+   "user_b": "acct_0148",
+   "a": "Adică domnul Grindeanu este reprezentantul, este președintele partidului cu cele mai multe mandate în Parlament.",
+   "b": "În Parlament trebuie să meargă nouă proiecte de legi."
+  },
+  {
+   "id": 135,
+   "cos": 0.5212,
+   "i": 11,
+   "j": 81,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0531",
+   "user_b": "acct_0052",
+   "a": "urmărirea penală a durat opt ani",
+   "b": "A trecut de atunci patru ani de zile."
+  },
+  {
+   "id": 136,
+   "cos": 0.5211,
+   "i": 49,
+   "j": 127,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0539",
+   "user_b": "acct_0583",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "anul acesta Congresul American, înainte de a se arunța retragerea din tratat, a alocat bani pentru cercetare și dezvoltarea acestor rachete."
+  },
+  {
+   "id": 137,
+   "cos": 0.5209,
+   "i": 88,
+   "j": 115,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0301",
+   "user_b": "acct_0355",
+   "a": "Investiții de peste 23 de milioane de euro, prin proiecte cu fonduri europene, iar contribuția a companiei Sanimed a fost de peste 8 milioane de euro.",
+   "b": "Milioane de euro de alăstat pentru intermediarii din pandemie, peste o mie de contracte cu statul."
+  },
+  {
+   "id": 138,
+   "cos": 0.5209,
+   "i": 79,
+   "j": 128,
+   "topic_a": "guvernbolojan",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0284",
+   "user_b": "acct_0583",
+   "a": "Am făcut bugetele în ședința de guvern și le-am spus de la începutul anului.",
+   "b": "dezvoltarea acestor rachete e deja în bugetul pentagonului."
+  },
+  {
+   "id": 139,
+   "cos": 0.5202,
+   "i": 17,
+   "j": 80,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0645",
+   "user_b": "acct_0052",
+   "a": "Avocatul Marian Nazat, care oferă conciliere juridică strategică.",
+   "b": "Zic, actualul procuror șef al Constanței, Jiriu Ștefan."
+  },
+  {
+   "id": 140,
+   "cos": 0.52,
+   "i": 46,
+   "j": 75,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0898",
+   "a": "Dacă ați fi fost judecător acolo, ați fi avut lunar un spor de supărare echivalent a aproape 12.000 de lei.",
+   "b": "ca un director general unei companii de stat să ia 30.000 de lei pe lună"
+  },
+  {
+   "id": 141,
+   "cos": 0.5194,
+   "i": 5,
+   "j": 83,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0077",
+   "user_b": "acct_0026",
+   "a": "Doamna aceea de la DNA Suceava.",
+   "b": "conducerea Curții de Apel, a luat cuvântul doamna Raluca Moroșanu care a venit și a spus, oameni buni, să știți că absolut tot ce s-a spus în documentarul Recorder este adevărat."
+  },
+  {
+   "id": 142,
+   "cos": 0.5188,
+   "i": 49,
+   "j": 77,
+   "topic_a": "dronagalati",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0539",
+   "user_b": "acct_0898",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "tot n-am putea repara această gaură de 30 de miliarde"
+  },
+  {
+   "id": 143,
+   "cos": 0.5188,
+   "i": 103,
+   "j": 137,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0851",
+   "user_b": "acct_0509",
+   "a": "Vi s-au dat datele că suntem într-o medie europeană de 20 de ore, în Germania 24-25 de ore.",
+   "b": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare."
+  },
+  {
+   "id": 144,
+   "cos": 0.5188,
+   "i": 36,
+   "j": 56,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0741",
+   "user_b": "acct_0196",
+   "a": "În primul rând, polițistul a spus că era în timpul liber și el apare în tricoul.",
+   "b": "Polițiștii de la crimă organizată au efectuat un flagrant în județul Mehedinți."
+  },
+  {
+   "id": 145,
+   "cos": 0.5186,
+   "i": 36,
+   "j": 86,
+   "topic_a": "other",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0741",
+   "user_b": "acct_0916",
+   "a": "În primul rând, polițistul a spus că era în timpul liber și el apare în tricoul.",
+   "b": "Este ora 1 și 17 minute la New York."
+  },
+  {
+   "id": 146,
+   "cos": 0.5181,
+   "i": 43,
+   "j": 50,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0064",
+   "user_b": "acct_0531",
+   "a": "anvelopa e cu 3%.",
+   "b": "Le-am pe ale mele 200 de mii."
+  },
+  {
+   "id": 147,
+   "cos": 0.518,
+   "i": 45,
+   "j": 102,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0851",
+   "a": "De la anul însă, legea salarizării unitare va plafona aceste beneficii extra la cel mult 20% din venit.",
+   "b": "Nu se va mai preda 16 ore sau 18 ore pe săptămână, se va preda 20 de ore."
+  },
+  {
+   "id": 148,
+   "cos": 0.5176,
+   "i": 92,
+   "j": 137,
+   "topic_a": "other",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0165",
+   "user_b": "acct_0509",
+   "a": "Putin a continuat să explice că poporul român și Rusia au avut relații bune de-a lungul istoriei, dar că actuala conducere politică din București este cea care blochează orice posibilitate de dialog.",
+   "b": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare."
+  },
+  {
+   "id": 149,
+   "cos": 0.5176,
+   "i": 50,
+   "j": 62,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0898",
+   "a": "Le-am pe ale mele 200 de mii.",
+   "b": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari."
+  },
+  {
+   "id": 150,
+   "cos": 0.5176,
+   "i": 41,
+   "j": 49,
+   "topic_a": "guvernbolojan",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0064",
+   "user_b": "acct_0539",
+   "a": "E scădere de 50% în general pe investiții.",
+   "b": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva."
+  },
+  {
+   "id": 151,
+   "cos": 0.5174,
+   "i": 7,
+   "j": 35,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0531",
+   "user_b": "acct_0741",
+   "a": "Am 26 de ani de magistratură, din care 19 la Curtea de Aperi București la secția 1-i penal.",
+   "b": "De vreo 20 de ani actor, de vreo 4 ani regizor."
+  },
+  {
+   "id": 152,
+   "cos": 0.5172,
+   "i": 18,
+   "j": 141,
+   "topic_a": "other",
+   "topic_b": "other",
+   "user_a": "acct_0645",
+   "user_b": "acct_0419",
+   "a": "Patronul austriac Faf al Flylily, care este deja arrestat pentru transportul mercenar.",
+   "b": "Mă refer aici la Dominic Frinț, un individ cu evidente legături cu serviciile secrete germane."
+  },
+  {
+   "id": 153,
+   "cos": 0.5172,
+   "i": 48,
+   "j": 63,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0898",
+   "a": "Unul dintre principiile legii este plafonarea sporurilor la maximum 20% din salariu.",
+   "b": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei."
+  },
+  {
+   "id": 154,
+   "cos": 0.5168,
+   "i": 50,
+   "j": 124,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0116",
+   "a": "Le-am pe ale mele 200 de mii.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 155,
+   "cos": 0.5163,
+   "i": 27,
+   "j": 30,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0989",
+   "user_b": "acct_0232",
+   "a": "Sunt două zone care țin de statul român, care în acești ani și-au scăzut încrederea în rândul cetățenilor români.",
+   "b": "Ne-au fost scoși în față sfinți, vezi inclusiv Ilie Borjan și după aia rămânem dezamăgiți."
+  },
+  {
+   "id": 156,
+   "cos": 0.5157,
+   "i": 38,
+   "j": 124,
+   "topic_a": "other",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0741",
+   "user_b": "acct_0116",
+   "a": "era cu volanul pe dreaptă polițistul.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 157,
+   "cos": 0.5156,
+   "i": 41,
+   "j": 45,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0064",
+   "user_b": "acct_0934",
+   "a": "E scădere de 50% în general pe investiții.",
+   "b": "De la anul însă, legea salarizării unitare va plafona aceste beneficii extra la cel mult 20% din venit."
+  },
+  {
+   "id": 158,
+   "cos": 0.5156,
+   "i": 39,
+   "j": 108,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0064",
+   "user_b": "acct_0184",
+   "a": "Bolojan a zis, nu e adevărat, am plătit facturile.",
+   "b": "AUR, prin moțiunea de cendură AUR, a reușit să vă scape de Bolojan și guvernul Bolojan."
+  },
+  {
+   "id": 159,
+   "cos": 0.5142,
+   "i": 50,
+   "j": 81,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0531",
+   "user_b": "acct_0052",
+   "a": "Le-am pe ale mele 200 de mii.",
+   "b": "A trecut de atunci patru ani de zile."
+  },
+  {
+   "id": 160,
+   "cos": 0.5141,
+   "i": 6,
+   "j": 86,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0077",
+   "user_b": "acct_0916",
+   "a": "Ascultați-l pe doctorul Moldovan.",
+   "b": "Este ora 1 și 17 minute la New York."
+  },
+  {
+   "id": 161,
+   "cos": 0.5138,
+   "i": 4,
+   "j": 134,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0077",
+   "user_b": "acct_0730",
+   "a": "Cristian Rizea este un fost pușcăriaș.",
+   "b": "un colonel care a ieșit acum șapte ani la pensie"
+  },
+  {
+   "id": 162,
+   "cos": 0.5134,
+   "i": 42,
+   "j": 52,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0064",
+   "user_b": "acct_0531",
+   "a": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine.",
+   "b": "Da, aici Evanghelie, înregistrat acum o săptămână, povestește cum a adunat 200.000 de semnături pentru Gioană, care l-au costat 300.000 de euro."
+  },
+  {
+   "id": 163,
+   "cos": 0.513,
+   "i": 64,
+   "j": 104,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_0851",
+   "a": "Doar pe diferența care depășește 3.000 de lei, ar urma să se plătească 10% această contribuție, pentru că toți seniorii noștri, toți vâznicii noștri, au nevoie de servicii de sănătate și această contribuție mică, poate mare din pensia lor, dar mică, raportat la un tratament complex, înseamnă o sumă foarte mică cu care contribuie.",
+   "b": "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora și deci mai mulți copii din România vor beneficia de profesori titulari la clasă."
+  },
+  {
+   "id": 164,
+   "cos": 0.5125,
+   "i": 106,
+   "j": 141,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0531",
+   "user_b": "acct_0419",
+   "a": "Așa am realizat investigații precum schema Nordis sau Palatul Împăratului.",
+   "b": "Mă refer aici la Dominic Frinț, un individ cu evidente legături cu serviciile secrete germane."
+  },
+  {
+   "id": 165,
+   "cos": 0.5125,
+   "i": 49,
+   "j": 105,
+   "topic_a": "dronagalati",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0539",
+   "user_b": "acct_0531",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Prin redirecționarea a 3,5% din impozitul pe venit, bani pe care oricum îi plătiți la stat."
+  },
+  {
+   "id": 166,
+   "cos": 0.5125,
+   "i": 4,
+   "j": 36,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0077",
+   "user_b": "acct_0741",
+   "a": "Cristian Rizea este un fost pușcăriaș.",
+   "b": "În primul rând, polițistul a spus că era în timpul liber și el apare în tricoul."
+  },
+  {
+   "id": 167,
+   "cos": 0.5124,
+   "i": 47,
+   "j": 54,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0934",
+   "user_b": "acct_0531",
+   "a": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "b": "Se votează legea în Camera Deputaților abia în martie 2022."
+  },
+  {
+   "id": 168,
+   "cos": 0.5121,
+   "i": 28,
+   "j": 36,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0989",
+   "user_b": "acct_0741",
+   "a": "Una este zona politică și cealaltă este zona de justiție.",
+   "b": "În primul rând, polițistul a spus că era în timpul liber și el apare în tricoul."
+  },
+  {
+   "id": 169,
+   "cos": 0.5119,
+   "i": 13,
+   "j": 138,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_1015",
+   "user_b": "acct_0509",
+   "a": "Guvernul condus de Bolojan a fost demis prin moțiune de cenzură, nu de dușmanii de afară, de propriol parlament.",
+   "b": "O angajare a răspunderei pentru care premierul, Ilie Bolojan, spunea că va avea loc la sfârșitul acestei săptămâni, pe 29 ianuarie."
+  },
+  {
+   "id": 170,
+   "cos": 0.5117,
+   "i": 101,
+   "j": 139,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0898",
+   "user_b": "acct_0851",
+   "a": "marți este un Consiliu a Ministrului de Finanțe a Uniunii Europene în care România urmează să fie evaluată vis-a-vis de angajamentele pe care și le-a luat ca să își reducă diferența dintre venituri și cheltuieli",
+   "b": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției"
+  },
+  {
+   "id": 171,
+   "cos": 0.5114,
+   "i": 55,
+   "j": 63,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0858",
+   "user_b": "acct_0898",
+   "a": "Se poate face online doar printr-un singur cont la Casa Națională de Pensie din România.",
+   "b": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei."
+  },
+  {
+   "id": 172,
+   "cos": 0.5111,
+   "i": 21,
+   "j": 80,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_1006",
+   "user_b": "acct_0052",
+   "a": "Adică domnul Grindeanu este reprezentantul, este președintele partidului cu cele mai multe mandate în Parlament.",
+   "b": "Zic, actualul procuror șef al Constanței, Jiriu Ștefan."
+  },
+  {
+   "id": 173,
+   "cos": 0.5108,
+   "i": 26,
+   "j": 30,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0989",
+   "user_b": "acct_0232",
+   "a": "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru.",
+   "b": "Ne-au fost scoși în față sfinți, vezi inclusiv Ilie Borjan și după aia rămânem dezamăgiți."
+  },
+  {
+   "id": 174,
+   "cos": 0.5106,
+   "i": 65,
+   "j": 111,
+   "topic_a": "guvernbolojan",
+   "topic_b": "other",
+   "user_a": "acct_0898",
+   "user_b": "acct_0486",
+   "a": "Problema este ce facem în situația în care nu mai ai bani, în care restanțele de plată la Casa de Sănătate sunt de câteva miliarde pe care nu am avut bani să le plătim.",
+   "b": "5 euro e intrarea, apoi de banii ăștia ar putea să o și restaurez, uite, n-arată prea bine."
+  },
+  {
+   "id": 175,
+   "cos": 0.5104,
+   "i": 50,
+   "j": 120,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0531",
+   "user_b": "acct_0298",
+   "a": "Le-am pe ale mele 200 de mii.",
+   "b": "Prietenii de la WWF m-au anunțat, mi-au trimis niște broșuri drăguțe cu cum am putea să, cum aș putea eu și cum pot să vă învăț și pe voi să acord mai multă atenție planetei noastre și mai multă iubire."
+  },
+  {
+   "id": 176,
+   "cos": 0.5101,
+   "i": 82,
+   "j": 122,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0052",
+   "user_b": "acct_0298",
+   "a": "Vă spun, 80% din ce vedeți la televizor e minciună.",
+   "b": "La 8.30 toată lumea închide lumina."
+  },
+  {
+   "id": 177,
+   "cos": 0.51,
+   "i": 65,
+   "j": 85,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_1010",
+   "a": "Problema este ce facem în situația în care nu mai ai bani, în care restanțele de plată la Casa de Sănătate sunt de câteva miliarde pe care nu am avut bani să le plătim.",
+   "b": "Deci 60 de miliarde sunt doar dobândile."
+  },
+  {
+   "id": 178,
+   "cos": 0.5097,
+   "i": 36,
+   "j": 141,
+   "topic_a": "other",
+   "topic_b": "other",
+   "user_a": "acct_0741",
+   "user_b": "acct_0419",
+   "a": "În primul rând, polițistul a spus că era în timpul liber și el apare în tricoul.",
+   "b": "Mă refer aici la Dominic Frinț, un individ cu evidente legături cu serviciile secrete germane."
+  },
+  {
+   "id": 179,
+   "cos": 0.5093,
+   "i": 67,
+   "j": 90,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0796",
+   "user_b": "acct_0165",
+   "a": "George Simeon nu face alianță cu PSD-ul",
+   "b": "Nu am nimic cu românii, nici cu România."
+  },
+  {
+   "id": 180,
+   "cos": 0.5092,
+   "i": 50,
+   "j": 111,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0531",
+   "user_b": "acct_0486",
+   "a": "Le-am pe ale mele 200 de mii.",
+   "b": "5 euro e intrarea, apoi de banii ăștia ar putea să o și restaurez, uite, n-arată prea bine."
+  },
+  {
+   "id": 181,
+   "cos": 0.5091,
+   "i": 133,
+   "j": 143,
+   "topic_a": "dronagalati",
+   "topic_b": "other",
+   "user_a": "acct_0622",
+   "user_b": "acct_0754",
+   "a": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo.",
+   "b": "Bunicul meu a fost asasinat de ruși în momentul în care nu a vrut să le dea pământul și recolta în 1944."
+  },
+  {
+   "id": 182,
+   "cos": 0.509,
+   "i": 6,
+   "j": 14,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0077",
+   "user_b": "acct_1015",
+   "a": "Ascultați-l pe doctorul Moldovan.",
+   "b": "Ilie Bolojan le transmite diasporei că le poartă respect și recunoștință."
+  },
+  {
+   "id": 183,
+   "cos": 0.5083,
+   "i": 40,
+   "j": 81,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0064",
+   "user_b": "acct_0052",
+   "a": "PNDL-ul vieții a scăzut la 3 miliarde în patru luni.",
+   "b": "A trecut de atunci patru ani de zile."
+  },
+  {
+   "id": 184,
+   "cos": 0.5082,
+   "i": 49,
+   "j": 121,
+   "topic_a": "dronagalati",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0539",
+   "user_b": "acct_0298",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Mi-au trimis și niște semințe de țuchini și de roșișerii negre să le plantez și îmi sugerează și ne sugerează tuturor ca la 8.30 să participăm la acest proiect grandios și important și să oferim mai multă iubire și recunoștință planetei noastre care ne susține și ne suportă."
+  },
+  {
+   "id": 185,
+   "cos": 0.5082,
+   "i": 91,
+   "j": 132,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0165",
+   "user_b": "acct_0622",
+   "a": "Problema e conducerea țării, care este una veninoasă, a declarat liderul de la Kremlin.",
+   "b": "drona care a intrat în blocul din Galați, azi de dimineață, e cea mai pură dovadă că există un război în Ucraina."
+  },
+  {
+   "id": 186,
+   "cos": 0.508,
+   "i": 137,
+   "j": 139,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0509",
+   "user_b": "acct_0851",
+   "a": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare.",
+   "b": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției"
+  },
+  {
+   "id": 187,
+   "cos": 0.5078,
+   "i": 71,
+   "j": 133,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0645",
+   "user_b": "acct_0622",
+   "a": "se vehiculează că distrigaz a intervenit anterior, a închis gazul, a sigilat instalația",
+   "b": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo."
+  },
+  {
+   "id": 188,
+   "cos": 0.5076,
+   "i": 49,
+   "j": 50,
+   "topic_a": "dronagalati",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0539",
+   "user_b": "acct_0531",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Le-am pe ale mele 200 de mii."
+  },
+  {
+   "id": 189,
+   "cos": 0.5076,
+   "i": 6,
+   "j": 76,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0077",
+   "user_b": "acct_0898",
+   "a": "Ascultați-l pe doctorul Moldovan.",
+   "b": "Să-i tăiem mâine unui director cu 70% salariu"
+  },
+  {
+   "id": 190,
+   "cos": 0.5069,
+   "i": 63,
+   "j": 124,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_0116",
+   "a": "Pe de-o parte, pentru pensiile care sunt peste 3.000 de lei.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 191,
+   "cos": 0.5067,
+   "i": 47,
+   "j": 124,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0116",
+   "a": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "b": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor."
+  },
+  {
+   "id": 192,
+   "cos": 0.5066,
+   "i": 42,
+   "j": 47,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0064",
+   "user_b": "acct_0934",
+   "a": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine.",
+   "b": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR."
+  },
+  {
+   "id": 193,
+   "cos": 0.5065,
+   "i": 81,
+   "j": 107,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0052",
+   "user_b": "acct_0531",
+   "a": "A trecut de atunci patru ani de zile.",
+   "b": "Termenul limite este 26 mai."
+  },
+  {
+   "id": 194,
+   "cos": 0.5063,
+   "i": 49,
+   "j": 85,
+   "topic_a": "dronagalati",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0539",
+   "user_b": "acct_1010",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Deci 60 de miliarde sunt doar dobândile."
+  },
+  {
+   "id": 195,
+   "cos": 0.5062,
+   "i": 7,
+   "j": 46,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0531",
+   "user_b": "acct_0934",
+   "a": "Am 26 de ani de magistratură, din care 19 la Curtea de Aperi București la secția 1-i penal.",
+   "b": "Dacă ați fi fost judecător acolo, ați fi avut lunar un spor de supărare echivalent a aproape 12.000 de lei."
+  },
+  {
+   "id": 196,
+   "cos": 0.5054,
+   "i": 28,
+   "j": 137,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0509",
+   "a": "Una este zona politică și cealaltă este zona de justiție.",
+   "b": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare."
+  },
+  {
+   "id": 197,
+   "cos": 0.5053,
+   "i": 113,
+   "j": 133,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0486",
+   "user_b": "acct_0622",
+   "a": "italienii spun că de fapt Țepeș ar fi fost luat prizonier și că ar fi ajuns aici prin Italia.",
+   "b": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo."
+  },
+  {
+   "id": 198,
+   "cos": 0.5051,
+   "i": 64,
+   "j": 105,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0898",
+   "user_b": "acct_0531",
+   "a": "Doar pe diferența care depășește 3.000 de lei, ar urma să se plătească 10% această contribuție, pentru că toți seniorii noștri, toți vâznicii noștri, au nevoie de servicii de sănătate și această contribuție mică, poate mare din pensia lor, dar mică, raportat la un tratament complex, înseamnă o sumă foarte mică cu care contribuie.",
+   "b": "Prin redirecționarea a 3,5% din impozitul pe venit, bani pe care oricum îi plătiți la stat."
+  },
+  {
+   "id": 199,
+   "cos": 0.505,
+   "i": 49,
+   "j": 52,
+   "topic_a": "dronagalati",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0539",
+   "user_b": "acct_0531",
+   "a": "Partea mai nasoală este că tot pe banii noștri vor să o fac, ci că e un grant din PNRR de nu știu câte aproape 300 de milioane pentru așa ceva.",
+   "b": "Da, aici Evanghelie, înregistrat acum o săptămână, povestește cum a adunat 200.000 de semnături pentru Gioană, care l-au costat 300.000 de euro."
+  },
+  {
+   "id": 200,
+   "cos": 0.5049,
+   "i": 47,
+   "j": 101,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0898",
+   "a": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "b": "marți este un Consiliu a Ministrului de Finanțe a Uniunii Europene în care România urmează să fie evaluată vis-a-vis de angajamentele pe care și le-a luat ca să își reducă diferența dintre venituri și cheltuieli"
+  },
+  {
+   "id": 201,
+   "cos": 0.5048,
+   "i": 6,
+   "j": 37,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0077",
+   "user_b": "acct_0741",
+   "a": "Ascultați-l pe doctorul Moldovan.",
+   "b": "Polițistul avea ceas verde."
+  },
+  {
+   "id": 202,
+   "cos": 0.5048,
+   "i": 28,
+   "j": 33,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0989",
+   "user_b": "acct_0232",
+   "a": "Una este zona politică și cealaltă este zona de justiție.",
+   "b": "Pentru că este mai greu să corupi 12 jurați, oameni simpli, decât să corupi un judecător."
+  },
+  {
+   "id": 203,
+   "cos": 0.5046,
+   "i": 62,
+   "j": 109,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_0184",
+   "a": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari.",
+   "b": "Cu 281 de voturi, voturi de la AUR, PSD, SOS, POT și neafiliați, au votat și au scris istorie."
+  },
+  {
+   "id": 204,
+   "cos": 0.5046,
+   "i": 40,
+   "j": 85,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0064",
+   "user_b": "acct_1010",
+   "a": "PNDL-ul vieții a scăzut la 3 miliarde în patru luni.",
+   "b": "Deci 60 de miliarde sunt doar dobândile."
+  },
+  {
+   "id": 205,
+   "cos": 0.5041,
+   "i": 45,
+   "j": 54,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0934",
+   "user_b": "acct_0531",
+   "a": "De la anul însă, legea salarizării unitare va plafona aceste beneficii extra la cel mult 20% din venit.",
+   "b": "Se votează legea în Camera Deputaților abia în martie 2022."
+  },
+  {
+   "id": 206,
+   "cos": 0.5039,
+   "i": 20,
+   "j": 126,
+   "topic_a": "guvernbolojan",
+   "topic_b": "dronagalati",
+   "user_a": "acct_1006",
+   "user_b": "acct_0647",
+   "a": "Nu mai există varianta unui premier de la PSD propus de Nicușor Dan, pentru că aceasta ar trebui să fie prima propunere.",
+   "b": "nu există așa ceva în istoria acestor 35 de ani în România."
+  },
+  {
+   "id": 207,
+   "cos": 0.5039,
+   "i": 79,
+   "j": 139,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0284",
+   "user_b": "acct_0851",
+   "a": "Am făcut bugetele în ședința de guvern și le-am spus de la începutul anului.",
+   "b": "voi face o analiză cu echipa de consilieri care sunt specializați pe juridic, cu cei din Ministerul Justiției"
+  },
+  {
+   "id": 208,
+   "cos": 0.5034,
+   "i": 81,
+   "j": 86,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0052",
+   "user_b": "acct_0916",
+   "a": "A trecut de atunci patru ani de zile.",
+   "b": "Este ora 1 și 17 minute la New York."
+  },
+  {
+   "id": 209,
+   "cos": 0.5034,
+   "i": 124,
+   "j": 130,
+   "topic_a": "guvernbolojan",
+   "topic_b": "other",
+   "user_a": "acct_0116",
+   "user_b": "acct_0466",
+   "a": "Iar personalul, cele 2000-2500 de posturi de jandarmi, se duc în pază, se duc în stradă, se duc să combată infracțiunile și să asigure siguranța cetățenilor.",
+   "b": "Zelenski a cerut să se trimită 150.000 de oameni."
+  },
+  {
+   "id": 210,
+   "cos": 0.5031,
+   "i": 4,
+   "j": 37,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0077",
+   "user_b": "acct_0741",
+   "a": "Cristian Rizea este un fost pușcăriaș.",
+   "b": "Polițistul avea ceas verde."
+  },
+  {
+   "id": 211,
+   "cos": 0.503,
+   "i": 76,
+   "j": 95,
+   "topic_a": "guvernbolojan",
+   "topic_b": "other",
+   "user_a": "acct_0898",
+   "user_b": "acct_0165",
+   "a": "Să-i tăiem mâine unui director cu 70% salariu",
+   "b": "Ați auzit ce spune directorul TikTok Europa?"
+  },
+  {
+   "id": 212,
+   "cos": 0.5029,
+   "i": 47,
+   "j": 104,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0934",
+   "user_b": "acct_0851",
+   "a": "De anul viitor ar trebui să intre în vigoare legea salarizării unitare, de care țara noastră are nevoie ca să nu mai piardă bani din PNRR.",
+   "b": "în loc de 160.000 de posturi de titulari, 30.000 la plata cu ora și peste 40.000 de posturi care erau susținute de suplinitori, vor fi astăzi doar jumătate din posturile la plata cu ora și deci mai mulți copii din România vor beneficia de profesori titulari la clasă."
+  },
+  {
+   "id": 213,
+   "cos": 0.5028,
+   "i": 4,
+   "j": 80,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0077",
+   "user_b": "acct_0052",
+   "a": "Cristian Rizea este un fost pușcăriaș.",
+   "b": "Zic, actualul procuror șef al Constanței, Jiriu Ștefan."
+  },
+  {
+   "id": 214,
+   "cos": 0.5027,
+   "i": 26,
+   "j": 42,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0989",
+   "user_b": "acct_0064",
+   "a": "Bolojan nu vine să mângâie sistemul pe creștet, vine să le spună că regele e gol și că, înainte de a cere salarii și pensii speciale, trebuie să livreze un singur lucru.",
+   "b": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine."
+  },
+  {
+   "id": 215,
+   "cos": 0.5027,
+   "i": 42,
+   "j": 128,
+   "topic_a": "guvernbolojan",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0064",
+   "user_b": "acct_0583",
+   "a": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine.",
+   "b": "dezvoltarea acestor rachete e deja în bugetul pentagonului."
+  },
+  {
+   "id": 216,
+   "cos": 0.5027,
+   "i": 86,
+   "j": 116,
+   "topic_a": "justitiecapturata",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_0916",
+   "user_b": "acct_0355",
+   "a": "Este ora 1 și 17 minute la New York.",
+   "b": "De statului paralel, de la ora 20 și 55 de minute, numai cu Anca Alexandrescu."
+  },
+  {
+   "id": 217,
+   "cos": 0.5025,
+   "i": 111,
+   "j": 133,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0486",
+   "user_b": "acct_0622",
+   "a": "5 euro e intrarea, apoi de banii ăștia ar putea să o și restaurez, uite, n-arată prea bine.",
+   "b": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo."
+  },
+  {
+   "id": 218,
+   "cos": 0.5021,
+   "i": 122,
+   "j": 137,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0298",
+   "user_b": "acct_0509",
+   "a": "La 8.30 toată lumea închide lumina.",
+   "b": "În momentul de față știm doar că stau față-înfață de o oră liderii Coaliției de Guvernare."
+  },
+  {
+   "id": 219,
+   "cos": 0.5019,
+   "i": 70,
+   "j": 126,
+   "topic_a": "other",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0645",
+   "user_b": "acct_0647",
+   "a": "Explozie fără precedentă în Rahova, București, 17-a zecea 2025.",
+   "b": "nu există așa ceva în istoria acestor 35 de ani în România."
+  },
+  {
+   "id": 220,
+   "cos": 0.5017,
+   "i": 6,
+   "j": 125,
+   "topic_a": "justitiecapturata",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0077",
+   "user_b": "acct_0647",
+   "a": "Ascultați-l pe doctorul Moldovan.",
+   "b": "Oameni cu flori în mâini cântându-i la mulțean lui Călin Georgescu."
+  },
+  {
+   "id": 221,
+   "cos": 0.5016,
+   "i": 30,
+   "j": 42,
+   "topic_a": "justitiecapturata",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0232",
+   "user_b": "acct_0064",
+   "a": "Ne-au fost scoși în față sfinți, vezi inclusiv Ilie Borjan și după aia rămânem dezamăgiți.",
+   "b": "Anghel Salini, unde Bolojan a și spus, o să plătim din PNDL lucrările care au șanse să se termine."
+  },
+  {
+   "id": 222,
+   "cos": 0.5016,
+   "i": 24,
+   "j": 31,
+   "topic_a": "guvernbolojan",
+   "topic_b": "justitiecapturata",
+   "user_a": "acct_1006",
+   "user_b": "acct_0232",
+   "a": "Și PNL e un partid responsabil care a dovedit, că și anul trecut, într-o situație foarte dificilă, în care nu s-a înghesuit nimeni să fie premierul României, știind că nu are de luat decizii bune sau foarte bune, ci doar decizii dificile, am analizat cât se poate de serios o astfel de angajare, dar asta este o variantă secundară.",
+   "b": "Trebuie înțeles că singura modalitate prin care putem schimba ceva cu adevărat în România este să luăm exemplul Argentinei care după zeci de ani de socialism a votat pentru prima oară un libertarian, Pemilei."
+  },
+  {
+   "id": 223,
+   "cos": 0.501,
+   "i": 1,
+   "j": 91,
+   "topic_a": "dronagalati",
+   "topic_b": "other",
+   "user_a": "acct_0479",
+   "user_b": "acct_0165",
+   "a": "Președintele Nicușor Dan a declarat că aparatul de zbor făcea parte dintr-un roi de 43 de drone care au plecat din Federația Rusă și se îndreptau către Ucraina.",
+   "b": "Problema e conducerea țării, care este una veninoasă, a declarat liderul de la Kremlin."
+  },
+  {
+   "id": 224,
+   "cos": 0.5009,
+   "i": 91,
+   "j": 130,
+   "topic_a": "other",
+   "topic_b": "other",
+   "user_a": "acct_0165",
+   "user_b": "acct_0466",
+   "a": "Problema e conducerea țării, care este una veninoasă, a declarat liderul de la Kremlin.",
+   "b": "Zelenski a cerut să se trimită 150.000 de oameni."
+  },
+  {
+   "id": 225,
+   "cos": 0.5009,
+   "i": 62,
+   "j": 85,
+   "topic_a": "guvernbolojan",
+   "topic_b": "guvernbolojan",
+   "user_a": "acct_0898",
+   "user_b": "acct_1010",
+   "a": "Astăzi avem 6.300.000 de români care contribuie și asigurați care și plătesc și avem 16.5 milioane de beneficiari.",
+   "b": "Deci 60 de miliarde sunt doar dobândile."
+  },
+  {
+   "id": 226,
+   "cos": 0.5008,
+   "i": 2,
+   "j": 69,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0479",
+   "user_b": "acct_0137",
+   "a": "Drona de tip Gheran II a lovit acoperișul acestui bloc de 10 etaje.",
+   "b": "distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă."
+  },
+  {
+   "id": 227,
+   "cos": 0.5003,
+   "i": 4,
+   "j": 34,
+   "topic_a": "justitiecapturata",
+   "topic_b": "other",
+   "user_a": "acct_0077",
+   "user_b": "acct_0741",
+   "a": "Cristian Rizea este un fost pușcăriaș.",
+   "b": "Sunt Baicu Florin, regizor și actor."
+  },
+  {
+   "id": 228,
+   "cos": 0.5002,
+   "i": 69,
+   "j": 133,
+   "topic_a": "dronagalati",
+   "topic_b": "dronagalati",
+   "user_a": "acct_0137",
+   "user_b": "acct_0622",
+   "a": "distanța de la malul ucrainean și până în Galați e de 14 km până la locul unde a căzut această dronă.",
+   "b": "A vrut Rusia cumva de în Galați să le ia, nu știu ce să le ia, crama de la Hotel Magnus, nu știu ce vor să cucerească de acolo."
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{% extends "base.html" %}
+{% block title %}CIB Watch - Coordinated Behavior Analysis{% endblock %}
+{% block content %}
+<div class="room">
+
+    <header class="masthead">
+        <div class="masthead__mark">
+            <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <circle cx="17" cy="9" r="3.6" stroke="var(--pin)" stroke-width="2"/>
+                <circle cx="7" cy="24" r="3.6" stroke="var(--pin)" stroke-width="2"/>
+                <circle cx="27" cy="24" r="3.6" stroke="var(--pin)" stroke-width="2"/>
+                <line x1="17" y1="12.4" x2="7" y2="20.6" stroke="var(--thread)" stroke-width="1.4"/>
+                <line x1="17" y1="12.4" x2="27" y2="20.6" stroke="var(--thread)" stroke-width="1.4"/>
+                <line x1="9.8" y1="24" x2="24.2" y2="24" stroke="var(--thread)" stroke-width="1.4"/>
+            </svg>
+        </div>
+        <div class="masthead__text">
+            <h1>CIB Watch</h1>
+            <p>Coordinated Inauthentic Behavior - hashtag analysis</p>
+        </div>
+        <div class="masthead__stamp">CIB APP</div>
+    </header>
+
+    <main class="deskgrid">
+
+        <!-- LEFT: input console-->
+        <section class="console" aria-label="Search parameters">
+
+            <div class="field-group">
+                <span class="field-label">Analysis mode</span>
+                <fieldset class="mode-toggle">
+                    <legend class="sr-only">Analysis mode</legend>
+                    <label class="mode-option">
+                        <input type="radio" name="analysis-mode" value="coordination" checked>
+                        <span>Coordinated behaviour</span>
+                    </label>
+                    <label class="mode-option">
+                        <input type="radio" name="analysis-mode" value="claims">
+                        <span>Verifiable claims</span>
+                    </label>
+                </fieldset>
+                <div class="field-hint">
+                    <span>claims mode extracts and ranks checkable statements instead of building a network</span>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label class="field-label" for="hashtag-input">Hashtags to analyze</label>
+                <div class="chip-input" id="chip-input">
+                    <div class="chip-input__chips" id="chip-list"></div>
+                    <input id="hashtag-input" type="text" placeholder="ex: #justitiecapturata - Enter to add" autocomplete="off">
+                </div>
+                <div class="field-hint">
+                    <span>suggestions:</span>
+                    <button type="button" class="chip-suggestion" data-tag="#justitiecapturata">#justitiecapturata</button>
+                    <button type="button" class="chip-suggestion" data-tag="#guvernbolojan">#guvernbolojan</button>
+                    <button type="button" class="chip-suggestion" data-tag="#dronagalati">#dronagalati</button>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label class="field-label" for="count-input">Videos per hashtag (k)</label>
+                <input id="count-input" class="count-input" type="number"
+                       min="1" max="1000" step="1" value="200" inputmode="numeric">
+                <div class="field-hint">
+                    <span>downloaded per hashtag, then deleted after analysis</span>
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label class="field-label" for="claim-model">Extraction model</label>
+                <select id="claim-model" class="count-input">
+                    <option value="google/gemma-4-12B-it" selected>gemma-4 12B — ~17 s/video</option>
+                    <option value="Qwen/Qwen3.6-27B">Qwen3.6 27B — ~35 s/video</option>
+                </select>
+                <div class="field-hint">
+                    <span>runs on GPU; both measured on all 94 benchmark transcripts</span>
+                </div>
+            </div>
+
+            <button type="button" id="advanced-btn" class="advanced-btn" aria-haspopup="dialog">
+                Advanced settings
+            </button>
+
+            <div class="popover" id="advanced-popover" role="dialog"
+                 aria-label="Advanced claim-extraction settings" hidden>
+                <div class="popover__head">
+                    <span class="popover__title">Claim extraction</span>
+                    <button type="button" class="popover__close" id="advanced-close"
+                            aria-label="Close">×</button>
+                </div>
+
+                <label class="popover__label" for="claim-prompt">Prompt</label>
+                <select id="claim-prompt" class="count-input">
+                    <option value="structured" selected>structured — best coverage, near-atomic</option>
+                    <option value="factual">factual — longest, bundles assertions</option>
+                    <option value="proposition">proposition — atomic, self-contained (RAG-style)</option>
+                    <option value="extractive">extractive — copies the transcript wording</option>
+                    <option value="fewshot">fewshot — worked examples</option>
+                    <option value="baseline">baseline — free-form</option>
+                    <option value="strict">strict — rejects definitions</option>
+                </select>
+
+                <p class="popover__warn" id="prompt-warn" hidden></p>
+
+                <label class="popover__check" for="claim-merge">
+                    <input type="checkbox" id="claim-merge" checked>
+                    <span>Merge similar claims</span>
+                </label>
+                <p class="popover__hint">
+                    On: near-duplicate claims from different accounts are grouped, and
+                    frequency counts how many accounts assert each one. Off: only
+                    identical wording is grouped, so frequency undercounts.
+                </p>
+
+                <p class="popover__note">
+                    Claims that open with a bare pronoun, or that cite a figure absent
+                    from the transcript, are dropped automatically.
+                </p>
+            </div>
+
+            <button id="run-btn" class="run-btn">
+                <span class="run-btn__label">Run analysis</span>
+                <span class="run-btn__spinner" aria-hidden="true"></span>
+            </button>
+
+            <div class="card progress-card" id="progress-card" hidden>
+                <div class="card__label">Job progress</div>
+                <div class="progress-meta" id="progress-meta">submitting...</div>
+                <pre class="progress-log" id="progress-log"></pre>
+            </div>
+
+            <div class="card claims-card">
+                <div class="card__label">1 - Most frequent claims</div>
+                <ul id="claims-list" class="claims-list">
+                    <li class="claims-list__placeholder">completes after run...</li>
+                </ul>
+            </div>
+
+            <div class="card groups-card">
+                <div class="card__label">2 - Suspect groups</div>
+                <ul id="groups-list" class="groups-list">
+                    <li class="claims-list__placeholder">completes after run...</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- RIGHT: claims overview (claims mode) -->
+        <section class="board progress-panel" id="progress-panel" aria-label="Run progress" hidden>
+            <div class="claims-overview__head">
+                <h2 class="claims-overview__title">Run in progress</h2>
+                <p class="claims-overview__meta" id="progress-state">pending…</p>
+            </div>
+            <p class="progress-warn" id="progress-warn" hidden></p>
+            <button type="button" class="show-all-btn" id="retry-paced" hidden>
+                Retry with pacing
+            </button>
+            <ol class="progress-steps" id="progress-steps">
+                <li class="progress-step" data-phase="downloading">
+                    <span class="progress-step__name">Downloading</span>
+                    <span class="progress-step__count" data-count>—</span>
+                    <span class="progress-step__bar"><i></i></span>
+                </li>
+                <li class="progress-step" data-phase="transcribing">
+                    <span class="progress-step__name">Transcribing</span>
+                    <span class="progress-step__count" data-count>—</span>
+                    <span class="progress-step__bar"><i></i></span>
+                </li>
+                <li class="progress-step" data-phase="extracting">
+                    <span class="progress-step__name">Extracting claims</span>
+                    <span class="progress-step__count" data-count>—</span>
+                    <span class="progress-step__bar"><i></i></span>
+                </li>
+                <li class="progress-step" data-phase="merging">
+                    <span class="progress-step__name">Merging claims</span>
+                    <span class="progress-step__count" data-count>—</span>
+                    <span class="progress-step__bar"><i></i></span>
+                </li>
+            </ol>
+        </section>
+
+        <section class="board claims-overview" id="claims-overview" aria-label="Extracted claims" hidden>
+            <div class="claims-overview__head">
+                <h2 class="claims-overview__title">Most frequent verifiable claims</h2>
+                <p class="claims-overview__meta" id="claims-overview-meta">completes after run...</p>
+            </div>
+            <div class="claims-overview__body">
+                <div class="claims-overview__main">
+                    <ol class="claims-overview__list claims-overview__list--top" id="claims-overview-list">
+                        <li class="claims-list__placeholder">run the analysis to extract claims...</li>
+                    </ol>
+                    <button type="button" class="show-all-btn" id="show-all-claims" hidden
+                            aria-haspopup="dialog">Show all claims</button>
+                </div>
+
+                <aside class="accounts-filter" id="accounts-filter" aria-label="Filter by account" hidden>
+                    <div class="accounts-filter__head">
+                        <span class="accounts-filter__title">Accounts</span>
+                        <span class="accounts-filter__meta" id="accounts-filter-meta"></span>
+                    </div>
+                    <div class="accounts-filter__actions">
+                        <button type="button" class="accounts-filter__btn" id="accounts-all">all</button>
+                        <button type="button" class="accounts-filter__btn" id="accounts-none">none</button>
+                        <button type="button" class="accounts-filter__btn accounts-filter__btn--go"
+                                id="accounts-remerge">re-merge</button>
+                    </div>
+                    <div class="accounts-filter__list" id="accounts-filter-list"></div>
+                </aside>
+            </div>
+        </section>
+
+        <div class="modal" id="claims-modal" hidden>
+            <div class="modal__backdrop" id="claims-modal-backdrop"></div>
+            <div class="modal__panel" role="dialog" aria-modal="true"
+                 aria-labelledby="claims-modal-title">
+                <div class="modal__head">
+                    <h2 class="modal__title" id="claims-modal-title">All claims</h2>
+                    <span class="modal__meta" id="claims-modal-meta"></span>
+                    <button type="button" class="modal__close" id="claims-modal-close"
+                            aria-label="Close">×</button>
+                </div>
+                <ol class="claims-overview__list modal__list" id="claims-modal-list"></ol>
+            </div>
+        </div>
+
+        <!-- RIGHT: evidence board (coordination mode) -->
+        <section class="board" id="board-panel" aria-label="Coordinated network">
+
+            <div class="board__controls">
+                <fieldset class="control network-types">
+                    <legend>Network type (can be combined)</legend>
+                    <label class="checkbox"><input type="checkbox" name="network-type" value="temporal" checked> temporal</label>
+                    <label class="checkbox"><input type="checkbox" name="network-type" value="audio"> audio</label>
+                    <label class="checkbox"><input type="checkbox" name="network-type" value="content"> content</label>
+                </fieldset>
+                <div class="control">
+                    <label for="group">Coordinated group</label>
+                    <select id="group">
+                        <option value="all">all nodes</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="corkboard" id="corkboard">
+                <div class="corkboard__empty" id="board-empty">
+                    <span>3 - the table is completed after the first run</span>
+                </div>
+                <svg id="network-svg" width="100%" height="100%" viewBox="0 0 640 420" aria-label="Network Graph"></svg>
+            </div>
+
+            <div class="ledger">
+                <div class="ledger__item">
+                    <span class="ledger__num" id="stat-videos">-</span>
+                    <span class="ledger__label">videos</span>
+                </div>
+                <div class="ledger__divider"></div>
+                <div class="ledger__item">
+                    <span class="ledger__num" id="stat-accounts">-</span>
+                    <span class="ledger__label">accounts</span>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+{% endblock %}
